@@ -18,10 +18,10 @@ export const OrganizationSchema = () => {
           "height": 512
         },
         "description": "Leading bulk supplier and manufacturer of pure essential oils, cold-pressed carrier oils, and natural fragrance extracts based in Mumbai, India.",
-        "foundingDate": "2014",
+        "foundingDate": "2014-06-03",
         "address": {
           "@type": "PostalAddress",
-          "streetAddress": "2nd Floor, 20/24, Old Hanuman Lane, Near K M Chavan Tailor, Zaveri Bazaar, Kalbadevi",
+          "streetAddress": "20/24 Old Hanuman Lane, 2nd Floor, Near K M Chavan Tailor, Kalbadevi",
           "addressLocality": "Mumbai",
           "addressRegion": "Maharashtra",
           "postalCode": "400002",
@@ -44,6 +44,8 @@ export const OrganizationSchema = () => {
           }
         ],
         "sameAs": [
+          "https://maps.google.com/maps?cid=4273157469694114729",
+          "https://wa.me/919930282855",
           "https://www.linkedin.com/company/soham-enterprise",
           "https://twitter.com/sohamentofficial"
         ]
@@ -58,7 +60,7 @@ export const OrganizationSchema = () => {
         "priceRange": "$$",
         "address": {
           "@type": "PostalAddress",
-          "streetAddress": "2nd Floor, 20/24, Old Hanuman Lane, Zaveri Bazaar, Kalbadevi",
+          "streetAddress": "20/24 Old Hanuman Lane, 2nd Floor, Near K M Chavan Tailor, Kalbadevi",
           "addressLocality": "Mumbai",
           "addressRegion": "Maharashtra",
           "postalCode": "400002",
@@ -73,8 +75,8 @@ export const OrganizationSchema = () => {
           {
             "@type": "OpeningHoursSpecification",
             "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
-            "opens": "10:00",
-            "closes": "19:00"
+            "opens": "11:30",
+            "closes": "18:00"
           }
         ]
       }

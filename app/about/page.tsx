@@ -89,13 +89,13 @@ export default function AboutPage() {
               <div className="h-[1px] w-16 bg-gradient-to-l from-transparent to-[#d4af37]" />
             </div>
 
-            <p className="text-[#d4af37] text-xs md:text-sm tracking-[0.3em] uppercase mb-4 md:mb-6">Est. 2014 • Mumbai, India</p>
+            <p className="text-[#d4af37] text-xs md:text-sm tracking-[0.3em] uppercase mb-4 md:mb-6">Est. 2014 • Kalbadevi, Mumbai, India</p>
             <h1 className="text-4xl md:text-8xl font-serif text-white mb-6 md:mb-8 leading-tight">
               Crafting Purity<br />
               <span className="text-[#d4af37]">Since 2014</span>
             </h1>
             <p className="text-base md:text-xl text-white/80 max-w-2xl mx-auto font-light leading-relaxed">
-              From the heart of Mumbai to the world, we distill nature's finest essences with unwavering commitment to quality.
+              From the historic wholesale heart of Kalbadevi, Mumbai, we supply pure therapeutic essential oils, carrier oils, and botanical raw materials with unwavering commitment to quality.
             </p>
 
             {/* Decorative Bottom */}

@@ -3,6 +3,8 @@ import { Hero } from "@/components/home/Hero";
 import { Benefits } from "@/components/home/Benefits";
 import { FeaturedProducts } from "@/components/home/FeaturedProducts";
 import { Contact } from "@/components/home/Contact";
+import { LocationHub } from "@/components/home/LocationHub";
+import { LocalBusinessJsonLd } from "next-seo";
 
 export const metadata: Metadata = {
   title: "Pure Essential Oils Wholesale Supplier & Manufacturer Mumbai | Soham Enterprises",
@@ -29,9 +31,32 @@ export const metadata: Metadata = {
 export default function Home() {
   return (
     <main className="min-h-screen">
+      <LocalBusinessJsonLd
+        type="Store"
+        name="Soham Enterprises"
+        description="Wholesale supplier of 100% pure therapeutic essential oils, cold-pressed carrier oils, and aroma chemicals based in Kalbadevi, Mumbai."
+        url="https://sohamenterprises.vercel.app"
+        telephone="+919930996570"
+        address={{
+          streetAddress: '20/24 Old Hanuman Lane, 2nd Floor, Near K M Chavan Tailor, Kalbadevi',
+          addressLocality: 'Mumbai',
+          addressRegion: 'Maharashtra',
+          postalCode: '400002',
+          addressCountry: 'IN',
+        }}
+        geo={{
+          latitude: 18.948604,
+          longitude: 72.828613,
+        }}
+        image={[
+          'https://sohamenterprises.vercel.app/logo.png',
+          'https://sohamenterprises.vercel.app/hero-bg.png'
+        ]}
+      />
       <Hero />
       <FeaturedProducts />
       <Benefits />
+      <LocationHub />
       <Contact />
     </main>
   );

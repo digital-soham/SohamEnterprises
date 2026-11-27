@@ -32,7 +32,7 @@ export const metadata: Metadata = {
     template: "%s | Soham Enterprises"
   },
   applicationName: "Soham Enterprises",
-  description: "Leading Mumbai supplier and manufacturer of 100% pure essential oils, cold-pressed carrier oils, and natural fragrance extracts in bulk. Lab-tested GC/MS quality for aromatherapy, cosmetics, and pharmaceutical formulations.",
+  description: "Leading Mumbai supplier and manufacturer of 100% pure essential oils, cold-pressed carrier oils, and natural fragrance extracts in bulk. Lab-tested GC/MS quality for aromatherapy, cosmetics, and pharmaceutical formulations. Contact: +91 99309 96570 / +91 99302 82855.",
   keywords: [
     "Essential Oils",
     "Carrier Oils",
@@ -40,6 +40,7 @@ export const metadata: Metadata = {
     "Natural Extracts",
     "Pure Essential Oils Wholesale",
     "Essential Oil Supplier Mumbai",
+    "Essential Oil Supplier in Thane",
     "Bulk Essential Oils India",
     "Aroma Chemicals Mumbai",
     "Essential Oil Manufacturer Kalbadevi",

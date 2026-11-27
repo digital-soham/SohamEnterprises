@@ -39,7 +39,7 @@ export function Footer() {
                              </div>
                              <div>
                                 <h3 className="text-lg lg:text-xl font-bold uppercase tracking-[0.2em] text-white">Soham Enterprises</h3>
-                                <p className="text-[9px] lg:text-[10px] text-white/50 uppercase tracking-widest">Est. 2014 • Mumbai, India</p>
+                                <p className="text-[9px] lg:text-[10px] text-white/50 uppercase tracking-widest">Est. 2014 • Kalbadevi, Mumbai, India</p>
                              </div>
                         </div>
                         <h2 className="text-3xl sm:text-3xl lg:text-5xl font-serif leading-tight mb-6 lg:mb-8 text-white max-w-xl">
@@ -64,8 +64,8 @@ export function Footer() {
                         </div>
                     </div>
 
-                    {/* Links Grid - Responsive Cols */}
-                    <div className="grid grid-cols-3 gap-x-2 gap-y-8 lg:gap-8 mb-8 lg:mb-12">
+                    {/* Links Grid - Responsive 4 Columns */}
+                    <div className="grid grid-cols-2 sm:grid-cols-4 gap-x-4 gap-y-8 mb-8 lg:mb-12">
                         <div>
                             <h4 className="flex items-center gap-2 font-bold uppercase text-[10px] tracking-[0.2em] mb-4 lg:mb-6 text-[#d4af37]/80">
                                 <span className="h-[1px] w-4 bg-[#d4af37]/50"></span> Explore
@@ -73,12 +73,30 @@ export function Footer() {
                             <ul className="space-y-2 lg:space-y-3 text-sm font-light text-white/70">
                                 <li><Link href="/" className="hover:text-[#d4af37] hover:pl-2 transition-all duration-300 block">Home</Link></li>
                                 <li><Link href="/products" className="hover:text-[#d4af37] hover:pl-2 transition-all duration-300 block">Our Collection</Link></li>
-                                <li><Link href="#" className="hover:text-[#d4af37] hover:pl-2 transition-all duration-300 block">Sourcing</Link></li>
                                 <li><Link href="/about" className="hover:text-[#d4af37] hover:pl-2 transition-all duration-300 block">Our Story</Link></li>
                                 <li><Link href="/blog" className="hover:text-[#d4af37] hover:pl-2 transition-all duration-300 block">Blog</Link></li>
                             </ul>
                         </div>
-                        <div className="col-span-1">
+
+                        <div>
+                            <h4 className="flex items-center gap-2 font-bold uppercase text-[10px] tracking-[0.2em] mb-4 lg:mb-6 text-[#d4af37]/80">
+                                <span className="h-[1px] w-4 bg-[#d4af37]/50"></span> Locations
+                            </h4>
+                            <ul className="space-y-2 lg:space-y-3 text-sm font-light text-white/70">
+                                <li>
+                                    <Link href="/essential-oil-supplier-mumbai" className="hover:text-[#d4af37] hover:pl-2 transition-all duration-300 block leading-snug">
+                                        Essential Oil Supplier in Mumbai
+                                    </Link>
+                                </li>
+                                <li>
+                                    <Link href="/essential-oil-supplier-thane" className="hover:text-[#d4af37] hover:pl-2 transition-all duration-300 block leading-snug">
+                                        Essential Oil Supplier Serving Thane
+                                    </Link>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <div>
                             <h4 className="flex items-center gap-2 font-bold uppercase text-[10px] tracking-[0.2em] mb-4 lg:mb-6 text-[#d4af37]/80">
                                 <span className="h-[1px] w-4 bg-[#d4af37]/50"></span> Contact
                             </h4>
@@ -87,22 +105,29 @@ export function Footer() {
                                     <a href="mailto:sohamessentialoilsofficial@gmail.com" className="hover:text-[#d4af37] transition-all duration-300 block group">
                                         <div className="flex items-center gap-2 mb-1 text-white/90">
                                             <Mail size={14} className="text-[#d4af37]"/> 
-                                            <span className="active:scale-95 transition-transform">Sales Inquiry</span>
+                                            <span className="active:scale-95 transition-transform text-xs">Sales Inquiry</span>
                                         </div>
-                                        <span className="hidden sm:block text-[10px] text-white/50 pl-6 group-hover:text-white/80 transition-colors">sohamessentialoilsofficial@gmail.com</span>
                                     </a>
                                 </li>
                                 <li>
                                     <a href="tel:+919930996570" className="hover:text-[#d4af37] transition-all duration-300 block group">
                                         <div className="flex items-center gap-2 mb-1 text-white/90">
                                             <Phone size={14} className="text-[#d4af37]"/> 
-                                            <span className="active:scale-95 transition-transform">Call Us</span>
+                                            <span className="active:scale-95 transition-transform text-xs">+91 99309 96570</span>
                                         </div>
-                                        <span className="hidden sm:block text-[10px] text-white/50 pl-6 group-hover:text-white/80 transition-colors">+91 99309 96570</span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="https://wa.me/919930282855" target="_blank" rel="noopener noreferrer" className="hover:text-[#d4af37] transition-all duration-300 block group">
+                                        <div className="flex items-center gap-2 mb-1 text-white/90">
+                                            <Phone size={14} className="text-[#25D366]"/> 
+                                            <span className="active:scale-95 transition-transform text-xs">WhatsApp: +91 99302 82855</span>
+                                        </div>
                                     </a>
                                 </li>
                             </ul>
                         </div>
+
                         <div>
                              <h4 className="flex items-center gap-2 font-bold uppercase text-[10px] tracking-[0.2em] mb-4 lg:mb-6 text-[#d4af37]/80">
                                 <span className="h-[1px] w-4 bg-[#d4af37]/50"></span> Legal
@@ -121,7 +146,7 @@ export function Footer() {
                             <SocialIcon icon={Instagram} />
                             <SocialIcon icon={Facebook} />
                             <SocialIcon icon={Twitter} />
-                            <button onClick={scrollToTop} className="ml-4 w-10 h-10 flex items-center justify-center rounded-full border border-[#d4af37]/30 text-[#d4af37] hover:bg-[#d4af37] hover:text-[#0F231B] transition-all duration-500 group">
+                            <button onClick={scrollToTop} className="ml-4 w-10 h-10 flex items-center justify-center rounded-full border border-[#d4af37]/30 text-[#d4af37] hover:bg-[#d4af37] hover:text-[#0F231B] transition-all duration-500 group" aria-label="Scroll to top">
                                 <ArrowUp size={18} className="group-hover:-translate-y-1 transition-transform" />
                             </button>
                         </div>
@@ -130,7 +155,7 @@ export function Footer() {
             </div>
 
             {/* Right Map Area - Heritage Indian Frame (Desktop) / Compact (Mobile) */}
-            <div className="w-full lg:w-[45%] h-[350px] lg:h-auto lg:min-h-[500px] relative flex items-center justify-center p-4 lg:p-12 order-last lg:order-none">
+            <div className="w-full lg:w-[45%] h-[400px] lg:h-auto lg:min-h-[500px] relative flex items-center justify-center p-4 lg:p-12 order-last lg:order-none">
                  
                  {/* Decorative Background Mandala for the whole map area */}
                  <div className="hidden lg:block absolute inset-0 flex items-center justify-center opacity-20 pointer-events-none">
@@ -142,7 +167,7 @@ export function Footer() {
                   {/* Map Frame Container */}
                  <div className="relative w-full h-full max-h-[600px] bg-[#0F231B] rounded-[2rem] lg:rounded-none overflow-hidden group shadow-2xl shadow-black/50 border-[4px] lg:border-[8px] border-double border-[#d4af37]/40 p-1 lg:p-2">
                       
-                      {/* Decorative Corners (Adjusted for Mobile) */}
+                      {/* Decorative Corners */}
                       <div className="absolute top-0 left-0 w-8 h-8 lg:w-16 lg:h-16 border-t-[2px] border-l-[2px] lg:border-t-2 lg:border-l-2 border-[#d4af37] z-30 m-2 lg:m-2 rounded-tl-lg lg:rounded-none" />
                       <div className="absolute top-0 right-0 w-8 h-8 lg:w-16 lg:h-16 border-t-[2px] border-r-[2px] lg:border-t-2 lg:border-r-2 border-[#d4af37] z-30 m-2 lg:m-2 rounded-tr-lg lg:rounded-none" />
                       <div className="absolute bottom-0 left-0 w-8 h-8 lg:w-16 lg:h-16 border-b-[2px] border-l-[2px] lg:border-b-2 lg:border-l-2 border-[#d4af37] z-30 m-2 lg:m-2 rounded-bl-lg lg:rounded-none" />
@@ -162,25 +187,30 @@ export function Footer() {
                           />
                           
                           {/* Overlay Gradient */}
-                          <div className="absolute inset-0 bg-gradient-to-t from-[#0F231B] via-[#0F231B]/10 to-transparent opacity-80 pointer-events-none z-10" />
+                          <div className="absolute inset-0 bg-gradient-to-t from-[#0F231B] via-[#0F231B]/20 to-transparent opacity-85 pointer-events-none z-10" />
 
-                          {/* Centered Info Card - Compact Mobile Version */}
-                          <div className="absolute bottom-4 lg:bottom-6 left-1/2 -translate-x-1/2 w-[90%] lg:w-max max-w-[95%] z-20 text-center">
-                                <div className="bg-[#0F231B]/90 backdrop-blur-md px-4 py-3 lg:px-10 lg:py-6 rounded-xl lg:rounded-t-2xl border border-[#d4af37]/30 shadow-2xl flex flex-col items-center gap-1.5 lg:gap-2">
-                                    <div className="flex items-center gap-2 text-[#d4af37] mb-0.5 lg:mb-1">
+                          {/* Centered Info Card */}
+                          <div className="absolute bottom-3 lg:bottom-6 left-1/2 -translate-x-1/2 w-[92%] lg:w-max max-w-[95%] z-20 text-center">
+                                <div className="bg-[#0F231B]/95 backdrop-blur-md px-4 py-3 lg:px-8 lg:py-5 rounded-xl lg:rounded-2xl border border-[#d4af37]/30 shadow-2xl flex flex-col items-center gap-1">
+                                    <div className="flex items-center gap-2 text-[#d4af37] mb-0.5">
                                         <MandalaIcon className="w-3 h-3 lg:w-4 lg:h-4 animate-spin-slow" />
-                                        <h4 className="text-sm lg:text-2xl font-serif text-white tracking-widest uppercase whitespace-nowrap">Mumbai HQ</h4>
+                                        <h4 className="text-sm lg:text-xl font-serif text-white tracking-widest uppercase whitespace-nowrap">Soham Enterprises</h4>
                                         <MandalaIcon className="w-3 h-3 lg:w-4 lg:h-4 animate-spin-slow" />
                                     </div>
-                                    <p className="text-white/60 text-[9px] lg:text-xs uppercase tracking-[0.2em] mb-2 lg:mb-3 whitespace-nowrap">Zaveri Bazaar • Est. 2014</p>
+                                    <p className="text-white/80 text-[10px] lg:text-xs max-w-sm leading-tight mb-1">
+                                        20/24 Old Hanuman Lane, 2nd Floor, Near K M Chavan Tailor, Kalbadevi, Mumbai, Maharashtra 400002
+                                    </p>
+                                    <p className="text-[#d4af37] text-[9px] lg:text-[10px] font-semibold tracking-wider mb-2">
+                                        Monday – Saturday, 11:30 AM – 6:00 PM (Closed Sundays)
+                                    </p>
                                     
                                     <a 
-                                        href="https://www.google.com/maps/place/2+floor,+Soham+Enterprises+-+essential+oil+supplier,+20%2F24,+Old+Hanuman+Ln,+near+k+m+chavan+talior,+Zaveri+Bazaar,+Kalbadevi,+Mumbai,+Maharashtra+400002/data=!4m2!3m1!1s0x3be7cf1fb4aa3371:0x3b4d4e141a6cbba9?utm_source=mstt_1&entry=gps&coh=192189&g_ep=CAESBzI1LjQ5LjYYACDXggMqbCw5NDI2NzcyNyw5NDI3NTQwNyw5NDI9OTUzMiw5NDI4MDU3Niw5NDIwNzUwNiw5NDIwODUwNiw5NDIxODY1Myw5NDIyOTgzOSw5NDI3NTE2OCw5NDI3OTYxOUICSU4%3D&skid=05829e14-a7ef-40dc-ab91-65225470c463&g_st=aw" 
+                                        href="https://maps.google.com/maps?cid=4273157469694114729" 
                                         target="_blank" 
                                         rel="noopener noreferrer"
                                         className="w-full lg:w-auto bg-[#D9381E] text-white px-4 py-2 rounded-lg lg:rounded-full text-[9px] lg:text-xs font-bold uppercase tracking-widest hover:bg-white hover:text-[#D9381E] transition-colors shadow-lg"
                                     >
-                                        Get Directions
+                                        Google Business Profile
                                     </a>
                                 </div>
                           </div>
@@ -198,5 +228,5 @@ function SocialIcon({ icon: Icon }: { icon: any }) {
         <a href="#" className="w-10 h-10 flex items-center justify-center rounded-full bg-white/5 text-white/60 hover:bg-[#d4af37] hover:text-[#0F231B] transition-all duration-300">
             <Icon size={18} />
         </a>
-    )
+    );
 }
