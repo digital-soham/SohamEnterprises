@@ -23,7 +23,7 @@ const lato = Lato({
   variable: "--font-sans",
 });
 
-const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://sohamenterprises.vercel.app";
+const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://soham-enterprises.vercel.app";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),

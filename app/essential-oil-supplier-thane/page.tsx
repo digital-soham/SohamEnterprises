@@ -7,12 +7,12 @@ export const metadata: Metadata = {
   title: "Essential Oil Supplier in Thane | Soham Enterprises",
   description: "Bulk & pure essential oil supplier serving Thane, Maharashtra. Source lavender, eucalyptus, lemongrass & candle fragrance oils from Soham Enterprises.",
   alternates: {
-    canonical: "https://sohamenterprises.vercel.app/essential-oil-supplier-thane",
+    canonical: "https://soham-enterprises.vercel.app/essential-oil-supplier-thane",
   },
   openGraph: {
     title: "Essential Oil Supplier in Thane | Soham Enterprises",
     description: "Bulk & pure essential oil supplier serving Thane, Maharashtra. Source lavender, eucalyptus, lemongrass & candle fragrance oils from Soham Enterprises.",
-    url: "https://sohamenterprises.vercel.app/essential-oil-supplier-thane",
+    url: "https://soham-enterprises.vercel.app/essential-oil-supplier-thane",
     siteName: "Soham Enterprises",
     images: [
       {
@@ -38,9 +38,9 @@ const thaneJsonLd = {
   "@graph": [
     {
       "@type": "Store",
-      "@id": "https://sohamenterprises.vercel.app/#organization",
+      "@id": "https://soham-enterprises.vercel.app/#organization",
       "name": "Soham Enterprises",
-      "url": "https://sohamenterprises.vercel.app/essential-oil-supplier-thane",
+      "url": "https://soham-enterprises.vercel.app/essential-oil-supplier-thane",
       "telephone": "+919930996570",
       "foundingDate": "2014-06-03",
       "description": "Supplier of 100% pure essential oils, carrier oils, candle fragrance oils, and perfume raw materials serving manufacturers, spas, and small businesses in Thane, Maharashtra from Kalbadevi, Mumbai.",

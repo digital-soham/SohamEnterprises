@@ -4,7 +4,7 @@ import { CATEGORIES } from "@/lib/categories";
 import type { MetadataRoute } from "next";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://sohamenterprises.vercel.app";
+  const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://soham-enterprises.vercel.app";
   const catalogLastModified = new Date("2025-01-15");
 
   const productUrls = products.map((product) => ({
