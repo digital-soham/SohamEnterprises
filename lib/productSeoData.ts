@@ -427,7 +427,7 @@ export const productSeoData: Record<string, ProductSEO> = {
         answer: "It is commonly used by cosmetic brands, haircare brands and spas, mainly for skincare and haircare formulations, massage oils, creams and as a base for blends."
       }
     ],
-    relatedSlugs: ["argan-oil", "almond-oil-5", "jojoba-oil-gold"]
+    relatedSlugs: ["argan-oil", "almond-oil-5", "jojoba-oil"]
   },
 
   "argan-oil": {
@@ -468,7 +468,7 @@ export const productSeoData: Record<string, ProductSEO> = {
         answer: "It is commonly used by cosmetic brands, haircare brands and salons, mainly for hair serums, skincare formulations, massage and beauty oils."
       }
     ],
-    relatedSlugs: ["avocado-oil", "almond-oil-5", "rosehip-oil"]
+    relatedSlugs: ["avocado-oil", "almond-oil-5", "rose-hip"]
   },
 
   "basil-oil": {

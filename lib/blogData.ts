@@ -1,27 +1,45 @@
+export interface ContentTable {
+  caption?: string;
+  headers: string[];
+  rows: string[][];
+}
+
 export interface ContentBlock {
-  type: "paragraph" | "heading" | "quote" | "image" | "list";
-  value: string;
+  type: "paragraph" | "heading" | "quote" | "image" | "list" | "table" | "download" | "cta";
+  value?: string;
   level?: 2 | 3;
   author?: string;
   caption?: string;
   items?: string[];
+  table?: ContentTable;
+  href?: string;
+  buttonLabel?: string;
+  secondaryHref?: string;
+  secondaryLabel?: string;
 }
 
 export interface Author {
   name: string;
   role: string;
   avatar: string;
+  type: "Organization" | "Person";
+  url?: string;
 }
 
 export interface BlogPost {
   id: string;
   title: string;
+  seoTitle: string;
+  metaDescription: string;
   slug: string;
-  category: string;
+  category: "Quality & Lab Testing" | "Carrier Oils" | "Candle & Soap";
+  relatedCategories: string[];
   date: string;
+  updatedAt: string;
   readTime: string;
   excerpt: string;
   mainImage: string;
+  mainImageAlt: string;
   author: Author;
   content: ContentBlock[];
 }
@@ -30,21 +48,47 @@ export const blogPosts: BlogPost[] = [
   {
     id: "1",
     title: "How to Test the Purity of Essential Oils: GC/MS Analysis & COA Verification Guide",
+    seoTitle: "How to Test Essential Oil Purity: GC/MS",
+    metaDescription:
+      "Learn how cosmetic brands and buyers verify 100% pure essential oils using GC/MS chromatography, refractive index, and COA lab benchmarks.",
     slug: "how-to-test-essential-oil-purity-gc-ms-guide",
-    category: "Extraction & Science",
+    category: "Quality & Lab Testing",
+    relatedCategories: ["essential-oils", "aroma-chemicals", "traditional-extracts"],
     date: "2025-01-15",
-    readTime: "6 min read",
-    excerpt: "Learn how professional cosmetic manufacturers and laboratories authenticate 100% pure essential oils using Gas Chromatography-Mass Spectrometry (GC/MS) and Certificate of Analysis (COA) benchmarks.",
-    mainImage: "https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?q=80&w=1200&auto=format&fit=crop",
+    updatedAt: "2026-12-01",
+    readTime: "8 min read",
+    excerpt:
+      "Learn how professional cosmetic manufacturers and B2B buyers authenticate 100% pure essential oils using Gas Chromatography-Mass Spectrometry (GC/MS) and Certificate of Analysis (COA) benchmarks.",
+    mainImage: "/images/blog/gc-ms-essential-oil-purity-testing.webp",
+    mainImageAlt:
+      "Amber essential oil bottles beside chromatography vials and laboratory pipette for GC/MS purity testing at Soham Enterprises Mumbai",
     author: {
-      name: "Dr. R. K. Sharma",
-      role: "Chief Quality Officer",
-      avatar: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=200&auto=format&fit=crop"
+      name: "Soham Enterprises Quality & Formulation Desk",
+      role: "GC/MS & COA Lab Verification",
+      avatar: "/logo.png",
+      type: "Organization",
+      url: "https://sohamenterprises.vercel.app",
     },
     content: [
       {
         type: "paragraph",
-        value: "For commercial formulators, perfumers, and cosmetic manufacturers, verifying the therapeutic and chemical purity of essential oils is paramount. Synthetic adulterants, diluted carrier bases, and aroma chemicals often masquerade as pure botanical extracts in unregulated markets. Understanding lab testing standards ensures both safety and regulatory compliance."
+        value:
+          "For commercial cosmetic formulators, perfumers, Ayurvedic manufacturers, and contract packagers in India, verifying the botanical and chemical purity of essential oils before scaling production is critical. Unregulated bulk markets frequently suffer from synthetic aroma chemical spiking, hidden carrier oil dilution, and mislabeled botanical species. Whether you are qualifying a 1 kg R&D trial of [Ajowain Oil](/products/ajowain-oil) or procuring 25 kg drums of [Tea Tree Oil](/products/tea-tree-oil) for an acne skincare line, knowing how to audit Gas Chromatography-Mass Spectrometry (GC/MS) reports and batch Certificates of Analysis (COA) protects your brand against stability failures, skin sensitization claims, and regulatory non-compliance.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        value: "Why Sensory & Paper Blotter Tests Are Not Enough for B2B Sourcing",
+      },
+      {
+        type: "paragraph",
+        value:
+          "Traditional buyers often rely on the paper strip evaporation test or visual viscosity checks to judge an essential oil. While a paper blotter test can reveal heavy non-volatile vegetable oil adulteration (which leaves a greasy ring after 24 hours), it cannot detect sophisticated adulteration. Modern adulterators routinely blend cheaper rectified fractions, synthetic linalool, dipropylene glycol (DPG), or nature-identical terpenes that evaporate cleanly and mimic natural top notes.",
+      },
+      {
+        type: "paragraph",
+        value:
+          "To prevent batch-to-batch inconsistency in emulsified creams, cold-process soaps, or pharmaceutical balms, procurement teams should always cross-check physical constants on a lot-specific COA alongside a full GC/MS chemical profile before approving a supplier from our [full wholesale catalog](/products).",
       },
       {
         type: "heading",
@@ -53,122 +97,516 @@ export const blogPosts: BlogPost[] = [
       },
       {
         type: "paragraph",
-        value: "GC/MS is the gold standard testing method in botanical testing. Gas Chromatography separates volatile organic compounds based on molecular weight and boiling point, while Mass Spectrometry identifies individual chemical compounds by ionizing and fragmenting them. For instance, genuine French or Kashmir Lavender Oil (Lavandula angustifolia) must exhibit balanced ratios of linalool and linalyl acetate, with minimal camphor."
+        value:
+          "GC/MS is the analytical gold standard for essential oil authentication. The test works in two sequential stages inside a capillary column instrument. First, **Gas Chromatography (GC)** vaporizes a micro-sample of the oil and pushes it through a coated silica column using an inert carrier gas such as helium. Each volatile constituent travels at a different speed depending on its boiling point and polarity, emerging at a characteristic Retention Time (RT).",
+      },
+      {
+        type: "paragraph",
+        value:
+          "Second, the **Mass Spectrometer (MS)** ionizes each separated compound as it exits the column and fragments it into an exact molecular mass spectrum. Comparing those mass spectra against international reference libraries (such as NIST and Adams) reveals the exact percentage of every major and trace constituent. For example, authentic steam-distilled [Lavender Oil](/products/lavender-oil) (*Lavandula angustifolia*) exhibits balanced linalool (20–45%) and linalyl acetate (25–46%) with low camphor (<1.5%). An unexpected spike in synthetic linalyl acetate or elevated camphor immediately flags lavandin substitution or synthetic blending.",
       },
       {
         type: "quote",
-        value: "A high-purity essential oil never hides behind vague trade names; its botanical authenticity is indisputably proven by its chemical fingerprint on a gas chromatogram.",
-        author: "Quality Team, Soham Enterprises"
+        value:
+          "A high-purity essential oil never hides behind vague trade names; its botanical authenticity is indisputably proven by its chemical fingerprint on a gas chromatogram and its lot-specific COA.",
+        author: "Soham Enterprises Quality & Formulation Desk",
       },
       {
         type: "heading",
         level: 2,
-        value: "Key Parameters to Check on a Certificate of Analysis (COA)"
-      },
-      {
-        type: "list",
-        value: "Essential Quality Checks",
-        items: [
-          "Specific Gravity & Optical Rotation: Validates that density corresponds to the natural plant harvest standard.",
-          "Refractive Index (RI): Detects adulteration with cheaper synthetic solvents or vegetable oils.",
-          "Flash Point: Critical for safety documentation, candle manufacturing, and export airfreight shipping.",
-          "Heavy Metals & Microbial Testing: Mandatory for skincare, Ayurvedic formulations, and oral care products."
-        ]
+        value: "Sample Redacted COA & GC/MS Breakdown Table (Reference Lot)",
       },
       {
         type: "paragraph",
-        value: "At Soham Enterprises (Kalbadevi, Mumbai), every batch of our essential oils—from Lavender and Tea Tree to Lemongrass and Sandalwood—undergoes strict batch validation with accompanying COA and MSDS documentation for our B2B commercial clients."
-      }
-    ]
+        value:
+          "Below is a representative redacted COA and GC/MS breakdown illustrating the exact physico-chemical fields and chromatographic marker peaks B2B buyers should inspect on every commercial shipment—whether sourcing calming [Lavender Oil](/products/lavender-oil), high-citral [Lemongrass Oil](/products/lemongrass-oil), or thymol-rich [Ajowain Oil](/products/ajowain-oil).",
+      },
+      {
+        type: "table",
+        caption: "Redacted Reference COA & GC/MS Summary — Steam-Distilled Lavender Oil (Batch # SE-LAV-2026-XX | Expiry: Oct 2029)",
+        table: {
+          headers: [
+            "Test Parameter / Marker",
+            "Benchmark Range",
+            "Observed Lot Result",
+            "Batch Metadata / Verification Notes",
+          ],
+          rows: [
+            [
+              "**Batch # & Shelf Life**",
+              "36 Months (Sealed Amber/HDPE)",
+              "SE-LAV-2026-XX | Exp: 10/2029",
+              "Lot-traceable label matched to drum seal",
+            ],
+            [
+              "**Refractive Index (20 °C)**",
+              "1.4570 – 1.4660",
+              "1.4612",
+              "Passes; rules out mineral oil or glycol dilution",
+            ],
+            [
+              "**Specific Gravity (20 °C)**",
+              "0.878 – 0.892",
+              "0.884",
+              "Confirms density within ISO 3515 harvest limits",
+            ],
+            [
+              "**Optical Rotation (20 °C)**",
+              "-12.5° to -5.0°",
+              "-8.4°",
+              "Proves natural chiral isomer vs. racemic synthetics",
+            ],
+            [
+              "**Linalyl Acetate (Peak %)**",
+              "25.0% – 46.0%",
+              "36.42% (RT 24.18 min)",
+              "Primary ester governing sweet floral aroma",
+            ],
+            [
+              "**Linalool (Peak %)**",
+              "20.0% – 45.0%",
+              "31.85% (RT 16.84 min)",
+              "Core monoterpene alcohol marker",
+            ],
+            [
+              "**Terpinen-4-ol & Ocimene**",
+              "0.1% – 8.0% / 1.0% – 10.0%",
+              "2.94% / 4.12%",
+              "Natural co-markers confirming whole-plant distillation",
+            ],
+            [
+              "**Camphor (Adulteration Check)**",
+              "< 1.5%",
+              "0.42% (RT 18.54 min)",
+              "Pass; confirms no cheaper lavandin extension",
+            ],
+          ],
+        },
+      },
+      {
+        type: "download",
+        value: "Download Sample Redacted COA & GC/MS Reference Sheet (PDF)",
+        caption:
+          "Inspect a complete single-page sample Certificate of Analysis & GC/MS peak report formatting template issued for B2B compliance and QA teams.",
+        href: "/docs/sample-coa-gcms-lavender-oil.pdf",
+        buttonLabel: "Download Sample COA PDF",
+      },
+      {
+        type: "heading",
+        level: 2,
+        value: "5 Critical Red Flags When Reviewing a Supplier's COA & GC/MS",
+      },
+      {
+        type: "list",
+        value: "QA Procurement Audit Checklist",
+        items: [
+          "**Generic or Undated Reports**: Reject COAs missing a matching Batch Number, manufacturing date, and re-test/expiry date. Every harvest shifts slightly in ester and terpene ratios.",
+          "**Zero Chiral / Optical Rotation Data**: Synthetic linalool or synthetic menthol is racemic (0° optical rotation), whereas steam-distilled botanical oils bend polarized light consistently.",
+          "**Suspiciously Flat Peak Totals**: Natural essential oils contain dozens of minor sesquiterpenes and trace esters (0.05%–0.5%). A chromatogram showing only 3–4 huge peaks totaling 99% indicates a reconstituted fragrance blend.",
+          "**Missing Flash Point & Solubility Specs**: For export airfreight, candle pouring, and hydro-alcoholic perfumery, closed-cup flash point and 70%–90% ethanol solubility prevent costly manufacturing defects.",
+          "**Missing Botanical Latin Binomial**: Common names like 'Tea Tree' or 'Cinnamon' are ambiguous; always verify *Melaleuca alternifolia* on [Tea Tree Oil](/products/tea-tree-oil) or *Trachyspermum ammi* on [Ajowain Oil](/products/ajowain-oil).",
+        ],
+      },
+      {
+        type: "heading",
+        level: 2,
+        value: "Storage, Headspace & Retest Intervals After Receiving Bulk Lots",
+      },
+      {
+        type: "paragraph",
+        value:
+          "Even a 100% pure, GC/MS-verified essential oil can oxidize if stored improperly after delivery. Monoterpene-rich citrus and pine oils degrade rapidly when exposed to oxygen, heat, and UV light, forming oxidized peroxides that raise peroxide value and lower refractive index. Keep commercial stocks sealed in amber glass, lacquered aluminum, or fluorinated HDPE containers at 15–20 °C, purge partial 25 kg or 180 kg drums with dry nitrogen where possible, and re-verify specific gravity and odor profile every 12 months before large production batches.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        value: "Flagship Lab-Tested Oils & Mumbai Wholesale Dispatch",
+      },
+      {
+        type: "paragraph",
+        value:
+          "At Soham Enterprises in Kalbadevi, Mumbai, our quality desk validates incoming distillation lots before repackaging into 500 ml / 1 kg trial bottles, 5 kg HDPE carboys, and 25 kg / 180 kg commercial drums. Whether your formulation team needs antimicrobial [Tea Tree Oil](/products/tea-tree-oil) (high terpinen-4-ol, low 1,8-cineole), high-thymol [Ajowain Oil](/products/ajowain-oil) for pharmaceutical balms, or [Lemongrass Oil](/products/lemongrass-oil) standardized for citral strength, you can explore all grades in our [Pure Essential Oils category hub](/products/category/essential-oils).",
+      },
+      {
+        type: "paragraph",
+        value:
+          "Need direct pickup or same-day courier samples in Mumbai? Review our local dispatch options on our [Essential Oil Supplier in Mumbai](/essential-oil-supplier-mumbai) hub, or submit your SKU list below for batch-specific COA, MSDS, and TDS documents.",
+      },
+      {
+        type: "cta",
+        value: "Request Sample COA / Bulk Quote",
+        caption:
+          "Get batch-specific COA, MSDS, and wholesale tier pricing (500 ml trial to 180 kg drums) directly from our Kalbadevi, Mumbai desk.",
+        href: "/#contact",
+        buttonLabel: "Request Sample COA / Bulk Quote",
+        secondaryHref: "/products",
+        secondaryLabel: "Browse Full Catalog",
+      },
+    ],
   },
   {
     id: "2",
     title: "Top 7 Cold-Pressed Carrier Oils for Ayurvedic Cosmetics & Skincare Formulations",
+    seoTitle: "Top 7 Cold-Pressed Carrier Oils Guide",
+    metaDescription:
+      "Compare 7 cold-pressed bulk carrier oils—Jojoba, Argan, Sweet Almond, Rosehip, Black Seed & more—for Ayurvedic skincare and hair formulations.",
     slug: "top-carrier-oils-for-ayurvedic-cosmetics-formulation",
-    category: "Natural Wellness",
+    category: "Carrier Oils",
+    relatedCategories: ["carrier-oils", "traditional-extracts"],
     date: "2025-01-20",
-    readTime: "7 min read",
-    excerpt: "Explore the most stable and nourishing cold-pressed carrier oils—including Golden Jojoba, Moroccan Argan, and Sweet Almond—essential for formulating modern clean beauty and Ayurvedic products.",
-    mainImage: "https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?q=80&w=1200&auto=format&fit=crop",
+    updatedAt: "2026-12-01",
+    readTime: "9 min read",
+    excerpt:
+      "Compare 7 cold-pressed bulk carrier oils—Golden Jojoba, Moroccan Argan, Sweet Almond, Rosehip, Black Seed, Apricot Kernel, and Avocado—for Ayurvedic skincare and hair formulations.",
+    mainImage: "/images/blog/cold-pressed-carrier-oils-ayurvedic.webp",
+    mainImageAlt:
+      "Golden cold-pressed carrier oil bottles with almonds, dried rosehips, and botanical seeds on travertine marble",
     author: {
-      name: "Ananya Joshi",
-      role: "Botanical Formulation Consultant",
-      avatar: "https://images.unsplash.com/photo-1544005313-94ddf0286df2?q=80&w=200&auto=format&fit=crop"
+      name: "Soham Enterprises Quality & Formulation Desk",
+      role: "Botanical Formulation Advisory",
+      avatar: "/logo.png",
+      type: "Organization",
+      url: "https://sohamenterprises.vercel.app",
     },
     content: [
       {
         type: "paragraph",
-        value: "While essential oils provide therapeutic fragrance and active biological benefits, carrier oils form the nourishing foundation of serums, hair elixirs, and body butters. Selecting high-stability, cold-pressed vegetable oils ensures prolonged shelf life, optimal skin absorption, and enhanced antioxidant delivery."
+        value:
+          "While steam-distilled essential oils deliver concentrated aromatic and therapeutic actives, carrier oils form 80% to 98% of facial serums, Ayurvedic tailams, hair elixirs, cleansing balms, and body lotions. Choosing the wrong lipid base—such as solvent-refined oil stripped of tocopherols or a heavy comedogenic oil in an acne serum—rapidly causes rancidity, greasiness, or consumer breakouts. Sourcing expeller cold-pressed carrier oils from our [Cold-Pressed Carrier Oils catalog](/products/category/carrier-oils) preserves heat-sensitive polyphenols, phytosterols, and essential fatty acids needed for clean-label performance.",
       },
       {
         type: "heading",
         level: 2,
-        value: "Essential Carrier Oils for Professional Formulations"
-      },
-      {
-        type: "list",
-        value: "Top Carrier Oils",
-        items: [
-          "Golden Jojoba Oil: A liquid wax that closely mimics human sebum, making it non-comedogenic and ideal for all skin types.",
-          "Virgin Argan Oil: Rich in squalene and Vitamin E; known as 'Liquid Gold' for hair repair serums and anti-aging elixirs.",
-          "Sweet Almond Oil: Lightweight emollient loaded with fatty acids, perfectly suited for baby care lotions and massage blends.",
-          "Rosehip Seed Oil: High in naturally occurring tretinoin and pro-vitamin A for brightening and hyperpigmentation remedies.",
-          "Black Seed (Kalonji) Oil: Traditional Ayurvedic powerhouse packed with thymoquinone for scalp rejuvenation."
-        ]
-      },
-      {
-        type: "heading",
-        level: 2,
-        value: "Why Cold-Pressed Extraction Matters"
+        value: "The 7 Essential Cold-Pressed Carrier Oils for Cosmetic & Ayurvedic Formulators",
       },
       {
         type: "paragraph",
-        value: "Cold-pressing mechanically extracts oil at low temperatures without chemical solvents like hexane. This preserves naturally occurring polyphenols, phytosterols, and natural vitamins that thermal refining strips away. Soham Enterprises provides bulk cold-pressed carrier oils in drums and carboys across Mumbai and Pan-India."
-      }
-    ]
+        value:
+          "Below is a formulation breakdown of the seven highest-performing cold-pressed vegetable oils and liquid waxes stocked in bulk at our Mumbai warehouse, covering fatty acid profiles, comedogenic ratings (0–5 scale), and ideal commercial applications.",
+      },
+      {
+        type: "list",
+        value: "7 Formulator-Grade Cold-Pressed Carrier Oils",
+        items: [
+          "**1. [Golden Jojoba Oil](/products/jojoba-oil) (*Simmondsia chinensis*)**: Technically a liquid wax ester closely mirroring human sebum, Jojoba carries a comedogenic rating of 2 and extraordinary oxidative stability (24+ months without preservatives). It anchors non-greasy facial oils, beard serums, and natural oil cleansers.",
+          "**2. [Virgin Argan Oil](/products/argan-oil) (*Argania spinosa*)**: Prized as 'Liquid Gold', cold-pressed Moroccan Argan is rich in oleic acid (43–49%), linoleic acid (29–36%), squalene, and gamma-tocopherol. With a comedogenic rating of 0, it shines in frizz-control hair serums, cuticle oils, and barrier-repair creams.",
+          "**3. [Sweet Almond Oil](/products/almond-oil-5) (*Prunus amygdalus dulcis*)**: A classic Ayurvedic emollient (*Badam Rogan*) high in oleic acid (62–86%) and Vitamin E. Its smooth slip and mild nutty profile make it the preferred base for baby massage oils, body lotions, and herbal macerations.",
+          "**4. [Rosehip Seed Oil](/products/rose-hip) (*Rosa canina* / *Rosa rubiginosa*)**: Loaded with alpha-linolenic acid (Omega-3), linoleic acid (Omega-6), and natural trans-retinoic acid precursors, Rosehip targets hyperpigmentation, post-acne marks, and mature night serums with a light, dry-touch finish (rating 1).",
+          "**5. [Black Seed / Kalonji Oil](/products/kalonji-oil) (*Nigella sativa*)**: An Ayurvedic and Unani scalp-care powerhouse rich in thymoquinone and linoleic acid. Formulators blend Kalonji at 5–20% into anti-hair-fall oils, scalp tonics, and soothing antimicrobial balms.",
+          "**6. [Apricot Kernel Oil](/products/apricot-oil) (*Prunus armeniaca*)**: Lightweight, hypoallergenic, and rich in oleic and linoleic acids plus Vitamin A, cold-pressed Apricot Kernel absorbs rapidly without tackiness. It is ideal for sensitive-skin facial emulsions, under-eye roll-ons, and spa massage blends.",
+          "**7. [Avocado Oil](/products/avocado-oil) (*Persea americana*)**: A deeply penetrating, lecithin- and phytosterol-dense oil rich in oleic and palmitoleic acids. Cold-pressed Avocado excels in intensive hair masks, cracked-heel salves, winter body butters, and rich cold-process superfatted soaps.",
+        ],
+      },
+      {
+        type: "heading",
+        level: 2,
+        value: "7-Oil Comparison Matrix: Fatty Acids, Comedogenic Rating & Pack Sizes",
+      },
+      {
+        type: "table",
+        caption: "Technical Comparison of 7 Cold-Pressed Bulk Carrier Oils — Soham Enterprises Catalog",
+        table: {
+          headers: [
+            "Oil Name",
+            "Botanical Name",
+            "Extraction",
+            "Key Fatty Acids",
+            "Comedogenic Rating",
+            "Best Use Case",
+            "Pack Sizes",
+          ],
+          rows: [
+            [
+              "[Golden Jojoba Oil](/products/jojoba-oil)",
+              "*Simmondsia chinensis*",
+              "First Cold-Pressed",
+              "Eicosenoic (C20:1), Docosenoic wax esters",
+              "2 (Low)",
+              "Acne-safe facial serums, beard oils, cleansing balms",
+              "500 ml, 1 kg, 5 kg, 25 kg, 180 kg",
+            ],
+            [
+              "[Virgin Argan Oil](/products/argan-oil)",
+              "*Argania spinosa*",
+              "Cold-Pressed Unrefined",
+              "Oleic (45%), Linoleic (34%), Tocopherols",
+              "0 (Non-comedogenic)",
+              "Hair repair elixirs, anti-aging serums, nail oils",
+              "500 ml, 1 kg, 5 kg, 25 kg",
+            ],
+            [
+              "[Sweet Almond Oil](/products/almond-oil-5)",
+              "*Prunus amygdalus dulcis*",
+              "Expeller Cold-Pressed",
+              "Oleic (68%), Linoleic (22%)",
+              "2 (Low)",
+              "Baby massage oils, Ayurvedic tailams, body lotions",
+              "1 kg, 5 kg, 25 kg, 180 kg",
+            ],
+            [
+              "[Rosehip Seed Oil](/products/rose-hip)",
+              "*Rosa canina*",
+              "Cold-Pressed Virgin",
+              "Linoleic (44%), Alpha-Linolenic (34%)",
+              "1 (Very Low)",
+              "Brightening night serums, scar & pigmentation blends",
+              "500 ml, 1 kg, 5 kg, 25 kg",
+            ],
+            [
+              "[Black Seed (Kalonji) Oil](/products/kalonji-oil)",
+              "*Nigella sativa*",
+              "Cold-Pressed First Press",
+              "Linoleic (55%), Oleic (23%), Thymoquinone",
+              "2 (Low)",
+              "Scalp vitality oils, hair growth blends, healing balms",
+              "500 ml, 1 kg, 5 kg, 25 kg, 180 kg",
+            ],
+            [
+              "[Apricot Kernel Oil](/products/apricot-oil)",
+              "*Prunus armeniaca*",
+              "Cold-Pressed Expeller",
+              "Oleic (62%), Linoleic (29%)",
+              "2 (Low)",
+              "Sensitive skin creams, lightweight massage & eye oils",
+              "1 kg, 5 kg, 25 kg, 180 kg",
+            ],
+            [
+              "[Avocado Oil](/products/avocado-oil)",
+              "*Persea americana*",
+              "Cold-Pressed Pulp",
+              "Oleic (65%), Palmitic (14%), Palmitoleic",
+              "2–3 (Moderate)",
+              "Deep hair conditioning masks, rich balms, CP soap",
+              "1 kg, 5 kg, 25 kg, 180 kg",
+            ],
+          ],
+        },
+      },
+      {
+        type: "heading",
+        level: 2,
+        value: "Cold-Pressed vs. Solvent-Extracted Oils: Why Extraction Controls Shelf Life",
+      },
+      {
+        type: "paragraph",
+        value:
+          "Commercial oil processors often extract leftover seed cake using food-grade hexane at elevated temperatures, followed by caustic refining, bleaching, and deodorizing (RBD). While RBD processing yields a cheap, colorless liquid, it strips natural carotenoids, Vitamin E (alpha- and gamma-tocopherols), and unsaponifiables that give Ayurvedic and clean-beauty formulations their efficacy.",
+      },
+      {
+        type: "paragraph",
+        value:
+          "By contrast, true mechanical cold-pressing keeps expeller barrel temperatures strictly controlled (typically below 45 °C), preserving natural antioxidant capacity and minimizing free fatty acid hydrolysis. For fragile polyunsaturated oils like [Rosehip Seed Oil](/products/rose-hip), we additionally advise formulators to add 0.2%–0.5% natural mixed tocopherols and store bulk carboys under nitrogen headspace or away from UV light.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        value: "Blending Tips: Pairing Carrier Bases with Active Essential Oils",
+      },
+      {
+        type: "list",
+        value: "Recommended B2B Formulation Ratios",
+        items: [
+          "**Facial Serums (0.5% – 1.0% Essential Oil)**: Combine 60% [Golden Jojoba Oil](/products/jojoba-oil) + 30% [Rosehip Seed Oil](/products/rose-hip) + 9% [Apricot Kernel Oil](/products/apricot-oil) with 0.5% [Tea Tree Oil](/products/tea-tree-oil) or Lavender for blemish-prone skin.",
+          "**Ayurvedic Hair Growth Elixirs (1.5% – 2.5% Actives)**: Pair 50% [Sweet Almond Oil](/products/almond-oil-5) + 30% [Avocado Oil](/products/avocado-oil) + 18% [Black Seed (Kalonji) Oil](/products/kalonji-oil) with Rosemary or Peppermint essential oils.",
+          "**Frizz-Control Leave-In Serums**: Blend 75% [Virgin Argan Oil](/products/argan-oil) + 25% [Golden Jojoba Oil](/products/jojoba-oil) for lightweight shine without silicone buildup.",
+        ],
+      },
+      {
+        type: "heading",
+        level: 2,
+        value: "Storage, Oxidation Control & Saponification Values in Bulk Production",
+      },
+      {
+        type: "paragraph",
+        value:
+          "When scaling Ayurvedic skin and hair formulations from 1 kg lab trials to 25 kg or 180 kg drum runs, batch stability depends on tracking both **peroxide value (PV)** and **saponification value (SAP)**. Polyunsaturated cold-pressed oils such as [Rosehip Seed Oil](/products/rose-hip) and [Black Seed (Kalonji) Oil](/products/kalonji-oil) oxidize faster at high ambient temperatures than stable wax esters like [Golden Jojoba Oil](/products/jojoba-oil). Store drums in cool, dark rooms (15–22 °C), verify COA iodine and acid values on receipt, and blend heat-sensitive botanicals during the cool-down phase below 40 °C.",
+      },
+      {
+        type: "paragraph",
+        value:
+          "Browse all bulk cold-pressed bases in our [Carrier Oils category hub](/products/category/carrier-oils) or explore our [complete 80+ ingredient catalog](/products) to pair carrier bases with pure botanical extracts.",
+      },
+      {
+        type: "cta",
+        value: "Request Sample COA / Bulk Carrier Oil Quote",
+        caption:
+          "Order 500 ml–1 kg formulation trial packs or 5 kg / 25 kg / 180 kg commercial drums with COA & MSDS from Kalbadevi, Mumbai.",
+        href: "/#contact",
+        buttonLabel: "Request Sample COA / Bulk Quote",
+        secondaryHref: "/products/category/carrier-oils",
+        secondaryLabel: "Explore Carrier Oils",
+      },
+    ],
   },
   {
     id: "3",
     title: "Wholesale Essential Oils Sourcing Guide for Candle & Soap Manufacturers in India",
+    seoTitle: "Bulk Essential Oils: Candle & Soap Guide",
+    metaDescription:
+      "Choose flash-point safe essential oils, improve hot/cold scent throw, and source 1kg to 50kg wholesale batches from Kalbadevi, Mumbai.",
     slug: "bulk-essential-oils-buying-guide-candle-soap-makers",
-    category: "Essential Oils",
+    category: "Candle & Soap",
+    relatedCategories: ["essential-oils", "aroma-chemicals"],
     date: "2025-01-25",
-    readTime: "5 min read",
-    excerpt: "A practical guide for artisan candle makers and cold-process soap crafters on choosing flash-point compatible essential oils, maximizing scent throw, and sourcing wholesale batches in Mumbai.",
-    mainImage: "https://images.unsplash.com/photo-1596755094514-f87e34085b2c?q=80&w=1200&auto=format&fit=crop",
+    updatedAt: "2026-12-01",
+    readTime: "8 min read",
+    excerpt:
+      "A practical guide for candle makers and cold-process soap crafters on choosing flash-point compatible essential oils, maximizing hot/cold scent throw, and sourcing 1kg to 50kg wholesale batches in Mumbai.",
+    mainImage: "/images/blog/bulk-essential-oils-candle-soap-makers.webp",
+    mainImageAlt:
+      "Soy wax candles, handmade cold-process soap bars, amber wholesale essential oil bottles, lavender and lemongrass in workshop",
     author: {
       name: "Soham Commercial Desk",
-      role: "Industrial Fragrance Supply",
-      avatar: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=200&auto=format&fit=crop"
+      role: "Industrial Fragrance & Bulk Supply",
+      avatar: "/logo.png",
+      type: "Organization",
+      url: "https://sohamenterprises.vercel.app",
     },
     content: [
       {
         type: "paragraph",
-        value: "India's handcrafted candle and organic cold-process soap industries are experiencing exponential growth. However, small-batch manufacturers frequently face challenges with fragrance fading, flash point discoloration, and uneven scent throw when using low-grade oils."
+        value:
+          "India's artisanal soy-wax candle, beeswax taper, and natural cold-process (CP) soap markets are scaling rapidly from studio batches into commercial D2C and export manufacturing. Yet many growing brands lose costly wax or soap batches to weak hot scent throw, fragrance burn-off, sudden soap trace acceleration ('seizing'), or discoloration. Almost every one of these production headaches stems from mismatched flash points, incorrect fragrance load percentages, or diluted oils cut with synthetic solvents. Partnering directly with a primary [Essential Oil Supplier in Mumbai](/essential-oil-supplier-mumbai) eliminates middleman dilution and ensures consistent wholesale performance.",
       },
       {
         type: "heading",
         level: 2,
-        value: "Key Factors for Candle & Soap Makers"
-      },
-      {
-        type: "list",
-        value: "Production Guidelines",
-        items: [
-          "Flash Point Awareness: Never add delicate citrus oils to wax heated above their flash point to prevent scent burn-off.",
-          "Hot & Cold Scent Throw: High-potency oils like Peppermint, Lemongrass, and Lavender provide superior fragrance projection in soy and beeswax candles.",
-          "Accelerating vs Non-Accelerating in Cold Process Soap: Pure clove or cinnamon oils can accelerate soap trace, requiring adjusted lye-to-water temperatures."
-        ]
-      },
-      {
-        type: "heading",
-        level: 2,
-        value: "Direct Sourcing from Mumbai's Trade District"
+        value: "Understanding Flash Points & Pour Temperatures in Soy Wax Candles",
       },
       {
         type: "paragraph",
-        value: "Soham Enterprises is situated in Kalbadevi, Zaveri Bazaar, right at the center of Mumbai's historic trade zone. We offer test batch quantities (500ml, 1kg) as well as wholesale commercial barrels (5kg, 25kg, 50kg) with same-day Mumbai warehouse collection and prompt nationwide delivery."
-      }
-    ]
-  }
+        value:
+          "An essential oil's **flash point** is the lowest temperature at which its vapors can ignite when exposed to an open flame—and more importantly for candle makers, the thermal threshold above which volatile top notes rapidly volatilize out of molten wax. When delicate citrus or mint oils are added to soy or paraffin wax heated to 85 °C, a substantial portion of the aromatic top note flashes off into the workshop air before the candle even cools, leaving poor cold and hot throw.",
+      },
+      {
+        type: "paragraph",
+        value:
+          "As a manufacturing rule of thumb, melt natural soy wax to 80–85 °C to break crystal memory, cool to **62–68 °C** before stirring in essential oils gently for 90–120 seconds, and pour around 55–60 °C. Pairing high-flash-point base/middle notes like [Clove Oil](/products/clove-oil-pg) and [Cinnamon Oil](/products/cinnamon-oil) with crisp top notes such as [Peppermint Oil](/products/peppermint-oil) or [Lemongrass Oil](/products/lemongrass-oil) creates an anchored fragrance pyramid that projects evenly across the melt pool.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        value: "Flash Point, Usage % & Wax/Soap Behavior Reference Table",
+      },
+      {
+        type: "table",
+        caption: "Candle & Cold-Process Soap Formulation Benchmarks — Pure Wholesale Essential Oils",
+        table: {
+          headers: [
+            "Essential Oil SKU",
+            "Approx. Flash Point (°C / °F)",
+            "Soy Wax Load %",
+            "CP Soap Load % (IFRA Safe)",
+            "Trace & Formulation Behavior",
+          ],
+          rows: [
+            [
+              "[Peppermint Oil](/products/peppermint-oil)",
+              "66 °C / 151 °F",
+              "5% – 7%",
+              "2.0% – 3.0%",
+              "No acceleration; crisp cold throw & cooling soap feel",
+            ],
+            [
+              "[Lemongrass Oil](/products/lemongrass-oil)",
+              "71 °C / 160 °F",
+              "6% – 8%",
+              "2.5% – 3.5%",
+              "Strong hot throw; slight yellow tint in white soap bases",
+            ],
+            [
+              "[Lavender Oil](/products/lavender-oil)",
+              "71 °C / 160 °F",
+              "6% – 8%",
+              "3.0% – 4.0%",
+              "Well-behaved trace; anchors floral & spa candle blends",
+            ],
+            [
+              "[Clove Oil (PG)](/products/clove-oil-pg)",
+              "104 °C / 219 °F",
+              "4% – 6%",
+              "0.5% – 1.0% (Max IFRA)",
+              "Fast trace acceleration in CP soap; warm spicy anchor",
+            ],
+            [
+              "[Cinnamon Oil](/products/cinnamon-oil)",
+              "71 – 88 °C / 160 – 190 °F",
+              "4% – 6%",
+              "0.2% – 0.5% (Dermal Limit)",
+              "Accelerates CP trace & darkens soap; blend with sweet orange",
+            ],
+          ],
+        },
+      },
+      {
+        type: "heading",
+        level: 2,
+        value: "Preventing Trace Acceleration & Fragrance Fade in Cold-Process Soap",
+      },
+      {
+        type: "paragraph",
+        value:
+          "In cold-process saponification, oils react exothermically with sodium hydroxide (NaOH) lye at high pH (12–14 before curing). Eugenols and cinnamaldehydes naturally present in [Clove Oil (PG)](/products/clove-oil-pg) and [Cinnamon Oil](/products/cinnamon-oil) react almost instantaneously with free lye, thickening soap batter from emulsion to pudding within seconds.",
+      },
+      {
+        type: "list",
+        value: "Best Practices for Soap Makers Using Pure Essential Oils",
+        items: [
+          "**Soap Cooler**: Keep both lye solution and base oils (such as olive, coconut, and [Avocado Oil](/products/avocado-oil)) between 32 °C and 38 °C when formulating with spice oils.",
+          "**Hand-Stir Spicy Blends**: Put down the stick blender at thin trace and fold in [Clove Oil (PG)](/products/clove-oil-pg) or [Cinnamon Oil](/products/cinnamon-oil) by spatula to prevent seizing.",
+          "**Anchor Volatile Top Notes**: Citrus and herbal top notes like [Lemongrass Oil](/products/lemongrass-oil) last longer through the 4–6 week cure when blended with 10–15% fixative oils or kaolin clay.",
+          "**Respect Dermal IFRA Limits**: Leave-on vs. rinse-off Category 9 (soap) dermal limits differ sharply between [Lavender Oil](/products/lavender-oil) and high-eugenol spice oils; always verify batch TDS/IFRA declarations.",
+        ],
+      },
+      {
+        type: "heading",
+        level: 2,
+        value: "Curing Time, Wick Sizing & Scent Throw Optimization for Candles",
+      },
+      {
+        type: "paragraph",
+        value:
+          "Unlike synthetic paraffin fragrance oils engineered with phthalates or phthalate-free petro-solvents, 100% pure steam-distilled essential oils are slightly denser and burn differently through braided cotton or wood wicks. If your soy candle exhibits weak hot throw or tunneling, avoid immediately raising the fragrance load past 8%. Instead, cure poured soy candles in a sealed room at 20–24 °C for **10 to 14 days** so the triglyceride wax crystal lattice locks around the aromatic molecules, and step up one wick gauge if viscosity increases with resinous base notes.",
+      },
+      {
+        type: "paragraph",
+        value:
+          "For commercial fragrance houses blending top, middle, and base accords across candles, diffusers, and melt-and-pour soaps, pairing crisp [Peppermint Oil](/products/peppermint-oil) and [Lemongrass Oil](/products/lemongrass-oil) with grounding [Lavender Oil](/products/lavender-oil) and controlled micro-doses of [Clove Oil (PG)](/products/clove-oil-pg) delivers noticeably fuller room fill without synthetic chemical harshness.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        value: "MOQ, Packaging Tiers & Wholesale Sourcing from Kalbadevi, Mumbai",
+      },
+      {
+        type: "paragraph",
+        value:
+          "Soham Enterprises operates directly from Old Hanuman Lane, Kalbadevi (Zaveri Bazaar), Mumbai—India's historic fragrance and chemical trade hub. Unlike online retail aggregators that repackage small bottles with steep markups, our wholesale desk supplies factories and growing craft brands across structured commercial tiers:",
+      },
+      {
+        type: "list",
+        value: "Wholesale Pack Sizes & MOQ Tiers",
+        items: [
+          "**R&D & Burn-Test Trial Packs (500 ml & 1 kg)**: Ideal for testing wick sizing, wax curing over 14 days, and cold-process soap trace before committing to bulk drums.",
+          "**Studio & Growing Brand Tier (5 kg HDPE Carboys / Aluminum Cans)**: Best value for weekly candle runs of 200–500 units across flagship scents like [Peppermint Oil](/products/peppermint-oil) and [Lavender Oil](/products/lavender-oil).",
+          "**Factory & Contract Manufacturing Tier (25 kg, 50 kg & 180 kg Drums)**: Primary wholesale pricing with sealed lot numbers, COA, MSDS, and same-day dispatch across Mumbai, Thane, and Navi Mumbai MIDC.",
+        ],
+      },
+      {
+        type: "paragraph",
+        value:
+          "Ready to lock in primary wholesale pricing for your next production cycle? Explore our [Pure Essential Oils collection](/products/category/essential-oils), browse all [80+ bulk botanicals](/products), or visit our [Mumbai Essential Oil Supplier page](/essential-oil-supplier-mumbai) for Kalbadevi warehouse pickup details.",
+      },
+      {
+        type: "cta",
+        value: "Request Wholesale Quote & Burn-Test Samples",
+        caption:
+          "Source 1 kg trial packs to 50 kg / 180 kg wholesale drums with flash point & MSDS sheets directly from Soham Enterprises, Kalbadevi, Mumbai.",
+        href: "/#contact",
+        buttonLabel: "Request Sample COA / Bulk Quote",
+        secondaryHref: "/essential-oil-supplier-mumbai",
+        secondaryLabel: "Mumbai Warehouse Details",
+      },
+    ],
+  },
 ];

@@ -4,8 +4,8 @@ import { CATEGORIES } from "@/lib/categories";
 import type { MetadataRoute } from "next";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://soham-enterprises.vercel.app";
-  const catalogLastModified = new Date("2025-01-15");
+  const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://sohamenterprises.vercel.app";
+  const catalogLastModified = new Date("2026-12-01");
 
   const productUrls = products.map((product) => ({
     url: `${baseUrl}/products/${getSlug(product.name)}`,
@@ -16,14 +16,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   const categoryUrls = Object.keys(CATEGORIES).map((key) => ({
     url: `${baseUrl}/products/category/${key}`,
-    lastModified: new Date("2025-01-20"),
+    lastModified: new Date("2026-12-01"),
     changeFrequency: "weekly" as const,
     priority: 0.85,
   }));
 
   const blogUrls = blogPosts.map((post) => ({
     url: `${baseUrl}/blog/${post.slug}`,
-    lastModified: new Date(post.date || "2025-01-15"),
+    lastModified: new Date(post.updatedAt || post.date),
     changeFrequency: "weekly" as const,
     priority: 0.7,
   }));
@@ -43,6 +43,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       url: `${baseUrl}/essential-oil-supplier-thane`,
+      lastModified: new Date(),
+      changeFrequency: "weekly",
+      priority: 0.9,
+    },
+    {
+      url: `${baseUrl}/essential-oil-supplier-navi-mumbai`,
       lastModified: new Date(),
       changeFrequency: "weekly",
       priority: 0.9,

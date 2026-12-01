@@ -1,5 +1,7 @@
 import { CATEGORIES, getProductsByCategory } from "@/lib/categories";
 import { getSlug } from "@/lib/products";
+import { blogPosts } from "@/lib/blogData";
+import { PurityGuides } from "@/components/home/PurityGuides";
 import { notFound } from "next/navigation";
 import { Metadata } from "next";
 import Image from "next/image";
@@ -61,6 +63,8 @@ export default async function CategoryPage({ params }: { params: Promise<{ categ
   }
 
   const categoryProducts = getProductsByCategory(category);
+  const categoryGuides = blogPosts.filter((p) => p.relatedCategories.includes(category));
+  const guidesToShow = categoryGuides.length > 0 ? categoryGuides : blogPosts.slice(0, 1);
   const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://sohamenterprises.vercel.app";
 
   const breadcrumbSchema = {
@@ -266,6 +270,17 @@ export default async function CategoryPage({ params }: { params: Promise<{ categ
               ))}
             </div>
           </div>
+        </div>
+
+        {/* Related Purity & Buying Guides */}
+        <div className="mb-12">
+          <PurityGuides
+            compact
+            posts={guidesToShow}
+            eyebrow={`${cat.name} Guide`}
+            heading={`Buying & Formulation Guides for ${cat.name}`}
+            subheading="Review technical specifications, GC/MS benchmarks, and bulk sourcing best practices before requesting a quote."
+          />
         </div>
 
         {/* Inquiry CTA */}

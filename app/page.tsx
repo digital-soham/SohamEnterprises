@@ -4,6 +4,7 @@ import { Benefits } from "@/components/home/Benefits";
 import { FeaturedProducts } from "@/components/home/FeaturedProducts";
 import { Contact } from "@/components/home/Contact";
 import { LocationHub } from "@/components/home/LocationHub";
+import { PurityGuides } from "@/components/home/PurityGuides";
 import { LocalBusinessJsonLd } from "next-seo";
 
 export const metadata: Metadata = {
@@ -57,6 +58,7 @@ export default function Home() {
       <FeaturedProducts />
       <Benefits />
       <LocationHub />
+      <PurityGuides />
       <Contact />
     </main>
   );

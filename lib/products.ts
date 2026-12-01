@@ -221,8 +221,8 @@ export const products: Product[] = [
         tags: ["Adaptogen", "Tulsi", "Stress Relief", "Mental Clarity"]
     },
     { 
-        name: "Jajoba Oil",  
-        image: "/images/products/jajoba-oil.jpg",
+        name: "Jojoba Oil",  
+        image: "/images/products/jojoba-oil-gold.jpg",
         description: "A liquid wax that perfectly mimics human sebum, making it the most compatible oil for skin and hair. Non-comedogenic and highly stable for all cosmetic bases.",
         tags: ["Sebum Mimetic", "Hair Care", "Highly Stable", "Skin Friendly"]
     },

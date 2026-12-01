@@ -23,7 +23,7 @@ const lato = Lato({
   variable: "--font-sans",
 });
 
-const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://soham-enterprises.vercel.app";
+const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://sohamenterprises.vercel.app";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
@@ -41,6 +41,7 @@ export const metadata: Metadata = {
     "Pure Essential Oils Wholesale",
     "Essential Oil Supplier Mumbai",
     "Essential Oil Supplier in Thane",
+    "Essential Oil Supplier in Navi Mumbai",
     "Bulk Essential Oils India",
     "Aroma Chemicals Mumbai",
     "Essential Oil Manufacturer Kalbadevi",

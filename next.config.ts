@@ -1,6 +1,30 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
+  async redirects() {
+    return [
+      {
+        source: '/products/jajoba-oil',
+        destination: '/products/jojoba-oil',
+        statusCode: 301,
+      },
+      {
+        source: '/products/jojoba-oil-gold',
+        destination: '/products/jojoba-oil',
+        statusCode: 301,
+      },
+      {
+        source: '/products/clove-oil',
+        destination: '/products/clove-oil-pg',
+        statusCode: 301,
+      },
+      {
+        source: '/products/rosehip-oil',
+        destination: '/products/rose-hip',
+        statusCode: 301,
+      },
+    ];
+  },
   images: {
     remotePatterns: [
       {

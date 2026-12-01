@@ -50,11 +50,13 @@ export function Footer() {
                         <div className="flex flex-col sm:flex-row gap-4 max-w-md w-full">
                             <div className="relative flex-1 group">
                                 <input 
+                                    id="footer-newsletter-email"
                                     type="email" 
                                     placeholder=" " 
+                                    aria-label="Email address for newsletter"
                                     className="peer w-full bg-white/5 border-b border-[#d4af37]/30 py-3 pl-0 pr-4 text-base lg:text-lg focus:outline-none focus:border-[#d4af37] transition-all text-white placeholder-transparent"
                                 />
-                                <label className="absolute left-0 top-3 text-white/40 transition-all peer-focus:-top-3 peer-focus:text-xs peer-focus:text-[#d4af37] peer-[&:not(:placeholder-shown)]:-top-3 peer-[&:not(:placeholder-shown)]:text-xs">
+                                <label htmlFor="footer-newsletter-email" className="absolute left-0 top-3 text-white/40 transition-all peer-focus:-top-3 peer-focus:text-xs peer-focus:text-[#d4af37] peer-[&:not(:placeholder-shown)]:-top-3 peer-[&:not(:placeholder-shown)]:text-xs">
                                     Join our newsletter
                                 </label>
                             </div>
@@ -74,7 +76,7 @@ export function Footer() {
                                 <li><Link href="/" className="hover:text-[#d4af37] hover:pl-2 transition-all duration-300 block">Home</Link></li>
                                 <li><Link href="/products" className="hover:text-[#d4af37] hover:pl-2 transition-all duration-300 block">Our Collection</Link></li>
                                 <li><Link href="/about" className="hover:text-[#d4af37] hover:pl-2 transition-all duration-300 block">Our Story</Link></li>
-                                <li><Link href="/blog" className="hover:text-[#d4af37] hover:pl-2 transition-all duration-300 block">Blog</Link></li>
+                                <li><Link href="/blog" className="hover:text-[#d4af37] hover:pl-2 transition-all duration-300 block">Guides / Blog</Link></li>
                             </ul>
                         </div>
 
@@ -91,6 +93,11 @@ export function Footer() {
                                 <li>
                                     <Link href="/essential-oil-supplier-thane" className="hover:text-[#d4af37] hover:pl-2 transition-all duration-300 block leading-snug">
                                         Essential Oil Supplier Serving Thane
+                                    </Link>
+                                </li>
+                                <li>
+                                    <Link href="/essential-oil-supplier-navi-mumbai" className="hover:text-[#d4af37] hover:pl-2 transition-all duration-300 block leading-snug">
+                                        Essential Oil Supplier in Navi Mumbai
                                     </Link>
                                 </li>
                             </ul>

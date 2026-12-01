@@ -4,15 +4,17 @@ import Image from "next/image";
 import { Phone, MessageSquare, MapPin, Clock, Star, CheckCircle2, ShieldCheck, Sparkles, HelpCircle, ArrowRight } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Essential Oil Supplier in Mumbai | Soham Enterprises",
+  title: {
+    absolute: "Essential Oil Supplier in Mumbai | Soham Enterprises",
+  },
   description: "Source 100% pure & bulk essential oils in Mumbai from Soham Enterprises, Kalbadevi. Wholesale & retail supply for soaps, candles, spas & cosmetics.",
   alternates: {
-    canonical: "https://soham-enterprises.vercel.app/essential-oil-supplier-mumbai",
+    canonical: "https://sohamenterprises.vercel.app/essential-oil-supplier-mumbai",
   },
   openGraph: {
     title: "Essential Oil Supplier in Mumbai | Soham Enterprises",
     description: "Source 100% pure & bulk essential oils in Mumbai from Soham Enterprises, Kalbadevi. Wholesale & retail supply for soaps, candles, spas & cosmetics.",
-    url: "https://soham-enterprises.vercel.app/essential-oil-supplier-mumbai",
+    url: "https://sohamenterprises.vercel.app/essential-oil-supplier-mumbai",
     siteName: "Soham Enterprises",
     images: [
       {
@@ -38,9 +40,9 @@ const mumbaiJsonLd = {
   "@graph": [
     {
       "@type": "Store",
-      "@id": "https://soham-enterprises.vercel.app/#organization",
+      "@id": "https://sohamenterprises.vercel.app/#organization",
       "name": "Soham Enterprises",
-      "url": "https://soham-enterprises.vercel.app/",
+      "url": "https://sohamenterprises.vercel.app/",
       "telephone": "+919930996570",
       "foundingDate": "2014-06-03",
       "description": "Mumbai-based supplier of 100% pure essential oils, carrier oils, aromatherapy blends, perfume raw materials, and candle fragrance oils for wholesale and retail buyers.",
@@ -374,14 +376,35 @@ export default function MumbaiLocationPage() {
             Service Coverage Across Mumbai
           </h2>
           <p className="text-gray-700 leading-relaxed text-sm md:text-base mb-6">
-            Our storefront is centrally located in <strong>South Mumbai (400002)</strong>, making walk-in pickups convenient from Marine Lines, Charni Road, Masjid Bunder, CST, Fort, Lower Parel, and Worli. For buyers unable to visit Kalbadevi during business hours, we coordinate dispatch and supply across South &amp; Central Mumbai (Kalbadevi, Zaveri Bazaar, Princess Street, Crawford Market, Dadar, Prabhadevi, Sion, Kurla, Chembur), Western Suburbs (Bandra, Santacruz, Andheri, Jogeshwari, Goregaon, Malad, Kandivali, Borivali), and Eastern Suburbs &amp; Extended MMR (Ghatkopar, Powai, Mulund, Bhandup, and our dedicated{" "}
+            Our storefront is centrally located in <strong>South Mumbai (400002)</strong>, making walk-in pickups convenient from Marine Lines, Charni Road, Masjid Bunder, CST, Fort, Lower Parel, and Worli. For buyers unable to visit Kalbadevi during business hours, we coordinate dispatch and supply across South &amp; Central Mumbai (Kalbadevi, Zaveri Bazaar, Princess Street, Crawford Market, Dadar, Prabhadevi, Sion, Kurla, Chembur), Western Suburbs (Bandra, Santacruz, Andheri, Jogeshwari, Goregaon, Malad, Kandivali, Borivali), and Eastern Suburbs &amp; Extended MMR (Ghatkopar, Powai, Mulund, Bhandup, our dedicated{" "}
             <Link
               href="/essential-oil-supplier-thane"
               className="text-[#D4AF37] font-semibold underline hover:text-[#1A3C2F] transition-colors"
             >
               bulk essential oil supply in Thane, Maharashtra
+            </Link>{" "}
+            along with regular{" "}
+            <Link
+              href="/essential-oil-supplier-navi-mumbai"
+              className="text-[#D4AF37] font-semibold underline hover:text-[#1A3C2F] transition-colors"
+            >
+              bulk essential oil supply in Navi Mumbai and Taloja MIDC
             </Link>).
           </p>
+          <div className="flex flex-wrap gap-4 pt-4 border-t border-stone-200">
+            <Link
+              href="/essential-oil-supplier-thane"
+              className="inline-flex items-center gap-2 text-sm font-bold text-[#1A3C2F] hover:text-[#D4AF37] uppercase tracking-wider transition-colors"
+            >
+              Explore Thane Supply Hub <ArrowRight size={16} />
+            </Link>
+            <Link
+              href="/essential-oil-supplier-navi-mumbai"
+              className="inline-flex items-center gap-2 text-sm font-bold text-[#1A3C2F] hover:text-[#D4AF37] uppercase tracking-wider transition-colors"
+            >
+              Explore Navi Mumbai Supply Hub <ArrowRight size={16} />
+            </Link>
+          </div>
         </div>
       </section>
 

@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { MapPin, ArrowRight, Sparkles, Building2, Truck } from "lucide-react";
+import { ArrowRight, Sparkles, Building2, Truck, Factory } from "lucide-react";
 
 export function LocationHub() {
   return (
@@ -13,19 +13,19 @@ export function LocationHub() {
             Dedicated Location Hubs
           </h2>
           <p className="text-gray-600 text-sm md:text-base mt-2 font-light">
-            Whether visiting our historic South Mumbai storefront in person or arranging bulk courier delivery to your workshop in Thane, explore our regional supply hubs.
+            Whether visiting our historic South Mumbai storefront in person or arranging bulk courier delivery to your workshop in Thane or industrial units across Navi Mumbai, explore our regional supply hubs.
           </p>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-5xl mx-auto">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-6xl mx-auto">
           {/* Mumbai Location Card */}
-          <div className="bg-white rounded-3xl p-8 border border-stone-200 shadow-sm hover:shadow-xl hover:border-[#D4AF37]/60 transition-all duration-300 flex flex-col justify-between group">
+          <div className="bg-white rounded-3xl p-7 border border-stone-200 shadow-sm hover:shadow-xl hover:border-[#D4AF37]/60 transition-all duration-300 flex flex-col justify-between group">
             <div>
-              <div className="w-12 h-12 rounded-2xl bg-[#1A3C2F] text-[#D4AF37] flex items-center justify-center mb-6 shadow-md">
+              <div className="w-12 h-12 rounded-2xl bg-[#1A3C2F] text-[#D4AF37] flex items-center justify-center mb-5 shadow-md">
                 <Building2 size={24} />
               </div>
-              <span className="text-xs font-bold uppercase tracking-widest text-[#D4AF37]">South Mumbai • Storefront &amp; Pickup</span>
-              <h3 className="text-2xl font-serif text-[#1A3C2F] mt-2 mb-3">
+              <span className="text-[11px] font-bold uppercase tracking-widest text-[#D4AF37]">South Mumbai • Storefront &amp; Pickup</span>
+              <h3 className="text-xl font-serif text-[#1A3C2F] mt-2 mb-3">
                 <Link
                   href="/essential-oil-supplier-mumbai"
                   className="hover:text-[#D4AF37] transition-colors"
@@ -41,7 +41,7 @@ export function LocationHub() {
               <span className="text-xs text-stone-500 font-medium">Kalbadevi, Mumbai 400002</span>
               <Link
                 href="/essential-oil-supplier-mumbai"
-                className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-[#1A3C2F] group-hover:text-[#D4AF37] group-hover:translate-x-1 transition-all"
+                className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-widest text-[#1A3C2F] group-hover:text-[#D4AF37] group-hover:translate-x-1 transition-all"
               >
                 <span>Visit Mumbai Hub</span>
                 <ArrowRight size={14} />
@@ -50,13 +50,13 @@ export function LocationHub() {
           </div>
 
           {/* Thane Location Card */}
-          <div className="bg-white rounded-3xl p-8 border border-stone-200 shadow-sm hover:shadow-xl hover:border-[#D4AF37]/60 transition-all duration-300 flex flex-col justify-between group">
+          <div className="bg-white rounded-3xl p-7 border border-stone-200 shadow-sm hover:shadow-xl hover:border-[#D4AF37]/60 transition-all duration-300 flex flex-col justify-between group">
             <div>
-              <div className="w-12 h-12 rounded-2xl bg-[#1A3C2F] text-[#D4AF37] flex items-center justify-center mb-6 shadow-md">
+              <div className="w-12 h-12 rounded-2xl bg-[#1A3C2F] text-[#D4AF37] flex items-center justify-center mb-5 shadow-md">
                 <Truck size={24} />
               </div>
-              <span className="text-xs font-bold uppercase tracking-widest text-[#D4AF37]">Thane &amp; MMR • B2B &amp; Direct Dispatch</span>
-              <h3 className="text-2xl font-serif text-[#1A3C2F] mt-2 mb-3">
+              <span className="text-[11px] font-bold uppercase tracking-widest text-[#D4AF37]">Thane &amp; MMR • B2B &amp; Direct Dispatch</span>
+              <h3 className="text-xl font-serif text-[#1A3C2F] mt-2 mb-3">
                 <Link
                   href="/essential-oil-supplier-thane"
                   className="hover:text-[#D4AF37] transition-colors"
@@ -72,9 +72,40 @@ export function LocationHub() {
               <span className="text-xs text-stone-500 font-medium">Serving Thane &amp; MMR</span>
               <Link
                 href="/essential-oil-supplier-thane"
-                className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-[#1A3C2F] group-hover:text-[#D4AF37] group-hover:translate-x-1 transition-all"
+                className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-widest text-[#1A3C2F] group-hover:text-[#D4AF37] group-hover:translate-x-1 transition-all"
               >
                 <span>Visit Thane Hub</span>
+                <ArrowRight size={14} />
+              </Link>
+            </div>
+          </div>
+
+          {/* Navi Mumbai Location Card */}
+          <div className="bg-white rounded-3xl p-7 border border-stone-200 shadow-sm hover:shadow-xl hover:border-[#D4AF37]/60 transition-all duration-300 flex flex-col justify-between group">
+            <div>
+              <div className="w-12 h-12 rounded-2xl bg-[#1A3C2F] text-[#D4AF37] flex items-center justify-center mb-5 shadow-md">
+                <Factory size={24} />
+              </div>
+              <span className="text-[11px] font-bold uppercase tracking-widest text-[#D4AF37]">Navi Mumbai • Industrial &amp; MIDC Supply</span>
+              <h3 className="text-xl font-serif text-[#1A3C2F] mt-2 mb-3">
+                <Link
+                  href="/essential-oil-supplier-navi-mumbai"
+                  className="hover:text-[#D4AF37] transition-colors"
+                >
+                  Essential Oil Supplier in Navi Mumbai
+                </Link>
+              </h3>
+              <p className="text-gray-600 text-sm leading-relaxed mb-6 font-light">
+                Bulk pure essential oils, carrier oils, and fragrance compounds supplied to contract manufacturers, soap studios, and cosmetic units across Vashi, Turbhe, Rabale, and Taloja MIDC.
+              </p>
+            </div>
+            <div className="pt-4 border-t border-stone-100 flex items-center justify-between">
+              <span className="text-xs text-stone-500 font-medium">Turbhe, Rabale &amp; Taloja</span>
+              <Link
+                href="/essential-oil-supplier-navi-mumbai"
+                className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-widest text-[#1A3C2F] group-hover:text-[#D4AF37] group-hover:translate-x-1 transition-all"
+              >
+                <span>Visit Navi Mumbai Hub</span>
                 <ArrowRight size={14} />
               </Link>
             </div>

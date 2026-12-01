@@ -12,7 +12,7 @@ const links = [
   { name: "Home", href: "/" },
   { name: "Shop", href: "/products" },
   { name: "Our Story", href: "/about" },
-  { name: "Blog", href: "/blog" },
+  { name: "Guides / Blog", href: "/blog" },
   { name: "Contact", href: "/#contact" },
 ];
 
@@ -60,12 +60,12 @@ export function Navbar() {
           </Link>
 
           {/* Desktop Links */}
-          <div className="hidden md:flex items-center gap-8">
+          <div className="hidden md:flex items-center gap-6 lg:gap-8">
             {links.map((link) => (
               <Link
                 key={link.name}
                 href={link.href}
-                className="group relative text-xs font-bold tracking-[0.15em] uppercase text-foreground/70 hover:text-primary transition-colors py-2"
+                className="group relative text-xs font-bold tracking-[0.14em] uppercase text-foreground/70 hover:text-primary transition-colors py-2 whitespace-nowrap"
               >
                 {link.name}
                 <span className="absolute bottom-0 left-0 w-0 h-[2px] bg-secondary transition-all duration-300 ease-out group-hover:w-full" />
