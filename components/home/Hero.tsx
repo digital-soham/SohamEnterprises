@@ -34,17 +34,16 @@ export function Hero() {
             transition={{ duration: 0.8, delay: 0.15 }}
             className="mb-3 mt-12 text-primary font-medium tracking-wider text-base lg:text-lg flex items-center gap-2"
           >
-            <span>Wholesale Essential Oil Supplier & Manufacturer in Mumbai</span>
+            <span>Kalbadevi, Mumbai • B2B Bulk &amp; Trade Supply</span>
           </motion.div>
 
           <motion.h1
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.2 }}
-            className="text-4xl md:text-5xl lg:text-7xl font-serif font-bold text-primary mb-6 leading-[1.1]"
+            className="text-3xl md:text-5xl lg:text-6xl font-serif font-bold text-primary mb-6 leading-[1.12]"
           >
-            Pure Essential Oils <br />
-            <span className="italic font-light text-primary/80">& Natural Extracts.</span>
+            Essential Oils and Natural Raw Materials Supplier in Mumbai
           </motion.h1>
 
           <motion.p
@@ -53,21 +52,35 @@ export function Hero() {
             transition={{ duration: 0.8, delay: 0.4 }}
             className="text-base md:text-lg text-muted-foreground mb-8 leading-relaxed max-w-lg"
           >
-            Source 100% pure, lab-tested essential oils, carrier oils, and natural aromatic compounds in bulk. Certified quality with same-day Mumbai delivery and pan-India shipping.
+            Soham Enterprises supplies essential oils, carrier oils, and fragrance raw materials from Kalbadevi, Mumbai. Contact us for product details, sample enquiries, and bulk supply.
           </motion.p>
 
           <motion.div
              initial={{ opacity: 0, y: 20 }}
              animate={{ opacity: 1, y: 0 }}
              transition={{ duration: 0.8, delay: 0.6 }}
-             className="flex flex-wrap gap-4"
+             className="flex flex-wrap gap-3"
           >
-             <Link href="/products" className="w-full md:w-auto">
-                <button className="bg-primary text-white px-8 py-4 rounded-none border border-primary text-sm md:text-base font-medium transition-all hover:bg-primary/90 hover:shadow-xl flex items-center gap-3 w-full justify-center">
+             <Link href="/products" className="w-full sm:w-auto">
+                <button className="bg-primary text-white px-7 py-4 rounded-none border border-primary text-sm md:text-base font-medium transition-all hover:bg-primary/90 hover:shadow-xl flex items-center gap-3 w-full justify-center">
                   Explore Collection
                   <ArrowRight size={18} />
                 </button>
              </Link>
+             <a
+               href="https://wa.me/919930282855?text=Hello%20Soham%20Enterprises%2C%20I%20would%20like%20to%20enquire%20about%20bulk%20essential%20oils."
+               target="_blank"
+               rel="noopener noreferrer"
+               className="w-full sm:w-auto bg-[#25D366] text-white px-6 py-4 text-sm md:text-base font-medium transition-all hover:opacity-90 flex items-center justify-center gap-2"
+             >
+               WhatsApp Enquiry
+             </a>
+             <a
+               href="tel:+919930996570"
+               className="w-full sm:w-auto bg-white text-primary px-6 py-4 border border-primary/30 text-sm md:text-base font-medium transition-all hover:border-primary flex items-center justify-center gap-2"
+             >
+               Call +91 99309 96570
+             </a>
           </motion.div>
 
           {/* Quick Stats / Trust */}
@@ -80,17 +93,17 @@ export function Hero() {
             <div className="flex flex-col gap-1">
                 <div className="flex items-center gap-2 text-primary font-semibold">
                     <Leaf size={18} />
-                    <span>Organic</span>
+                    <span>Kalbadevi, Mumbai</span>
                 </div>
-                <span className="text-xs text-muted-foreground uppercase tracking-wider">Certified Pure</span>
+                <span className="text-xs text-muted-foreground uppercase tracking-wider">Established 2014</span>
             </div>
             <div className="w-[1px] h-8 bg-gray-200" />
             <div className="flex flex-col gap-1">
                 <div className="flex items-center gap-2 text-primary font-semibold">
                     <Droplets size={18} />
-                    <span>Potent</span>
+                    <span>B2B Wholesale</span>
                 </div>
-                <span className="text-xs text-muted-foreground uppercase tracking-wider">Therapeutic Grade</span>
+                <span className="text-xs text-muted-foreground uppercase tracking-wider">Bulk &amp; Sample Supply</span>
             </div>
           </motion.div>
         </div>
@@ -106,7 +119,7 @@ export function Hero() {
         >
             <Image
                 src="/hero-bg.png"
-                alt="Soham Enterprises Premium Essential Oils - Organic Distillery"
+                alt="Soham Enterprises Essential Oils and Raw Materials Supplier Mumbai"
                 fill
                 sizes="(max-width: 768px) 100vw, 50vw"
                 className="object-cover"

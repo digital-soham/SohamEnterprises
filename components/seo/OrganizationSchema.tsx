@@ -17,7 +17,7 @@ export const OrganizationSchema = () => {
           "width": 512,
           "height": 512
         },
-        "description": "Leading bulk supplier and manufacturer of pure essential oils, cold-pressed carrier oils, and natural fragrance extracts based in Mumbai, India.",
+        "description": "Wholesale supplier of essential oils, carrier oils, and fragrance raw materials based in Kalbadevi, Mumbai, India.",
         "foundingDate": "2014-06-03",
         "address": {
           "@type": "PostalAddress",

@@ -28,11 +28,11 @@ const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://sohamenterprises.ve
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: "Soham Enterprises | Pure Essential Oils Wholesale Supplier & Manufacturer Mumbai",
+    default: "Essential Oil Supplier in Mumbai | Soham Enterprises",
     template: "%s | Soham Enterprises"
   },
   applicationName: "Soham Enterprises",
-  description: "Leading Mumbai supplier and manufacturer of 100% pure essential oils, cold-pressed carrier oils, and natural fragrance extracts in bulk. Lab-tested GC/MS quality for aromatherapy, cosmetics, and pharmaceutical formulations. Contact: +91 99309 96570 / +91 99302 82855.",
+  description: "Soham Enterprises supplies essential oils, carrier oils, and fragrance raw materials from Kalbadevi, Mumbai. Contact us for product details and bulk supply enquiries: +91 99309 96570 / +91 99302 82855.",
   keywords: [
     "Essential Oils",
     "Carrier Oils",
@@ -44,7 +44,7 @@ export const metadata: Metadata = {
     "Essential Oil Supplier in Navi Mumbai",
     "Bulk Essential Oils India",
     "Aroma Chemicals Mumbai",
-    "Essential Oil Manufacturer Kalbadevi",
+    "Essential Oil Supplier Kalbadevi",
     "Soham Enterprises"
   ],
   authors: [{ name: "Soham Enterprises" }],
@@ -56,8 +56,8 @@ export const metadata: Metadata = {
     telephone: true,
   },
   openGraph: {
-    title: "Soham Enterprises | Pure Essential Oils Wholesale Supplier & Manufacturer Mumbai",
-    description: "Pure natural essential oils, cold-pressed carrier oils, and botanical extracts in bulk from Soham Enterprises, Kalbadevi, Mumbai.",
+    title: "Essential Oil Supplier in Mumbai | Soham Enterprises",
+    description: "Essential oils, carrier oils, and fragrance raw materials in bulk from Soham Enterprises, Kalbadevi, Mumbai.",
     url: siteUrl,
     siteName: "Soham Enterprises",
     images: [

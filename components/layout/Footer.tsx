@@ -77,6 +77,10 @@ export function Footer() {
                                 <li><Link href="/products" className="hover:text-[#d4af37] hover:pl-2 transition-all duration-300 block">Our Collection</Link></li>
                                 <li><Link href="/about" className="hover:text-[#d4af37] hover:pl-2 transition-all duration-300 block">Our Story</Link></li>
                                 <li><Link href="/blog" className="hover:text-[#d4af37] hover:pl-2 transition-all duration-300 block">Guides / Blog</Link></li>
+                                <li><Link href="/lemongrass-essential-oil-supplier" className="hover:text-[#d4af37] hover:pl-2 transition-all duration-300 block">Lemongrass Oil Bulk</Link></li>
+                                <li><Link href="/peppermint-essential-oil-supplier" className="hover:text-[#d4af37] hover:pl-2 transition-all duration-300 block">Peppermint Oil Bulk</Link></li>
+                                <li><Link href="/essential-oils-for-soap-manufacturers" className="hover:text-[#d4af37] hover:pl-2 transition-all duration-300 block">Soap Manufacturers</Link></li>
+                                <li><Link href="/essential-oils-for-candle-manufacturers" className="hover:text-[#d4af37] hover:pl-2 transition-all duration-300 block">Candle Manufacturers</Link></li>
                             </ul>
                         </div>
 

@@ -8,14 +8,14 @@ import { PurityGuides } from "@/components/home/PurityGuides";
 import { LocalBusinessJsonLd } from "next-seo";
 
 export const metadata: Metadata = {
-  title: "Pure Essential Oils Wholesale Supplier & Manufacturer Mumbai | Soham Enterprises",
-  description: "Buy 100% pure therapeutic grade essential oils, cold-pressed carrier oils, and natural extracts in bulk from Soham Enterprises, Kalbadevi, Mumbai. Same-day Mumbai dispatch & pan-India delivery.",
+  title: "Essential Oil Supplier in Mumbai | Soham Enterprises",
+  description: "Soham Enterprises supplies essential oils, carrier oils and fragrance raw materials from Kalbadevi, Mumbai. Contact us for product details and bulk supply enquiries.",
   alternates: {
     canonical: "/",
   },
   openGraph: {
-    title: "Pure Essential Oils Wholesale Supplier & Manufacturer Mumbai | Soham Enterprises",
-    description: "Premium wholesale supplier of pure essential oils, carrier oils, and aroma chemicals in Mumbai. COA tested, bulk orders, and trade samples available.",
+    title: "Essential Oil Supplier in Mumbai | Soham Enterprises",
+    description: "Soham Enterprises supplies essential oils, carrier oils and fragrance raw materials from Kalbadevi, Mumbai. Contact us for product details and bulk supply enquiries.",
     url: "/",
     type: "website",
     images: [
@@ -35,7 +35,7 @@ export default function Home() {
       <LocalBusinessJsonLd
         type="Store"
         name="Soham Enterprises"
-        description="Wholesale supplier of 100% pure therapeutic essential oils, cold-pressed carrier oils, and aroma chemicals based in Kalbadevi, Mumbai."
+        description="Wholesale supplier of essential oils, carrier oils, and fragrance raw materials based in Kalbadevi, Mumbai."
         url="https://sohamenterprises.vercel.app"
         telephone="+919930996570"
         address={{

@@ -1,21 +1,21 @@
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "About Us | Leading Essential Oils Manufacturer & Supplier Mumbai | Soham Enterprises",
-  description: "Established in 2014 in Kalbadevi, Mumbai, Soham Enterprises is a trusted manufacturer and wholesale supplier of pure essential oils, carrier oils, and botanical extracts.",
+  title: "About Us | Essential Oils Supplier Mumbai | Soham Enterprises",
+  description: "Established in 2014 in Kalbadevi, Mumbai, Soham Enterprises is a wholesale supplier of essential oils, carrier oils, and fragrance raw materials.",
   keywords: [
     "About Soham Enterprises",
-    "Essential Oil Manufacturer Mumbai",
+    "Essential Oil Supplier Mumbai",
     "Essential Oil Supplier Kalbadevi",
     "Bulk Essential Oil Company India",
-    "Ayurvedic Extracts Manufacturer"
+    "Botanical Extracts Supplier"
   ],
   alternates: {
     canonical: "/about",
   },
   openGraph: {
     title: "About Soham Enterprises | Pure Essential Oils Supplier Mumbai",
-    description: "Discover the heritage, quality standards, and distillation process of Soham Enterprises, supplying pure oils since 2014.",
+    description: "Discover the Kalbadevi, Mumbai roots and wholesale supply model of Soham Enterprises, supplying essential oils since 2014.",
     url: "/about",
     type: "website",
     images: [

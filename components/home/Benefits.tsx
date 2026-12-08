@@ -8,33 +8,33 @@ import { MandalaIcon } from "@/components/ui/MandalaIcon"; // Assuming created o
 const benefits = [
   {
     id: 1,
-    title: "100% Pure & Natural",
-    description: "Sourced directly from nature without any additives or synthetic fillers. We guarantee absolute purity in every drop.",
+    title: "Consistent B2B Supply",
+    description: "Sourcing essential oils, carrier oils, and fragrance raw materials for trade buyers, formulators, and commercial brands.",
     icon: Leaf,
     colSpan: "md:col-span-2",
     delay: 0.1
   },
   {
     id: 2,
-    title: "Lab Tested Quality",
-    description: "Rigorous GC/MS analysis ensures pharmaceutical grade standards.",
-    icon: Microscope,
+    title: "Documentation on Request",
+    description: "Product details, batch information, and available documentation shared clearly on enquiry.",
+    icon: ShieldCheck,
     colSpan: "md:col-span-1",
     delay: 0.2
   },
   {
     id: 3,
-    title: "Global Standards",
-    description: "Trusted by giants across 15+ countries.",
-    icon: Globe,
+    title: "Bulk & Sample Orders",
+    description: "Flexible supply options for sample evaluation and bulk commercial requirements.",
+    icon: Scale,
     colSpan: "md:col-span-1",
     delay: 0.3
   },
   {
     id: 4,
-    title: "Sustainable Processing",
-    description: "Eco-friendly extraction methods that preserve both potency and the planet.",
-    icon: Sprout,
+    title: "Kalbadevi, Mumbai Base",
+    description: "Operating from Old Hanuman Lane, Kalbadevi since 2014 with direct WhatsApp, phone, and email quotation support.",
+    icon: BadgeCheck,
     colSpan: "md:col-span-2",
     delay: 0.4
   },
@@ -95,7 +95,7 @@ export function Benefits() {
                 transition={{ delay: 0.3 }}
                 className="text-[#1A3C2F]/70 max-w-2xl text-sm lg:text-lg font-light leading-relaxed px-4"
              >
-                We refine nature's rawest elements into their most potent forms, combining traditional wisdom with modern scientific excellence.
+                Reliable sourcing, transparent product information, and responsive B2B quotation support from Kalbadevi, Mumbai.
              </motion.p>
         </div>
 
