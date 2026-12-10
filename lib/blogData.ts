@@ -609,4 +609,344 @@ export const blogPosts: BlogPost[] = [
       },
     ],
   },
+  {
+    id: "4",
+    title: "Essential Oil Usage Rates in Cold-Process Soap: A Chart for 20 Popular Oils",
+    seoTitle: "Essential Oil Usage Rates in Cold-Process Soap",
+    metaDescription:
+      "Essential oil usage rates for cold-process soap: a chart for 20 oils with percentages and grams per kg, plus tips to make scent last.",
+    slug: "essential-oil-usage-rate-in-soap",
+    category: "Candle & Soap",
+    relatedCategories: ["essential-oils", "carrier-oils"],
+    date: "2026-12-10",
+    updatedAt: "2026-12-10",
+    readTime: "6 min read",
+    excerpt:
+      "Most soap makers use about 2–3% essential oil by weight of the oils in the recipe (20–30 g per kg). Use this 20-oil starting rate chart, calculation formula, and scent-retention tips for cold-process soap.",
+    mainImage: "/images/blog/bulk-essential-oils-candle-soap-makers.webp",
+    mainImageAlt:
+      "Handmade cold-process soap bars beside amber wholesale essential oil bottles from Soham Enterprises in Kalbadevi, Mumbai",
+    author: {
+      name: "Soham Enterprises",
+      role: "Essential Oil & Raw Material Suppliers, Kalbadevi, Mumbai (Since 2014)",
+      avatar: "/logo.png",
+      type: "Organization",
+      url: "https://sohamenterprises.vercel.app",
+    },
+    content: [
+      {
+        type: "paragraph",
+        value:
+          "Short answer: most soap makers use about **2–3% essential oil** by weight of the oils in the recipe, which is **20–30 g of essential oil for every 1 kg of oils**. Strong oils such as [peppermint](/products/peppermint-oil), [ylang ylang](/products/ylang-ylang-oil) and [clove](/products/clove-oil-pg) need less, and citrus oils often need more because they fade. The chart below gives a starting rate for 20 oils.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        value: "How to calculate the usage rate",
+      },
+      {
+        type: "paragraph",
+        value:
+          "Usage rate in cold-process soap is counted against the **total weight of oils and butters** in your recipe, not the total weight of the finished soap and not the weight of lye or water.",
+      },
+      {
+        type: "list",
+        value: "Formula: oil weight (g) × usage rate (%) = essential oil needed (g)",
+        items: [
+          "1,000 g of oils at 3% = 1,000 × 0.03 = **30 g essential oil**",
+          "2,500 g of oils at 2% = 2,500 × 0.02 = **50 g essential oil**",
+          "5,000 g of oils at 1.5% = 5,000 × 0.015 = **75 g essential oil**",
+        ],
+      },
+      {
+        type: "paragraph",
+        value:
+          "Weigh essential oil on a scale. Measuring by spoon or by drops gives different amounts for each oil, because oils differ in density and drop size.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        value: "Essential oil usage rate chart for cold-process soap",
+      },
+      {
+        type: "paragraph",
+        value:
+          "These are **typical starting ranges** used by soap makers, as a percentage of oil weight. They are not legal limits. Always confirm the allowed level for your exact oil and grade in the current IFRA standard (rinse-off products, Category 9) and in your supplier’s safety data sheet.",
+      },
+      {
+        type: "table",
+        caption: "20 Popular Essential Oils — Starting Usage Rates for Cold-Process Soap",
+        table: {
+          headers: [
+            "Oil",
+            "Scent profile",
+            "Typical rate (% of oil weight)",
+            "Grams per 1 kg of oils",
+            "Notes",
+          ],
+          rows: [
+            [
+              "[Lavender](/products/lavender-oil)",
+              "Floral, herbal",
+              "2–3%",
+              "20–30 g",
+              "Reliable and holds well. Blends with almost everything.",
+            ],
+            [
+              "[Tea tree](/products/tea-tree-oil)",
+              "Medicinal, fresh",
+              "2–3%",
+              "20–30 g",
+              "Scent softens during cure. Often paired with lavender or eucalyptus.",
+            ],
+            [
+              "[Peppermint](/products/peppermint-oil)",
+              "Cool, minty",
+              "1–2%",
+              "10–20 g",
+              "Very strong. Higher rates can feel tingly on skin.",
+            ],
+            [
+              "[Eucalyptus](/products/eucalyptus-oil)",
+              "Camphor, fresh",
+              "2–3%",
+              "20–30 g",
+              "Fades over time. Blend with peppermint or a base note to extend it.",
+            ],
+            [
+              "[Lemongrass](/products/lemongrass-oil)",
+              "Lemony, grassy",
+              "1.5–2.5%",
+              "15–25 g",
+              "Can speed up trace. Citral-rich, so stay moderate.",
+            ],
+            [
+              "[Rosemary](/products/rosemary-oil)",
+              "Herbal, camphor",
+              "1.5–2.5%",
+              "15–25 g",
+              "Popular for hair and kitchen bars. Strong.",
+            ],
+            [
+              "[Sweet orange](/products/orange-oil)",
+              "Bright citrus",
+              "3–5%",
+              "30–50 g",
+              "Fades quickly. Pair with a base note such as cedarwood or patchouli.",
+            ],
+            [
+              "[Lemon](/products/lemon-oil)",
+              "Sharp citrus",
+              "3–4%",
+              "30–40 g",
+              "Fades fast. Fresh stock matters.",
+            ],
+            [
+              "[Bergamot](/products/bergamot-oil)",
+              "Citrus, floral",
+              "2–3%",
+              "20–30 g",
+              "Check the grade and IFRA limit. Cold-pressed bergamot can be phototoxic.",
+            ],
+            [
+              "[Geranium](/products/geranium-oil)",
+              "Rosy, green",
+              "2–3%",
+              "20–30 g",
+              "Holds well and is good for floral blends.",
+            ],
+            [
+              "[Palmarosa](/products/palmrosa-oil)",
+              "Rosy, lemony",
+              "2–3%",
+              "20–30 g",
+              "Gentle floral. A common substitute for rose.",
+            ],
+            [
+              "[Citronella](/products/citronella-oil)",
+              "Grassy, lemony",
+              "2–3%",
+              "20–30 g",
+              "Common in Indian bath bars. Scent fades moderately.",
+            ],
+            [
+              "[Ylang ylang](/products/ylang-ylang-oil)",
+              "Sweet, heavy floral",
+              "1–2%",
+              "10–20 g",
+              "Strong and can speed up trace.",
+            ],
+            [
+              "[Patchouli](/products/patcholi-oil)",
+              "Earthy, deep",
+              "2–3%",
+              "20–30 g",
+              "Base note that helps scent last. Start low, since it is powerful.",
+            ],
+            [
+              "[Cedarwood](/products/cedar-wood-oil)",
+              "Woody, dry",
+              "2–3%",
+              "20–30 g",
+              "A good anchor for citrus blends.",
+            ],
+            [
+              "Sandalwood",
+              "Soft, woody, sweet",
+              "2–3%",
+              "20–30 g",
+              "Holds well. Premium price, so verify quality before buying.",
+            ],
+            [
+              "[Frankincense](/products/frankincense-myrrh)",
+              "Resinous, fresh",
+              "1–2%",
+              "10–20 g",
+              "Use sparingly. Best in blends.",
+            ],
+            [
+              "[Cinnamon leaf](/products/cinnamon-leaf-oil)",
+              "Warm, spicy",
+              "0.5–1%",
+              "5–10 g",
+              "Contains eugenol, which can irritate skin. Keep very low.",
+            ],
+            [
+              "[Clove bud](/products/clove-oil-pg)",
+              "Sharp, spicy",
+              "0.5–1%",
+              "5–10 g",
+              "Eugenol-rich. Can accelerate trace and darken soap.",
+            ],
+            [
+              "[Ajowain (thymol-rich)](/products/ajowain-oil)",
+              "Herbal, medicinal",
+              "0.5–1%",
+              "5–10 g",
+              "Thymol can irritate skin. Keep very low, blend with milder oils and patch-test.",
+            ],
+          ],
+        },
+      },
+      {
+        type: "paragraph",
+        value:
+          "**Tip for blends:** the total of all oils in a blend should still stay within the sensible range. For example, a lavender, cedarwood and orange blend at a combined 3% is usually enough. Adding 3% of each oil makes a 9% load, which is too much.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        value: "Why the same rate smells different in different soaps",
+      },
+      {
+        type: "paragraph",
+        value:
+          "Two soaps with the same percentage can smell quite different. The main reasons:",
+      },
+      {
+        type: "list",
+        items: [
+          "**Top notes fade faster.** Citrus and mint oils evaporate and react during saponification and cure. Base notes such as patchouli, cedarwood and sandalwood last longer.",
+          "**Recipe matters.** Soap with a high share of olive oil, castor oil or butters can mute or round the scent differently from a coconut-heavy bar.",
+          "**Temperature matters.** Hot soap batter drives scent off. Add essential oil at light trace, when the batter is just starting to thicken.",
+          "**Cure time matters.** Most bars settle after 4–6 weeks of curing. Judge scent after cure, not on day one.",
+          "**Age and storage of the oil matter.** Old citrus oils and oils stored in warm, bright places smell weaker and can behave differently.",
+        ],
+      },
+      {
+        type: "heading",
+        level: 2,
+        value: "How to make scent last longer",
+      },
+      {
+        type: "list",
+        items: [
+          "1. Blend top notes (citrus, mint, eucalyptus) with a base note such as patchouli, cedarwood or sandalwood.",
+          "2. Add a small amount of kaolin or bentonite clay to the batter, which some soap makers use to help hold fragrance. Test it on a small batch first.",
+          "3. Add essential oil at light trace, mix well, and pour promptly.",
+          "4. Keep bars cool and out of direct sunlight while curing and in storage.",
+          "5. Buy fresh oil in an amount you will use within a few months.",
+        ],
+      },
+      {
+        type: "heading",
+        level: 2,
+        value: "Oils that behave differently in soap",
+      },
+      {
+        type: "list",
+        items: [
+          "**Accelerators (speed up trace):** clove, cinnamon, ylang ylang and some floral and spicy oils. Mix at a cooler temperature and work quickly, or add these oils at the end.",
+          "**Colour changers:** vanilla-containing blends and some spicy oils can darken soap over time.",
+          "**Skin irritants at higher levels:** oils rich in eugenol, thymol or cinnamaldehyde (clove, cinnamon, ajowain, thyme). Stay at the low end of the range.",
+          "**Citrus:** needs a higher rate but still fades, so pair with a base note.",
+        ],
+      },
+      {
+        type: "heading",
+        level: 2,
+        value: "Quick note on melt-and-pour soap",
+      },
+      {
+        type: "paragraph",
+        value:
+          "Melt-and-pour is calculated against the weight of the soap base, not oils. Many makers use roughly 1–3% essential oil, depending on the oil and how strong a scent they want. Add the oil after melting and cooling the base slightly, because high heat drives scent off.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        value: "Safety and good practice",
+      },
+      {
+        type: "list",
+        items: [
+          "**Patch-test** any new bar on a small area of skin before selling or gifting it.",
+          "Use the **IFRA standard** and your supplier’s safety data sheet for the exact oil and batch, since limits depend on the oil, its composition and the product category.",
+          "Avoid essential oils you cannot get documentation for. A supplier who can share a certificate of analysis (COA) or test report for the batch makes your life easier.",
+          "If you plan to sell soap commercially in India, check the current cosmetic licensing, labelling and ingredient-declaration rules that apply to you.",
+          "Keep essential oils away from children and pets, and store them in dark, tightly closed bottles.",
+        ],
+      },
+      {
+        type: "heading",
+        level: 2,
+        value: "Frequently asked questions",
+      },
+      {
+        type: "paragraph",
+        value:
+          "**How much essential oil do I need per kg of cold-process soap?** A batch made with 1 kg of oils produces roughly 1.4–1.5 kg of finished soap, depending on the recipe. At 3% of oil weight, that is 30 g of essential oil, which works out to about 20 g per kg of finished soap.",
+      },
+      {
+        type: "paragraph",
+        value:
+          "**Can I use more essential oil for a stronger scent?** Usually not. More essential oil mainly raises the risk of skin irritation, accelerated trace and a harsh smell, and it does not always make the scent last longer. A better route is to blend in a base note, use fresher oil and cure the bars properly.",
+      },
+      {
+        type: "paragraph",
+        value:
+          "**Why does my soap smell weak after curing?** Common reasons are citrus or mint oils that fade, oil added at too high a batter temperature, old or poorly stored oil, or a blend with no base note. Try adding a base note and fresher oil on the next batch.",
+      },
+      {
+        type: "paragraph",
+        value:
+          "**Are fragrance oils used at the same rate as essential oils?** Not necessarily. Each fragrance oil has its own recommended maximum for soap, set by the manufacturer. Follow the supplier’s documented maximum for that specific oil.",
+      },
+      {
+        type: "paragraph",
+        value:
+          "**Can I use a different rate for facial bars?** Facial and sensitive-skin bars are usually made with lower rates, often around 1% or less, and with milder oils. Patch-test them carefully.",
+      },
+      {
+        type: "cta",
+        value: "Need oils for your soap line?",
+        caption:
+          "Soham Enterprises supplies essential oils, carrier oils and fragrance raw materials from Kalbadevi, Mumbai, in trial packs and bulk quantities. For samples or a quotation, message us on WhatsApp at +91 99302 82855 or call +91 99309 96570.",
+        href: "/#contact",
+        buttonLabel: "Request Samples / Quote",
+        secondaryHref: "/essential-oils-for-soap-manufacturers",
+        secondaryLabel: "Essential Oils for Soap Makers",
+      },
+    ],
+  },
 ];
