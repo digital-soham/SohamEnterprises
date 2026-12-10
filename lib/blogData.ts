@@ -67,7 +67,7 @@ export const blogPosts: BlogPost[] = [
       role: "GC/MS & COA Lab Verification",
       avatar: "/logo.png",
       type: "Organization",
-      url: "https://sohamenterprises.vercel.app",
+      url: "https://soham-enterprises.vercel.app",
     },
     content: [
       {
@@ -266,7 +266,7 @@ export const blogPosts: BlogPost[] = [
       role: "Botanical Formulation Advisory",
       avatar: "/logo.png",
       type: "Organization",
-      url: "https://sohamenterprises.vercel.app",
+      url: "https://soham-enterprises.vercel.app",
     },
     content: [
       {
@@ -460,7 +460,7 @@ export const blogPosts: BlogPost[] = [
       role: "Industrial Fragrance & Bulk Supply",
       avatar: "/logo.png",
       type: "Organization",
-      url: "https://sohamenterprises.vercel.app",
+      url: "https://soham-enterprises.vercel.app",
     },
     content: [
       {
@@ -631,7 +631,7 @@ export const blogPosts: BlogPost[] = [
       role: "Essential Oil & Raw Material Suppliers, Kalbadevi, Mumbai (Since 2014)",
       avatar: "/logo.png",
       type: "Organization",
-      url: "https://sohamenterprises.vercel.app",
+      url: "https://soham-enterprises.vercel.app",
     },
     content: [
       {

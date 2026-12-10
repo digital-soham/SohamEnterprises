@@ -6,7 +6,7 @@ interface ProductSchemaProps {
 }
 
 export const ProductSchema: React.FC<ProductSchemaProps> = ({ products }) => {
-  const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://sohamenterprises.vercel.app";
+  const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://soham-enterprises.vercel.app";
 
   const schema = {
     "@context": "https://schema.org",

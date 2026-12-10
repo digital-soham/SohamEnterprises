@@ -40,7 +40,7 @@ export const metadata: Metadata = {
 };
 
 export default function BlogIndexPage() {
-  const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://sohamenterprises.vercel.app";
+  const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://soham-enterprises.vercel.app";
 
   const breadcrumbSchema = {
     "@context": "https://schema.org",

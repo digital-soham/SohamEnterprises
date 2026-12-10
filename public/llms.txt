@@ -11,7 +11,7 @@ Soham Enterprises (Est. 2014, Mumbai, Maharashtra, India) is a premier manufactu
 - **Official Email**: sohamessentialoilsofficial@gmail.com
 - **Operating Hours**: Monday – Saturday, 11:30 AM – 6:00 PM (Closed Sundays)
 - **Google Business Profile**: https://maps.google.com/maps?cid=4273157469694114729
-- **Website**: https://sohamenterprises.vercel.app
+- **Website**: https://soham-enterprises.vercel.app
 - **Location**: Kalbadevi, Mumbai, Maharashtra, India (Est. 2014)
 
 ## Core Product Categories & Catalog (80+ Items)
@@ -36,5 +36,5 @@ Soham Enterprises (Est. 2014, Mumbai, Maharashtra, India) is a premier manufactu
 - **Commercial Bulk**: 5kg carboys, 25kg HDPE cans, and 200kg industrial steel drums.
 - **Mumbai Delivery**: Same-day pickup from Kalbadevi trade center or local courier delivery.
 - **National Dispatch**: Pan-India door-to-door cargo and express courier logistics.
-- **Full Digital Catalog**: https://sohamenterprises.vercel.app/products
-- **Formulation & Sourcing Blog**: https://sohamenterprises.vercel.app/blog
+- **Full Digital Catalog**: https://soham-enterprises.vercel.app/products
+- **Formulation & Sourcing Blog**: https://soham-enterprises.vercel.app/blog

@@ -65,7 +65,7 @@ export default async function CategoryPage({ params }: { params: Promise<{ categ
   const categoryProducts = getProductsByCategory(category);
   const categoryGuides = blogPosts.filter((p) => p.relatedCategories.includes(category));
   const guidesToShow = categoryGuides.length > 0 ? categoryGuides : blogPosts.slice(0, 1);
-  const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://sohamenterprises.vercel.app";
+  const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://soham-enterprises.vercel.app";
 
   const breadcrumbSchema = {
     "@context": "https://schema.org",

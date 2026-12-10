@@ -9,12 +9,12 @@ export const metadata: Metadata = {
   },
   description: "Bulk & pure essential oil supplier serving Navi Mumbai, Turbhe, Rabale & Taloja MIDC. Source lavender, eucalyptus & candle fragrance oils from Mumbai.",
   alternates: {
-    canonical: "https://sohamenterprises.vercel.app/essential-oil-supplier-navi-mumbai",
+    canonical: "https://soham-enterprises.vercel.app/essential-oil-supplier-navi-mumbai",
   },
   openGraph: {
     title: "Essential Oil Supplier in Navi Mumbai | Soham Enterprises",
     description: "Bulk & pure essential oil supplier serving Navi Mumbai, Turbhe, Rabale & Taloja MIDC. Source lavender, eucalyptus & candle fragrance oils from Mumbai.",
-    url: "https://sohamenterprises.vercel.app/essential-oil-supplier-navi-mumbai",
+    url: "https://soham-enterprises.vercel.app/essential-oil-supplier-navi-mumbai",
     siteName: "Soham Enterprises",
     images: [
       {
@@ -40,9 +40,9 @@ const naviMumbaiJsonLd = {
   "@graph": [
     {
       "@type": "Store",
-      "@id": "https://sohamenterprises.vercel.app/#organization",
+      "@id": "https://soham-enterprises.vercel.app/#organization",
       "name": "Soham Enterprises",
-      "url": "https://sohamenterprises.vercel.app/essential-oil-supplier-navi-mumbai",
+      "url": "https://soham-enterprises.vercel.app/essential-oil-supplier-navi-mumbai",
       "telephone": "+919930996570",
       "foundingDate": "2014-06-03",
       "description": "Supplier of 100% pure essential oils, carrier oils, candle fragrance oils, and perfume raw materials serving manufacturers, spas, and businesses in Navi Mumbai, Turbhe, Rabale, and Taloja MIDC from Kalbadevi, Mumbai.",

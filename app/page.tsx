@@ -36,7 +36,7 @@ export default function Home() {
         type="Store"
         name="Soham Enterprises"
         description="Wholesale supplier of essential oils, carrier oils, and fragrance raw materials based in Kalbadevi, Mumbai."
-        url="https://sohamenterprises.vercel.app"
+        url="https://soham-enterprises.vercel.app"
         telephone="+919930996570"
         address={{
           streetAddress: '20/24 Old Hanuman Lane, 2nd Floor, Near K M Chavan Tailor, Kalbadevi',
@@ -50,8 +50,8 @@ export default function Home() {
           longitude: 72.828613,
         }}
         image={[
-          'https://sohamenterprises.vercel.app/logo.png',
-          'https://sohamenterprises.vercel.app/hero-bg.png'
+          'https://soham-enterprises.vercel.app/logo.png',
+          'https://soham-enterprises.vercel.app/hero-bg.png'
         ]}
       />
       <Hero />

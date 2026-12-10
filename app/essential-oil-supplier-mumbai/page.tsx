@@ -9,12 +9,12 @@ export const metadata: Metadata = {
   },
   description: "Source 100% pure & bulk essential oils in Mumbai from Soham Enterprises, Kalbadevi. Wholesale & retail supply for soaps, candles, spas & cosmetics.",
   alternates: {
-    canonical: "https://sohamenterprises.vercel.app/essential-oil-supplier-mumbai",
+    canonical: "https://soham-enterprises.vercel.app/essential-oil-supplier-mumbai",
   },
   openGraph: {
     title: "Essential Oil Supplier in Mumbai | Soham Enterprises",
     description: "Source 100% pure & bulk essential oils in Mumbai from Soham Enterprises, Kalbadevi. Wholesale & retail supply for soaps, candles, spas & cosmetics.",
-    url: "https://sohamenterprises.vercel.app/essential-oil-supplier-mumbai",
+    url: "https://soham-enterprises.vercel.app/essential-oil-supplier-mumbai",
     siteName: "Soham Enterprises",
     images: [
       {
@@ -40,9 +40,9 @@ const mumbaiJsonLd = {
   "@graph": [
     {
       "@type": "Store",
-      "@id": "https://sohamenterprises.vercel.app/#organization",
+      "@id": "https://soham-enterprises.vercel.app/#organization",
       "name": "Soham Enterprises",
-      "url": "https://sohamenterprises.vercel.app/",
+      "url": "https://soham-enterprises.vercel.app/",
       "telephone": "+919930996570",
       "foundingDate": "2014-06-03",
       "description": "Mumbai-based supplier of 100% pure essential oils, carrier oils, aromatherapy blends, perfume raw materials, and candle fragrance oils for wholesale and retail buyers.",

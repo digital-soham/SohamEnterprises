@@ -122,7 +122,7 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
     .filter((p): p is typeof product => Boolean(p && p.name !== product.name))
     .slice(0, 3);
 
-  const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://sohamenterprises.vercel.app";
+  const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://soham-enterprises.vercel.app";
 
   return (
     <main className="min-h-screen bg-[#fdfcf8] pt-28 pb-20">

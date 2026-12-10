@@ -60,7 +60,7 @@ export function B2BLandingPage({
   relatedLinks,
   whatsappPrefill,
 }: B2BLandingPageProps) {
-  const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://sohamenterprises.vercel.app";
+  const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://soham-enterprises.vercel.app";
   const whatsappUrl = `https://wa.me/919930282855?text=${encodeURIComponent(whatsappPrefill)}`;
 
   const breadcrumbSchema = {
