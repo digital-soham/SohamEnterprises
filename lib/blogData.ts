@@ -612,7 +612,7 @@ export const blogPosts: BlogPost[] = [
   {
     id: "4",
     title: "Essential Oil Usage Rates in Cold-Process Soap: A Chart for 20 Popular Oils",
-    seoTitle: "Essential Oil Usage Rates in Cold-Process Soap",
+    seoTitle: "Essential Oil Usage Rates in Soap",
     metaDescription:
       "Essential oil usage rates for cold-process soap: a chart for 20 oils with percentages and grams per kg, plus tips to make scent last.",
     slug: "essential-oil-usage-rate-in-soap",
@@ -946,6 +946,319 @@ export const blogPosts: BlogPost[] = [
         buttonLabel: "Request Samples / Quote",
         secondaryHref: "/essential-oils-for-soap-manufacturers",
         secondaryLabel: "Essential Oils for Soap Makers",
+      },
+    ],
+  },
+  {
+    id: "5",
+    title: "Fragrance Load in Soy Candles: How Much Fragrance Oil to Use (and How to Fix Weak Scent Throw)",
+    seoTitle: "Fragrance Load in Soy Candles: Usage Chart & Scent Throw Guide",
+    metaDescription:
+      "How much fragrance oil to use in soy candles: load chart by candle type, how to add it, and how to fix weak scent throw.",
+    slug: "fragrance-load-soy-candles",
+    category: "Candle & Soap",
+    relatedCategories: ["essential-oils", "aroma-chemicals"],
+    date: "2026-12-15",
+    updatedAt: "2026-12-15",
+    readTime: "6 min read",
+    excerpt:
+      "Most soy container candles use about 6–10% fragrance oil by weight of the wax (60–100 g per kg). Learn the formula, load chart by candle type, step-by-step pour temperatures, and how to fix weak scent throw.",
+    mainImage: "/images/blog/bulk-essential-oils-candle-soap-makers.webp",
+    mainImageAlt:
+      "Soy wax candles beside amber essential oil and fragrance oil bottles from Soham Enterprises in Kalbadevi, Mumbai",
+    author: {
+      name: "Soham Enterprises",
+      role: "Essential Oil & Fragrance Oil Suppliers, Kalbadevi, Mumbai (Since 2014)",
+      avatar: "/logo.png",
+      type: "Organization",
+      url: "https://soham-enterprises.vercel.app",
+    },
+    content: [
+      {
+        type: "paragraph",
+        value:
+          "Short answer: Most soy container candles use about **6–10% fragrance oil** by weight of the wax, which is **60–100 g of fragrance oil for every 1 kg of wax**. Start at 6–8%, test, and never go above the maximum your wax supplier states. More fragrance does not always mean more scent: wick size, temperature, and cure time often matter more than the percentage.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        value: "What is fragrance load?",
+      },
+      {
+        type: "paragraph",
+        value:
+          "Fragrance load is the weight of [fragrance oils](/products/category/essential-oils) as a percentage of the weight of the wax.",
+      },
+      {
+        type: "list",
+        value: "Formula: wax weight (g) × fragrance load (%) = fragrance oil needed (g)",
+        items: [
+          "500 g of wax at 8% = 500 × 0.08 = **40 g fragrance oil**",
+          "1,000 g of wax at 6% = 1,000 × 0.06 = **60 g fragrance oil**",
+          "2,000 g of wax at 10% = 2,000 × 0.10 = **200 g fragrance oil**",
+        ],
+      },
+      {
+        type: "paragraph",
+        value:
+          "Weigh both on a scale. Count only the wax, not the jar, wick, or dye.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        value: "Cold throw and hot throw",
+      },
+      {
+        type: "list",
+        items: [
+          "**Cold Throw:** How strongly an unlit candle smells, in the jar or across a room.",
+          "**Hot Throw:** How strongly the candle smells while burning.",
+        ],
+      },
+      {
+        type: "paragraph",
+        value:
+          "A candle can smell lovely unlit and weak when burning, or the other way round. Always test both.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        value: "Fragrance load chart by candle type",
+      },
+      {
+        type: "paragraph",
+        value:
+          "These are **typical ranges, not rules**. Every wax has its own maximum, so always follow your wax supplier’s data sheet.",
+      },
+      {
+        type: "table",
+        caption: "Fragrance Load Chart by Candle Type — Typical Starting Ranges",
+        table: {
+          headers: [
+            "Candle type",
+            "Typical load (% of wax weight)",
+            "Grams per 1 kg of wax",
+            "Notes",
+          ],
+          rows: [
+            [
+              "Soy wax, container",
+              "6–10%",
+              "60–100 g",
+              "Start at 6–8%. Many soy waxes top out around 10%.",
+            ],
+            [
+              "Coconut-soy or soy blend, container",
+              "6–10%",
+              "60–100 g",
+              "Blends often hold scent well. Follow the supplier’s maximum.",
+            ],
+            [
+              "Paraffin, container",
+              "6–10%",
+              "60–100 g",
+              "Usually throws strongly. Check the wax’s maximum.",
+            ],
+            [
+              "Pillars and molded candles",
+              "3–6%",
+              "30–60 g",
+              "Too much fragrance can soften the candle and make oil seep out.",
+            ],
+            [
+              "Beeswax",
+              "3–6%",
+              "30–60 g",
+              "Beeswax has its own honey scent, which mixes with the fragrance.",
+            ],
+            [
+              "Wax melts and tarts",
+              "8–12%",
+              "80–120 g",
+              "No wick, so higher loads are common. Check the wax’s maximum.",
+            ],
+            [
+              "Essential-oil-only candles",
+              "3–6%",
+              "30–60 g",
+              "Many essential oils burn off quickly and throw weakly. Test carefully.",
+            ],
+          ],
+        },
+      },
+      {
+        type: "list",
+        value: "Why adding more fragrance does not fix a weak scent",
+        items: [
+          "**Sweating:** droplets of oil on the surface of the candle.",
+          "**Oil pooling:** fragrance oil collecting on top or at the edges.",
+          "**Soot and a mushrooming wick:** too much fuel for the flame.",
+          "**Poor burn quality and a higher fire risk.**",
+        ],
+      },
+      {
+        type: "paragraph",
+        value:
+          "Wax can only hold a certain amount of fragrance. Beyond that point, adding more causes the issues above. The cheaper and safer fix is usually a better wick, a longer cure, or a better-suited fragrance oil.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        value: "Step by step: how to add fragrance to soy wax",
+      },
+      {
+        type: "list",
+        items: [
+          "1. **Melt the wax** to the temperature your supplier recommends. For many soy waxes this is around **80–85°C**.",
+          "2. **Add the fragrance oil** and stir gently for about **two minutes**, scraping the sides and bottom of the pot.",
+          "3. **Let the wax cool** to the pour temperature on the data sheet. For many container soy waxes this is around **50–60°C**.",
+          "4. **Pour into jars** with the wick centred, and let the candles cool slowly at room temperature, away from drafts.",
+          "5. **Cure the candles.** Most makers wait at least **1–2 weeks** before judging the scent.",
+          "6. **Do a test burn** before selling.",
+        ],
+      },
+      {
+        type: "quote",
+        value:
+          "Flash point rule: Always check the fragrance oil’s flash point. The wax temperature when you add the fragrance should stay below it. Control melt, fragrance-add, and pour temperatures with a digital probe thermometer.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        value: "Troubleshooting weak scent throw",
+      },
+      {
+        type: "table",
+        caption: "Candle Scent Throw & Burn Troubleshooting Guide",
+        table: {
+          headers: ["Problem", "Likely cause", "What to try"],
+          rows: [
+            [
+              "**Weak cold throw**",
+              "Cure time too short, low load, fragrance not suited to candles",
+              "Cure longer, test a slightly higher load within the wax’s limit, use a candle-tested fragrance oil",
+            ],
+            [
+              "**Weak hot throw**",
+              "Wick too small, low load, fragrance burning off",
+              "Test a larger wick, test a slightly higher load, check your add and pour temperatures",
+            ],
+            [
+              "**Scent fades after the first hour**",
+              "Top-note fragrance (citrus, fresh) flashing off",
+              "Choose a blend with base notes, or a fragrance designed for candles",
+            ],
+            [
+              "**Sweating (droplets)**",
+              "Load too high, poor mixing, temperature swings",
+              "Reduce the load by 1%, stir well, cool in a stable room",
+            ],
+            [
+              "**Soot or mushrooming wick**",
+              "Wick too large, load too high",
+              "Use a smaller wick, reduce the load",
+            ],
+            [
+              "**Tunneling**",
+              "Wick too small, or first burn too short",
+              "Use a larger wick, let the first burn reach the edges",
+            ],
+          ],
+        },
+      },
+      {
+        type: "heading",
+        level: 2,
+        value: "The wick matters as much as the fragrance",
+      },
+      {
+        type: "paragraph",
+        value:
+          "Fragrance changes how a candle burns, so a wick that works for an unscented candle may not work once you add 8% fragrance. Test wicks for each jar diameter, wax, and fragrance combination. A wick that is too small gives weak hot throw; a wick that is too large gives soot and a short life.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        value: "Choosing fragrance oils that work in candles",
+      },
+      {
+        type: "list",
+        items: [
+          "Use **candle-tested fragrance oils** with a data sheet that states the flash point and the recommended maximum load.",
+          "Woody, musk, vanilla, amber, and spice blends often throw strongly. Citrus and very fresh blends often fade faster.",
+          "Do not assume an oil that works in soap or perfume will work in a candle. Test each one.",
+          "Essential oils have lower flash points and often throw weakly in candles, so test small batches first.",
+        ],
+      },
+      {
+        type: "heading",
+        level: 2,
+        value: "The best method: run your own test",
+      },
+      {
+        type: "list",
+        items: [
+          "1. Make three jars with the same wax, wick, and jar, at **6%, 8%, and 10% load**.",
+          "2. Label each one and cure for **1–2 weeks**.",
+          "3. Smell them unlit, then burn each for about **3 hours** in a closed room.",
+          "4. Record cold throw, hot throw, wax pool, soot, and any sweating.",
+          "5. Choose the **lowest load that gives good throw**. It performs well and saves money on fragrance in every candle you make.",
+        ],
+      },
+      {
+        type: "heading",
+        level: 2,
+        value: "Safety and good practice",
+      },
+      {
+        type: "list",
+        items: [
+          "Follow the fragrance oil’s data sheet for the flash point and the maximum load.",
+          "**Never leave a burning candle unattended.** Trim the wick to about **5 mm** before each burn.",
+          "Keep candles away from flammable items, children, and pets.",
+          "Check the IFRA standard and the current labelling and warning requirements that apply to the candles you sell.",
+          "In hot weather, store and ship candles in cool conditions, since soft wax can lead to sweating and damaged jars.",
+        ],
+      },
+      {
+        type: "heading",
+        level: 2,
+        value: "Frequently asked questions",
+      },
+      {
+        type: "paragraph",
+        value:
+          "**How much fragrance oil do I need for 500 g of wax?** At 6% you need 30 g, at 8% you need 40 g, and at 10% you need 50 g.",
+      },
+      {
+        type: "paragraph",
+        value:
+          "**Can I use more than 10% fragrance oil in soy wax?** Only if your wax supplier states that the wax can hold it. Going over the maximum usually causes sweating and poor burning without making the scent last longer.",
+      },
+      {
+        type: "paragraph",
+        value:
+          "**Does adding fragrance at a higher temperature make it stronger?** Not necessarily. Adding it too hot can burn off part of the scent. Follow the temperatures on your wax and fragrance data sheets.",
+      },
+      {
+        type: "paragraph",
+        value:
+          "**How long should soy candles cure?** At least 1–2 weeks. Some makers prefer longer, so test your own candles at different times.",
+      },
+      {
+        type: "paragraph",
+        value:
+          "**Can I make candles with only essential oils?** Yes, but essential oils often throw weaker and burn off faster than candle-tested fragrance oils. Test small batches and check each oil’s flash point.",
+      },
+      {
+        type: "cta",
+        value: "Need fragrance oils for your candles?",
+        caption:
+          "Soham Enterprises supplies fragrance oils, essential oils, and carrier oils for candle makers from Kalbadevi, Mumbai, in trial packs and bulk quantities. For samples or a quotation, message us on WhatsApp at +91 99302 82855 or call +91 99309 96570.",
+        href: "/#contact",
+        buttonLabel: "Request Samples / Quote",
+        secondaryHref: "/essential-oils-for-candle-manufacturers",
+        secondaryLabel: "Essential Oils for Candle Makers",
       },
     ],
   },
