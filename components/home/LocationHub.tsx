@@ -65,7 +65,7 @@ export function LocationHub() {
                 </Link>
               </h3>
               <p className="text-gray-600 text-sm leading-relaxed mb-6 font-light">
-                Supplying candle makers, soap formulators, cosmetic businesses, and spas across Thane West, Wagle Estate, Ghodbunder Road, and the Thane–Bhiwandi belt with unadulterated oils at primary wholesale rates.
+                Supplying candle makers, soap formulators, cosmetic businesses, and spas across Thane West, Wagle Estate, Ghodbunder Road, and the Thane–Bhiwandi belt with oils at wholesale rates.
               </p>
             </div>
             <div className="pt-4 border-t border-stone-100 flex items-center justify-between">

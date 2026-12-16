@@ -166,7 +166,7 @@ export default function MumbaiLocationPage() {
             </h1>
 
             <p className="text-white/80 text-base md:text-lg leading-relaxed mb-6 font-light">
-              Sourcing consistent, unadulterated essential oils in Mumbai can be challenging when batch quality fluctuates between suppliers. Operating from Old Hanuman Lane in Kalbadevi (near Princess Street and Zaveri Bazaar) since 2014, Soham Enterprises supplies 100% pure essential oils, carrier oils, and fragrance raw materials to manufacturers, small businesses, spas, and individual buyers across Mumbai.
+              Sourcing consistent essential oils in Mumbai can be challenging when batch quality fluctuates between suppliers. Operating from Old Hanuman Lane in Kalbadevi (near Princess Street and Zaveri Bazaar) since 2014, Soham Enterprises supplies essential oils, carrier oils, and fragrance raw materials to manufacturers, small businesses, spas, and individual buyers across Mumbai.
             </p>
 
             <p className="text-white/80 text-base md:text-lg leading-relaxed mb-8 font-light">
@@ -176,7 +176,7 @@ export default function MumbaiLocationPage() {
             {/* CTA Block */}
             <div className="bg-white/10 backdrop-blur-md border border-white/20 p-6 rounded-2xl flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
               <div className="space-y-1 text-sm text-white/90">
-                <p className="font-bold text-[#D4AF37]">CTA Block: Direct Factory &amp; Storefront Access</p>
+                <p className="font-bold text-[#D4AF37]">CTA Block: Storefront &amp; Direct Wholesale Supply</p>
                 <p>Call: <a href="tel:+919930996570" className="underline font-bold hover:text-[#D4AF37]">+91 99309 96570</a> | WhatsApp: <a href="https://wa.me/919930282855" target="_blank" rel="noopener noreferrer" className="underline font-bold text-green-400 hover:text-green-300">+91 99302 82855</a></p>
                 <p className="text-xs text-white/70">Address: 20/24 Old Hanuman Lane, 2nd Floor, Near K M Chavan Tailor, Kalbadevi, Mumbai, Maharashtra 400002</p>
               </div>
@@ -233,7 +233,7 @@ export default function MumbaiLocationPage() {
               <span className="text-[#D4AF37] font-bold">1.</span> Bulk &amp; Wholesale Essential Oils for B2B Buyers
             </h3>
             <p className="text-gray-600 leading-relaxed text-sm md:text-base">
-              We supply pure essential oils in wholesale and bulk quantities for soap makers, scented candle manufacturers, skincare and cosmetic brands, spas, and resellers across Mumbai. Every batch is checked for purity and aroma consistency so your finished formulations maintain uniform fragrance performance from run to run.
+              We supply essential oils in wholesale and bulk quantities for soap makers, scented candle manufacturers, skincare and cosmetic brands, spas, and resellers across Mumbai. COA, GC-MS, and SDS/MSDS product documents are available on request so your finished formulations maintain consistent performance from run to run.
             </p>
           </div>
 
@@ -543,6 +543,21 @@ export default function MumbaiLocationPage() {
               You can call us directly at +91 99309 96570 or message us on WhatsApp at +91 99302 82855 with the oils and quantities you need.
             </p>
           </div>
+        </div>
+      </section>
+
+      <section className="max-w-5xl mx-auto px-4 lg:px-6 mt-12">
+        <div className="bg-[#F5F5F0] border border-stone-200 rounded-2xl p-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+          <p className="text-sm text-stone-700">
+            Ordering for delivery outside Mumbai? Explore our Pan-India wholesale supply options.
+          </p>
+          <Link
+            href="/essential-oil-wholesale-supplier-india"
+            className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-[#1A3C2F] hover:text-[#D4AF37] shrink-0"
+          >
+            <span>Wholesale Supply in India</span>
+            <ArrowRight size={14} />
+          </Link>
         </div>
       </section>
     </main>

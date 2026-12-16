@@ -283,7 +283,7 @@ export const blogPosts: BlogPost[] = [
       {
         type: "paragraph",
         value:
-          "Below is a formulation breakdown of the seven highest-performing cold-pressed vegetable oils and liquid waxes stocked in bulk at our Mumbai warehouse, covering fatty acid profiles, comedogenic ratings (0–5 scale), and ideal commercial applications.",
+          "Below is a formulation breakdown of the seven highest-performing cold-pressed vegetable oils and liquid waxes available in bulk from our Mumbai supply office, covering fatty acid profiles, comedogenic ratings (0–5 scale), and ideal commercial applications.",
       },
       {
         type: "list",
@@ -596,7 +596,7 @@ export const blogPosts: BlogPost[] = [
       {
         type: "paragraph",
         value:
-          "Ready to lock in primary wholesale pricing for your next production cycle? Explore our [Pure Essential Oils collection](/products/category/essential-oils), browse all [80+ bulk botanicals](/products), or visit our [Mumbai Essential Oil Supplier page](/essential-oil-supplier-mumbai) for Kalbadevi warehouse pickup details.",
+          "Ready to lock in wholesale pricing for your next production cycle? Explore our [Pure Essential Oils collection](/products/category/essential-oils), browse all [80 bulk botanicals](/products), or visit our [Mumbai Essential Oil Supplier page](/essential-oil-supplier-mumbai) for Kalbadevi supply office pickup details.",
       },
       {
         type: "cta",
@@ -606,7 +606,7 @@ export const blogPosts: BlogPost[] = [
         href: "/#contact",
         buttonLabel: "Request Sample COA / Bulk Quote",
         secondaryHref: "/essential-oil-supplier-mumbai",
-        secondaryLabel: "Mumbai Warehouse Details",
+        secondaryLabel: "Mumbai Supply Details",
       },
     ],
   },

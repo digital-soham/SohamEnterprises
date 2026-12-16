@@ -249,9 +249,9 @@ export default function AboutPage() {
         <div className="container mx-auto max-w-6xl relative z-10">
           <div className="flex flex-row justify-between md:grid md:grid-cols-3 gap-2 md:gap-16 text-center">
             {[
-              { num: "10+", label: "Years of Excellence" },
-              { num: "15+", label: "Countries Served" },
-              { num: "100%", label: "Pure & Natural" }
+              { num: "12+", label: "Years in Business (Since 2014)" },
+              { num: "Pan-India", label: "Courier & Transport Dispatch" },
+              { num: "80", label: "Catalog Products" }
             ].map((stat, idx) => (
               <motion.div
                 key={idx}

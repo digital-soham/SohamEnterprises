@@ -305,7 +305,7 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
 
             <div className="absolute bottom-6 left-6 right-6 flex items-center justify-between text-[11px] text-stone-500 bg-white/80 backdrop-blur px-4 py-2 rounded-xl border border-stone-200/60">
               <span className="flex items-center gap-1 font-medium">
-                <MapPin size={13} className="text-[#D4AF37]" /> Mumbai HQ Warehouse
+                <MapPin size={13} className="text-[#D4AF37]" /> Kalbadevi, Mumbai Supply Office
               </span>
               <span className="font-semibold text-[#1A3C2F]">Est. 2014</span>
             </div>

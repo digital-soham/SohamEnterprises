@@ -220,7 +220,7 @@ export default function ThaneLocationPage() {
               <span className="text-[#D4AF37] font-bold">1.</span> Wholesale Pure Essential Oils for Manufacturing
             </h3>
             <p className="text-gray-600 leading-relaxed text-sm md:text-base">
-              We supply unadulterated botanical essential oils for commercial and small-batch manufacturing across Thane, including Eucalyptus &amp; Peppermint Essential Oils, Lavender &amp; Rosemary Essential Oils, and Lemongrass &amp; Lemon Essential Oils.
+              We supply botanical essential oils for commercial and small-batch manufacturing across Thane, including Eucalyptus &amp; Peppermint Essential Oils, Lavender &amp; Rosemary Essential Oils, and Lemongrass &amp; Lemon Essential Oils.
             </p>
           </div>
 
@@ -439,6 +439,21 @@ export default function ThaneLocationPage() {
               Yes. Our Kalbadevi store is easily accessible from Thane via Central Line trains (to Masjid Bunder/CSMT) or Western Line (to Marine Lines) and is open Monday to Saturday, 11:30 AM – 6:00 PM.
             </p>
           </div>
+        </div>
+      </section>
+
+      <section className="max-w-5xl mx-auto px-4 lg:px-6 mt-12">
+        <div className="bg-[#F5F5F0] border border-stone-200 rounded-2xl p-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+          <p className="text-sm text-stone-700">
+            Ordering for delivery outside Thane? Explore our Pan-India wholesale supply options.
+          </p>
+          <Link
+            href="/essential-oil-wholesale-supplier-india"
+            className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-[#1A3C2F] hover:text-[#D4AF37] shrink-0"
+          >
+            <span>Wholesale Supply in India</span>
+            <ArrowRight size={14} />
+          </Link>
         </div>
       </section>
     </main>

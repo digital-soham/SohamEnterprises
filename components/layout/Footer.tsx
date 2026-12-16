@@ -2,8 +2,9 @@
 
 import Link from "next/link";
 import Image from "next/image";
-import { Facebook, Instagram, Twitter, ArrowUp, MapPin, Mail, Phone, ExternalLink } from "lucide-react";
+import { ArrowUp, Mail, Phone } from "lucide-react";
 import { MandalaIcon } from "../ui/MandalaIcon";
+import { PHONE_DISPLAY, TEL_HREF, WHATSAPP_DISPLAY, WHATSAPP_URL } from "@/lib/contact";
 
 export function Footer() {
   const scrollToTop = () => {
@@ -77,6 +78,7 @@ export function Footer() {
                                 <li><Link href="/products" className="hover:text-[#d4af37] hover:pl-2 transition-all duration-300 block">Our Collection</Link></li>
                                 <li><Link href="/about" className="hover:text-[#d4af37] hover:pl-2 transition-all duration-300 block">Our Story</Link></li>
                                 <li><Link href="/blog" className="hover:text-[#d4af37] hover:pl-2 transition-all duration-300 block">Guides / Blog</Link></li>
+                                <li><Link href="/essential-oil-wholesale-supplier-india" className="hover:text-[#d4af37] hover:pl-2 transition-all duration-300 block leading-snug">India Wholesale Supply</Link></li>
                                 <li><Link href="/lemongrass-essential-oil-supplier" className="hover:text-[#d4af37] hover:pl-2 transition-all duration-300 block">Lemongrass Oil Bulk</Link></li>
                                 <li><Link href="/peppermint-essential-oil-supplier" className="hover:text-[#d4af37] hover:pl-2 transition-all duration-300 block">Peppermint Oil Bulk</Link></li>
                                 <li><Link href="/essential-oils-for-soap-manufacturers" className="hover:text-[#d4af37] hover:pl-2 transition-all duration-300 block">Soap Manufacturers</Link></li>
@@ -121,18 +123,18 @@ export function Footer() {
                                     </a>
                                 </li>
                                 <li>
-                                    <a href="tel:+919930996570" className="hover:text-[#d4af37] transition-all duration-300 block group">
+                                    <a href={TEL_HREF} className="hover:text-[#d4af37] transition-all duration-300 block group">
                                         <div className="flex items-center gap-2 mb-1 text-white/90">
                                             <Phone size={14} className="text-[#d4af37]"/> 
-                                            <span className="active:scale-95 transition-transform text-xs">+91 99309 96570</span>
+                                            <span className="active:scale-95 transition-transform text-xs">{PHONE_DISPLAY}</span>
                                         </div>
                                     </a>
                                 </li>
                                 <li>
-                                    <a href="https://wa.me/919930282855" target="_blank" rel="noopener noreferrer" className="hover:text-[#d4af37] transition-all duration-300 block group">
+                                    <a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer" className="hover:text-[#d4af37] transition-all duration-300 block group">
                                         <div className="flex items-center gap-2 mb-1 text-white/90">
                                             <Phone size={14} className="text-[#25D366]"/> 
-                                            <span className="active:scale-95 transition-transform text-xs">WhatsApp: +91 99302 82855</span>
+                                            <span className="active:scale-95 transition-transform text-xs">WhatsApp: {WHATSAPP_DISPLAY}</span>
                                         </div>
                                     </a>
                                 </li>
@@ -144,8 +146,8 @@ export function Footer() {
                                 <span className="h-[1px] w-4 bg-[#d4af37]/50"></span> Legal
                             </h4>
                             <ul className="space-y-2 lg:space-y-3 text-sm font-light text-white/70">
-                                <li><Link href="#" className="hover:text-[#d4af37] hover:pl-2 transition-all duration-300 block">Privacy Policy</Link></li>
-                                <li><Link href="#" className="hover:text-[#d4af37] hover:pl-2 transition-all duration-300 block">Terms of Use</Link></li>
+                                <li><Link href="/privacy-policy" className="hover:text-[#d4af37] hover:pl-2 transition-all duration-300 block">Privacy Policy</Link></li>
+                                <li><Link href="/terms-of-use" className="hover:text-[#d4af37] hover:pl-2 transition-all duration-300 block">Terms of Use</Link></li>
                             </ul>
                         </div>
                     </div>
@@ -154,9 +156,6 @@ export function Footer() {
                     <div className="flex flex-col-reverse md:flex-row justify-between items-center md:items-end gap-6 pt-8 border-t border-white/5 text-center md:text-left">
                         <p className="text-[10px] text-white/30 uppercase tracking-wider leading-relaxed">© {new Date().getFullYear()} Soham Enterprises. All rights reserved.</p>
                         <div className="flex items-center gap-4">
-                            <SocialIcon icon={Instagram} />
-                            <SocialIcon icon={Facebook} />
-                            <SocialIcon icon={Twitter} />
                             <button onClick={scrollToTop} className="ml-4 w-10 h-10 flex items-center justify-center rounded-full border border-[#d4af37]/30 text-[#d4af37] hover:bg-[#d4af37] hover:text-[#0F231B] transition-all duration-500 group" aria-label="Scroll to top">
                                 <ArrowUp size={18} className="group-hover:-translate-y-1 transition-transform" />
                             </button>
@@ -232,12 +231,4 @@ export function Footer() {
       </div>
     </footer>
   );
-}
-
-function SocialIcon({ icon: Icon }: { icon: any }) {
-    return (
-        <a href="#" className="w-10 h-10 flex items-center justify-center rounded-full bg-white/5 text-white/60 hover:bg-[#d4af37] hover:text-[#0F231B] transition-all duration-300">
-            <Icon size={18} />
-        </a>
-    );
 }

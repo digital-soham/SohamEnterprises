@@ -271,7 +271,7 @@ export default function BlogIndexClient() {
               </Link>{" "}
               range, or arranging same-day dispatch through our{" "}
               <Link href="/essential-oil-supplier-mumbai" className="text-primary font-semibold underline decoration-secondary/60 hover:text-secondary">
-                Mumbai wholesale warehouse
+                Mumbai wholesale supply
               </Link>
               , explore the{" "}
               <Link href="/products" className="text-primary font-semibold underline decoration-secondary/60 hover:text-secondary">

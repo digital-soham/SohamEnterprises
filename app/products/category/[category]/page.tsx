@@ -198,7 +198,7 @@ export default async function CategoryPage({ params }: { params: Promise<{ categ
             <h2 className="text-xl md:text-2xl font-serif text-[#1A3C2F] font-bold">
               Available Items ({categoryProducts.length})
             </h2>
-            <span className="text-xs text-stone-400">Direct Factory / Ex-Stock Supply</span>
+            <span className="text-xs text-stone-400">Direct Wholesale / Ex-Stock Supply</span>
           </div>
 
           <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-4 md:gap-6">

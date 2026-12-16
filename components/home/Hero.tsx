@@ -1,6 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
+import { getWhatsAppUrl, PHONE_DISPLAY, TEL_HREF } from "@/lib/contact";
 import { ArrowRight, Leaf, Droplets, Sparkles } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
@@ -52,7 +53,7 @@ export function Hero() {
             transition={{ duration: 0.8, delay: 0.4 }}
             className="text-base md:text-lg text-muted-foreground mb-8 leading-relaxed max-w-lg"
           >
-            Soham Enterprises supplies essential oils, carrier oils, and fragrance raw materials from Kalbadevi, Mumbai. Contact us for product details, sample enquiries, and bulk supply.
+            Soham Enterprises supplies essential oils, carrier oils and fragrance raw materials from Kalbadevi, Mumbai, supplied to businesses across India. Get samples, bulk pricing and quotes on WhatsApp.
           </motion.p>
 
           <motion.div
@@ -68,7 +69,7 @@ export function Hero() {
                 </button>
              </Link>
              <a
-               href="https://wa.me/919930282855?text=Hello%20Soham%20Enterprises%2C%20I%20would%20like%20to%20enquire%20about%20bulk%20essential%20oils."
+               href={getWhatsAppUrl("Hello Soham Enterprises, I would like to enquire about bulk essential oils.")}
                target="_blank"
                rel="noopener noreferrer"
                className="w-full sm:w-auto bg-[#25D366] text-white px-6 py-4 text-sm md:text-base font-medium transition-all hover:opacity-90 flex items-center justify-center gap-2"
@@ -76,10 +77,10 @@ export function Hero() {
                WhatsApp Enquiry
              </a>
              <a
-               href="tel:+919930996570"
+               href={TEL_HREF}
                className="w-full sm:w-auto bg-white text-primary px-6 py-4 border border-primary/30 text-sm md:text-base font-medium transition-all hover:border-primary flex items-center justify-center gap-2"
              >
-               Call +91 99309 96570
+               Call {PHONE_DISPLAY}
              </a>
           </motion.div>
 
@@ -160,9 +161,9 @@ export function Hero() {
                       <Sparkles size={20} className="text-secondary mb-2" />
                     </motion.div>
                     <span className="text-xs uppercase font-serif font-bold text-primary tracking-widest leading-relaxed">
-                        Premium<br/>Quality
+                        Since<br/>2014
                     </span>
-                    <span className="text-[10px] text-muted-foreground tracking-wide mt-1">100% Pure</span>
+                    <span className="text-[10px] text-muted-foreground tracking-wide mt-1">Kalbadevi, Mumbai</span>
                 </div>
             </div>
         </motion.div>
@@ -176,18 +177,18 @@ export function Hero() {
         className="relative lg:absolute lg:bottom-0 left-0 w-full z-40 bg-[#d4af37] text-[#1A3C2F] py-3 mt-0 lg:mt-0 shadow-[-10px_-10px_30px_rgba(0,0,0,0.1)]"
       >
           <div className="max-w-6xl mx-auto px-6">
-              <div className="grid grid-cols-3 md:flex md:justify-center md:items-center gap-4 md:gap-12 xl:gap-24 text-center md:divide-x divide-[#1A3C2F]/10">
-                  <div className="px-2 md:px-8 first:pl-0">
-                      <p className="text-xl md:text-2xl font-serif font-bold mb-0.5">2014</p>
-                      <p className="text-[8px] md:text-[10px] uppercase tracking-widest opacity-80 font-semibold">Established</p>
+              <div className="grid grid-cols-2 md:flex md:justify-center md:items-center gap-4 md:gap-8 xl:gap-12 text-center md:divide-x divide-[#1A3C2F]/10">
+                  <div className="px-2 md:px-6 first:pl-0">
+                      <p className="text-sm md:text-base font-serif font-bold">Since 2014</p>
                   </div>
-                  <div className="px-2 md:px-8 border-l border-[#1A3C2F]/10 md:border-l-0">
-                      <p className="text-xl md:text-2xl font-serif font-bold mb-0.5">1M+</p>
-                      <p className="text-[8px] md:text-[10px] uppercase tracking-widest opacity-80 font-semibold">Vol. Exported</p>
+                  <div className="px-2 md:px-6 border-l border-[#1A3C2F]/10 md:border-l-0">
+                      <p className="text-sm md:text-base font-serif font-bold">Kalbadevi, Mumbai</p>
                   </div>
-                  <div className="px-2 md:px-8 border-l border-[#1A3C2F]/10 md:border-l-0 last:pr-0">
-                      <p className="text-xl md:text-2xl font-serif font-bold mb-0.5">ISO</p>
-                      <p className="text-[8px] md:text-[10px] uppercase tracking-widest opacity-80 font-semibold">Certified</p>
+                  <div className="px-2 md:px-6 border-l border-[#1A3C2F]/10 md:border-l-0">
+                      <p className="text-sm md:text-base font-serif font-bold">Pan-India dispatch</p>
+                  </div>
+                  <div className="px-2 md:px-6 border-l border-[#1A3C2F]/10 md:border-l-0 last:pr-0">
+                      <p className="text-sm md:text-base font-serif font-bold">Samples and bulk supply</p>
                   </div>
               </div>
           </div>

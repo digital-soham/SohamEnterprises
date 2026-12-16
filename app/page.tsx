@@ -4,20 +4,22 @@ import { Benefits } from "@/components/home/Benefits";
 import { FeaturedProducts } from "@/components/home/FeaturedProducts";
 import { Contact } from "@/components/home/Contact";
 import { LocationHub } from "@/components/home/LocationHub";
+import { CustomerReviews } from "@/components/home/CustomerReviews";
+import { IndiaSupplySection } from "@/components/home/IndiaSupplySection";
 import { PurityGuides } from "@/components/home/PurityGuides";
 import { LocalBusinessJsonLd } from "next-seo";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Essential Oil Supplier in Mumbai | Soham Enterprises",
+    absolute: "Essential Oil Supplier in Mumbai & India | Soham Enterprises",
   },
-  description: "Soham Enterprises supplies pure essential oils, carrier oils & fragrance raw materials from Kalbadevi, Mumbai. Contact us for bulk supply enquiries.",
+  description: "Bulk essential oils, carrier oils and fragrance oils from Kalbadevi, Mumbai. Same-day Mumbai delivery and pan-India dispatch. Get samples and quotes.",
   alternates: {
     canonical: "/",
   },
   openGraph: {
-    title: "Essential Oil Supplier in Mumbai | Soham Enterprises",
-    description: "Soham Enterprises supplies pure essential oils, carrier oils & fragrance raw materials from Kalbadevi, Mumbai. Contact us for bulk supply enquiries.",
+    title: "Essential Oil Supplier in Mumbai & India | Soham Enterprises",
+    description: "Bulk essential oils, carrier oils and fragrance oils from Kalbadevi, Mumbai. Same-day Mumbai delivery and pan-India dispatch. Get samples and quotes.",
     url: "/",
     type: "website",
     images: [
@@ -59,7 +61,9 @@ export default function Home() {
       <Hero />
       <FeaturedProducts />
       <Benefits />
+      <CustomerReviews />
       <LocationHub />
+      <IndiaSupplySection />
       <PurityGuides />
       <Contact />
     </main>

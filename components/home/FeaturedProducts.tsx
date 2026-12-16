@@ -7,6 +7,14 @@ import Image from "next/image";
 import { ProductModal } from "@/components/ui/ProductModal";
 import Link from "next/link";
 import { products } from "@/lib/products";
+import { getProductCategorySlug } from "@/lib/categories";
+
+const CATEGORY_LABELS: Record<string, string> = {
+  "essential-oils": "Essential Oil",
+  "carrier-oils": "Carrier Oil",
+  "aroma-chemicals": "Aroma Chemical",
+  "traditional-extracts": "Traditional Extract",
+};
 
 export function FeaturedProducts() {
   const [selectedProduct, setSelectedProduct] = useState<any>(null);
@@ -111,7 +119,7 @@ export function FeaturedProducts() {
                         </h3>
                         <div className="flex flex-row items-center justify-between gap-2 border-t border-[#1A3C2F]/5 pt-3 mt-3">
                              <span className="text-[10px] md:text-xs text-[#1A3C2F]/50 uppercase tracking-wider font-medium">
-                                {product.category || "Essential Oil"}
+                                {CATEGORY_LABELS[getProductCategorySlug(product)] || "Essential Oil"}
                             </span>
                         </div>
                     </div>

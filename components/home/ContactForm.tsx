@@ -3,22 +3,67 @@
 import { useState } from "react";
 import { useForm } from "react-hook-form";
 import { motion } from "framer-motion";
-import { Send, Loader2 } from "lucide-react";
+import { Send, Loader2, CheckCircle2 } from "lucide-react";
 import { z } from "zod";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { toast } from "sonner";
 
+const INDUSTRIES = [
+  "Soap",
+  "Candle",
+  "Cosmetic",
+  "Spa or Salon",
+  "Distributor",
+  "Other",
+] as const;
+
 const formSchema = z.object({
-  name: z.string().trim().min(2, "Name is required").max(100, "Name is too long").regex(/^[a-zA-Z\s]*$/, "Name can only contain letters and spaces"),
-  email: z.string().trim().email("Invalid email address").toLowerCase(),
-  phone: z.string().trim().min(10, "Phone number is required").max(15, "Phone number is too long").regex(/^\+?[0-9\s-]*$/, "Invalid phone number format"),
-  message: z.string().trim().min(10, "Message must be at least 10 characters").max(1000, "Message is too long").refine(val => !/<script|onload|onclick/i.test(val), "Invalid characters detected"),
+  name: z
+    .string()
+    .trim()
+    .min(2, "Name is required")
+    .max(100, "Name is too long")
+    .regex(/^[a-zA-Z\s]*$/, "Name can only contain letters and spaces"),
+  phone: z
+    .string()
+    .trim()
+    .min(10, "Phone number is required")
+    .max(15, "Phone number is too long")
+    .regex(/^\+?[0-9\s-]*$/, "Invalid phone number format"),
+  productName: z
+    .string()
+    .trim()
+    .min(2, "Product name is required")
+    .max(150, "Product name is too long"),
+  quantity: z
+    .string()
+    .trim()
+    .min(1, "Quantity is required")
+    .max(100, "Quantity is too long"),
+  industry: z.enum(INDUSTRIES, {
+    message: "Please select your industry",
+  }),
+  email: z
+    .string()
+    .trim()
+    .email("Invalid email address")
+    .toLowerCase()
+    .optional()
+    .or(z.literal("")),
+  message: z
+    .string()
+    .trim()
+    .max(1000, "Message is too long")
+    .refine((val) => !/<script|onload|onclick/i.test(val), "Invalid characters detected")
+    .optional()
+    .or(z.literal("")),
 });
 
 type FormData = z.infer<typeof formSchema>;
 
 export function ContactForm() {
   const [isSubmitting, setIsSubmitting] = useState(false);
+  const [isSubmitted, setIsSubmitted] = useState(false);
 
   const {
     register,
@@ -27,62 +72,119 @@ export function ContactForm() {
     formState: { errors },
   } = useForm<FormData>({
     resolver: zodResolver(formSchema),
+    defaultValues: {
+      industry: "Soap",
+    },
   });
 
   const onSubmit = async (data: FormData) => {
     setIsSubmitting(true);
-    // Simulate API call
-    await new Promise((resolve) => setTimeout(resolve, 1500));
-    
+    setIsSubmitted(false);
+    await new Promise((resolve) => setTimeout(resolve, 600));
+
     const now = new Date();
-    const formattedDate = `${String(now.getDate()).padStart(2, '0')}/${String(now.getMonth() + 1).padStart(2, '0')}/${now.getFullYear()}`;
-    
+    const formattedDate = `${String(now.getDate()).padStart(2, "0")}/${String(
+      now.getMonth() + 1
+    ).padStart(2, "0")}/${now.getFullYear()}`;
+
     console.log({ ...data, date: formattedDate });
     setIsSubmitting(false);
+    setIsSubmitted(true);
     reset();
-    toast.success("Message sent successfully!");
+    toast.success("Enquiry received! Our Kalbadevi sales desk will reply shortly.");
   };
 
   return (
     <div className="w-full h-full flex flex-col justify-center">
-      <div className="mb-4 lg:mb-10">
-        <h3 className="text-lg lg:text-2xl font-serif text-white mb-1.5 lg:mb-2">Send us a Message</h3>
-        <p className="text-white/60 text-[10px] lg:text-sm font-light">We'll get back to you within 24 hours.</p>
+      <div className="mb-4 lg:mb-8">
+        <h3 className="text-lg lg:text-2xl font-serif text-white mb-1.5 lg:mb-2">
+          Send us an Enquiry
+        </h3>
+        <p className="text-white/60 text-[10px] lg:text-sm font-light">
+          Share your required product, quantity, and industry for a quote.
+        </p>
       </div>
 
-      <form onSubmit={handleSubmit(onSubmit)} className="space-y-3 lg:space-y-8">
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-3 lg:gap-8">
+      {isSubmitted && (
+        <div
+          role="status"
+          className="mb-6 p-4 rounded-xl bg-[#25D366]/15 border border-[#25D366]/40 text-white flex items-start gap-3 text-xs lg:text-sm"
+        >
+          <CheckCircle2 size={18} className="text-[#25D366] shrink-0 mt-0.5" />
+          <span>
+            Thank you! Your enquiry has been recorded. Our Kalbadevi wholesale desk will respond
+            with pricing and availability shortly.
+          </span>
+        </div>
+      )}
+
+      <form onSubmit={handleSubmit(onSubmit)} className="space-y-3 lg:space-y-6">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-3 lg:gap-6">
           <UnderlineInput
             label="Full Name"
             {...register("name")}
             error={errors.name?.message}
           />
           <UnderlineInput
-            label="Email Address"
+            label="Phone Number"
+            type="tel"
+            {...register("phone")}
+            error={errors.phone?.message}
+          />
+        </div>
+
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-3 lg:gap-6">
+          <UnderlineInput
+            label="Product Name (e.g. Lavender Oil)"
+            {...register("productName")}
+            error={errors.productName?.message}
+          />
+          <UnderlineInput
+            label="Quantity (e.g. 500 ml, 5 kg, 25 kg)"
+            {...register("quantity")}
+            error={errors.quantity?.message}
+          />
+        </div>
+
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-3 lg:gap-6">
+          <div className="relative pt-2 lg:pt-4">
+            <label className="block text-[10px] lg:text-xs text-white/60 mb-1">
+              Industry
+            </label>
+            <select
+              {...register("industry")}
+              className="w-full bg-[#1A3C2F] border-b border-white/20 text-white focus:outline-none focus:border-[#d4af37] transition-all py-1.5 lg:py-2 text-sm lg:text-base"
+            >
+              {INDUSTRIES.map((ind) => (
+                <option key={ind} value={ind} className="bg-[#1A3C2F] text-white">
+                  {ind}
+                </option>
+              ))}
+            </select>
+            {errors.industry && (
+              <span className="text-red-400 text-xs mt-1 block">{errors.industry.message}</span>
+            )}
+          </div>
+
+          <UnderlineInput
+            label="Email Address (Optional)"
             type="email"
             {...register("email")}
             error={errors.email?.message}
           />
         </div>
 
-        <UnderlineInput
-          label="Phone Number"
-          type="tel"
-          {...register("phone")}
-          error={errors.phone?.message}
-        />
-
-        <div className="relative group pt-1 lg:pt-4">
+        <div className="relative group pt-1 lg:pt-3">
           <textarea
             {...register("message")}
             placeholder=" "
-            rows={3}
+            rows={2}
             className={`peer w-full bg-transparent border-b border-white/20 text-white placeholder-transparent focus:outline-none focus:border-[#d4af37] transition-all resize-none py-1.5 lg:py-2 text-sm lg:text-base ${
               errors.message ? "border-red-500" : ""
             }`}
           />
           <label className="absolute left-0 top-1 lg:top-2 text-[10px] lg:text-sm text-white/50 transition-all peer-placeholder-shown:text-sm lg:peer-placeholder-shown:text-base peer-placeholder-shown:text-white/50 peer-placeholder-shown:top-3 lg:peer-placeholder-shown:top-4 peer-focus:-top-1.5 lg:peer-focus:-top-2 peer-focus:text-[9px] lg:peer-focus:text-xs peer-focus:text-[#d4af37]">
-            Tell us about your needs
+            Additional notes (Optional)
           </label>
           {errors.message && (
             <span className="text-red-400 text-xs mt-1 block">{errors.message.message}</span>
@@ -100,7 +202,7 @@ export function ContactForm() {
             <Loader2 className="animate-spin" size={20} />
           ) : (
             <>
-              Send Message <Send size={16} className="lg:w-[18px] lg:h-[18px]" />
+              Send Enquiry <Send size={16} className="lg:w-[18px] lg:h-[18px]" />
             </>
           )}
         </motion.button>
@@ -120,7 +222,7 @@ function UnderlineInput({ label, error, type = "text", ...props }: any) {
         }`}
         {...props}
       />
-      <label className="absolute left-0 top-1 lg:top-2 text-[10px] lg:text-sm text-white/50 transition-all peer-placeholder-shown:text-sm lg:peer-placeholder-shown:text-base peer-placeholder-shown:text-white/50 peer-placeholder-shown:top-3 lg:peer-placeholder-shown:top-4 peer-focus:-top-1.5 lg:peer-focus:-top-2 peer-focus:text-[9px] lg:peer-focus:text-xs peer-focus:text-[#d4af37]">
+      <label className="absolute left-0 top-2 lg:top-4 text-[10px] lg:text-sm text-white/50 transition-all peer-placeholder-shown:text-sm lg:peer-placeholder-shown:text-base peer-placeholder-shown:text-white/50 peer-placeholder-shown:top-3.5 lg:peer-placeholder-shown:top-6 peer-focus:-top-1 lg:peer-focus:top-0 peer-focus:text-[9px] lg:peer-focus:text-xs peer-focus:text-[#d4af37] pointer-events-none">
         {label}
       </label>
       {error && <span className="text-red-400 text-xs mt-1 block">{error}</span>}

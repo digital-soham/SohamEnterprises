@@ -171,10 +171,10 @@ export function Benefits() {
         >
             <div className="grid grid-cols-2 lg:grid-cols-4 gap-4 lg:gap-8">
                 {[
-                    { label: "Years Exp.", value: "10+" },
-                    { label: "Products", value: "100+" },
-                    { label: "Global Reach", value: "15+" },
-                    { label: "Partners", value: "500+" }
+                    { label: "Years (Since 2014)", value: "12+" },
+                    { label: "Products", value: "80" },
+                    { label: "Dispatch", value: "Pan-India" },
+                    { label: "Certified", value: "ISO" }
                 ].map((stat, i) => (
                     <div key={i} className="text-center group relative p-2 lg:p-4">
                         {/* Decorative side borders for mid elements */}

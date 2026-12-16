@@ -163,7 +163,7 @@ export default function NaviMumbaiLocationPage() {
             {/* CTA Block */}
             <div className="bg-white/10 backdrop-blur-md border border-white/20 p-6 rounded-2xl flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
               <div className="space-y-1 text-sm text-white/90">
-                <p className="font-bold text-[#D4AF37]">CTA Block: Direct Factory &amp; Storefront Access</p>
+                <p className="font-bold text-[#D4AF37]">CTA Block: Storefront &amp; Direct Wholesale Supply</p>
                 <p>Call: <a href="tel:+919930996570" className="underline font-bold hover:text-[#D4AF37]">+91 99309 96570</a> | WhatsApp: <a href="https://wa.me/919930282855" target="_blank" rel="noopener noreferrer" className="underline font-bold text-green-400 hover:text-green-300">+91 99302 82855</a></p>
                 <p className="text-xs text-white/70">Storefront &amp; Dispatch Hub: 20/24 Old Hanuman Lane, 2nd Floor, Near K M Chavan Tailor, Kalbadevi, Mumbai 400002</p>
               </div>
@@ -220,7 +220,7 @@ export default function NaviMumbaiLocationPage() {
               <span className="text-[#D4AF37] font-bold">1.</span> Bulk Pure Essential Oils for Industrial &amp; Cosmetic Manufacturing
             </h3>
             <p className="text-gray-600 leading-relaxed text-sm md:text-base">
-              We supply unadulterated botanical essential oils suited for personal care, home-care, and formulation units across Navi Mumbai, including Lemongrass &amp; Lemon Essential Oils (surface cleaners, natural floor liquids, diffusers, handmade soaps), Eucalyptus &amp; Peppermint Essential Oils (balms, haircare products, lip balms, spa steam blends), and Lavender &amp; Rosemary Essential Oils (skincare lines, cold-process soaps, scalp care formulations).
+              We supply botanical essential oils suited for personal care, home-care, and formulation units across Navi Mumbai, including Lemongrass &amp; Lemon Essential Oils (surface cleaners, natural floor liquids, diffusers, handmade soaps), Eucalyptus &amp; Peppermint Essential Oils (balms, haircare products, lip balms, spa steam blends), and Lavender &amp; Rosemary Essential Oils (skincare lines, cold-process soaps, scalp care formulations).
             </p>
           </div>
 
@@ -271,7 +271,7 @@ export default function NaviMumbaiLocationPage() {
                 <div>
                   <h4 className="font-bold text-[#1A3C2F] text-base mb-1">Uniform Batch Quality for Repeat Production</h4>
                   <p className="text-gray-600 text-sm leading-relaxed">
-                    When scaling a soap, skincare, or home-care SKU, fragrance consistency matters. Every batch is checked for purity and aroma stability so repeat orders match your approved sample.
+                    When scaling a soap, skincare, or home-care SKU, fragrance consistency matters. COA, GC-MS, and SDS/MSDS product documents are available on request so repeat orders match your approved sample.
                   </p>
                 </div>
               </div>
@@ -483,6 +483,21 @@ export default function NaviMumbaiLocationPage() {
               Yes. You can reach our Kalbadevi store easily via Harbour Line trains to Masjid Bunder/CSMT or by road via the Eastern Freeway / Atal Setu. We are open Monday to Saturday, 11:30 AM – 6:00 PM.
             </p>
           </div>
+        </div>
+      </section>
+
+      <section className="max-w-5xl mx-auto px-4 lg:px-6 mt-12">
+        <div className="bg-[#F5F5F0] border border-stone-200 rounded-2xl p-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+          <p className="text-sm text-stone-700">
+            Ordering for delivery outside Navi Mumbai? Explore our Pan-India wholesale supply options.
+          </p>
+          <Link
+            href="/essential-oil-wholesale-supplier-india"
+            className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-[#1A3C2F] hover:text-[#D4AF37] shrink-0"
+          >
+            <span>Wholesale Supply in India</span>
+            <ArrowRight size={14} />
+          </Link>
         </div>
       </section>
     </main>

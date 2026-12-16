@@ -21,7 +21,7 @@ export const CATEGORIES: Record<string, CategoryData> = {
     faqs: [
       {
         question: "Where can I buy pure essential oils in bulk in Mumbai?",
-        answer: "You can purchase authentic, unadulterated essential oils directly from Soham Enterprises, 2nd Floor, 20/24, Old Hanuman Lane, Zaveri Bazaar, Kalbadevi, Mumbai 400002. Call +91 99309 96570 or +91 99302 82855 for wholesale pricing."
+        answer: "You can purchase pure essential oils directly from Soham Enterprises, 2nd Floor, 20/24, Old Hanuman Lane, Zaveri Bazaar, Kalbadevi, Mumbai 400002. Call +91 99309 96570 or +91 99302 82855 for wholesale pricing."
       },
       {
         question: "Do you supply Certificates of Analysis (COA) with bulk essential oils?",
@@ -39,7 +39,7 @@ export const CATEGORIES: Record<string, CategoryData> = {
     seoTitle: "Cold-Pressed Carrier Oils Wholesale",
     metaDescription: "Wholesale supplier of virgin cold-pressed carrier oils in Mumbai. Bulk Golden Jojoba, Argan, Almond, Rosehip & Kalonji oils for cosmetic formulation.",
     h1: "Cold-Pressed Carrier Oils – Bulk Cosmetic Grade Supplier in Mumbai",
-    intro: "Discover our premium selection of virgin, cold-pressed carrier oils engineered for cosmetic laboratories, Ayurvedic formulators, and soap manufacturers. Cold-pressing preserves natural fatty acids, squalene, and vitamins, guaranteeing maximum stability and skin compatibility. Stocked at our Mumbai warehouse for immediate trade fulfillment.",
+    intro: "Discover our premium selection of virgin, cold-pressed carrier oils engineered for cosmetic laboratories, Ayurvedic formulators, and soap manufacturers. Cold-pressing preserves natural fatty acids, squalene, and vitamins, guaranteeing maximum stability and skin compatibility. Available from our Mumbai supply office for immediate trade fulfillment.",
     faqs: [
       {
         question: "Which carrier oils are best for skincare serums and hair oils?",
@@ -64,8 +64,8 @@ export const CATEGORIES: Record<string, CategoryData> = {
         answer: "Yes, our Menthol Crystals, Thymol Crystals, Methyl Salicylate, and Anethol meet rigorous industrial and pharmaceutical grade specifications."
       },
       {
-        question: "Can I pick up commercial quantities directly from your Mumbai warehouse?",
-        answer: "Yes, clients can pick up trade orders directly from our Kalbadevi, Zaveri Bazaar warehouse or request express courier dispatch."
+        question: "Can I pick up commercial quantities directly from your Mumbai supply office?",
+        answer: "Yes, clients can pick up trade orders directly from our Kalbadevi, Zaveri Bazaar supply office or request express courier dispatch."
       }
     ]
   },
@@ -75,7 +75,7 @@ export const CATEGORIES: Record<string, CategoryData> = {
     seoTitle: "Herbal Extracts & Camphor Mumbai",
     metaDescription: "Wholesale supplier of pure Bhimseni Kapoor, Nagarmotha Oil, Mehandi Oil, and traditional Indian herbal extracts in Kalbadevi, Mumbai.",
     h1: "Traditional Botanical Extracts & Authentic Bhimseni Kapoor Mumbai",
-    intro: "Honor ancient Ayurvedic heritage with our range of traditional botanical extracts and unadulterated resins. From authentic edible-grade Bhimseni Kapoor (pure Borneo camphor) to artisanal Nagarmotha and Mehandi oils, we provide pristine raw materials for incense makers, Ayurvedic physicians, and wellness brands.",
+    intro: "Honor ancient Ayurvedic heritage with our range of traditional botanical extracts and resins. From Bhimseni Kapoor (Borneo camphor) to Nagarmotha and Mehandi oils, we provide quality raw materials for incense makers, Ayurvedic physicians, and wellness brands.",
     faqs: [
       {
         question: "Is your Bhimseni Kapoor 100% pure and natural?",
