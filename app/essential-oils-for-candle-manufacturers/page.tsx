@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import { B2BLandingPage } from "@/components/seo/B2BLandingPage";
 
 export const metadata: Metadata = {
-  title: "Essential Oils for Candle Manufacturers | Bulk Supplier | Soham Enterprises",
+  title: "Essential Oils for Candle Makers",
   description:
-    "Wholesale essential oils and fragrance raw materials for candle makers from Soham Enterprises, Mumbai. Compare essential oils vs fragrance oils and request bulk quotes.",
+    "Wholesale essential oils & fragrance raw materials for candle makers from Soham Enterprises, Mumbai. Compare oils and request bulk quotes.",
   alternates: {
     canonical: "/essential-oils-for-candle-manufacturers",
   },

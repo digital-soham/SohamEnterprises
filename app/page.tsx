@@ -8,14 +8,16 @@ import { PurityGuides } from "@/components/home/PurityGuides";
 import { LocalBusinessJsonLd } from "next-seo";
 
 export const metadata: Metadata = {
-  title: "Essential Oil Supplier in Mumbai | Soham Enterprises",
-  description: "Soham Enterprises supplies essential oils, carrier oils and fragrance raw materials from Kalbadevi, Mumbai. Contact us for product details and bulk supply enquiries.",
+  title: {
+    absolute: "Essential Oil Supplier in Mumbai | Soham Enterprises",
+  },
+  description: "Soham Enterprises supplies pure essential oils, carrier oils & fragrance raw materials from Kalbadevi, Mumbai. Contact us for bulk supply enquiries.",
   alternates: {
     canonical: "/",
   },
   openGraph: {
     title: "Essential Oil Supplier in Mumbai | Soham Enterprises",
-    description: "Soham Enterprises supplies essential oils, carrier oils and fragrance raw materials from Kalbadevi, Mumbai. Contact us for product details and bulk supply enquiries.",
+    description: "Soham Enterprises supplies pure essential oils, carrier oils & fragrance raw materials from Kalbadevi, Mumbai. Contact us for bulk supply enquiries.",
     url: "/",
     type: "website",
     images: [
@@ -36,7 +38,7 @@ export default function Home() {
         type="Store"
         name="Soham Enterprises"
         description="Wholesale supplier of essential oils, carrier oils, and fragrance raw materials based in Kalbadevi, Mumbai."
-        url="https://soham-enterprises.vercel.app"
+        url="https://sohamenterprises.vercel.app"
         telephone="+919930996570"
         address={{
           streetAddress: '20/24 Old Hanuman Lane, 2nd Floor, Near K M Chavan Tailor, Kalbadevi',
@@ -50,8 +52,8 @@ export default function Home() {
           longitude: 72.828613,
         }}
         image={[
-          'https://soham-enterprises.vercel.app/logo.png',
-          'https://soham-enterprises.vercel.app/hero-bg.png'
+          'https://sohamenterprises.vercel.app/logo.png',
+          'https://sohamenterprises.vercel.app/hero-bg.png'
         ]}
       />
       <Hero />

@@ -27,20 +27,50 @@ export async function generateStaticParams() {
   }));
 }
 
+function clampMetaText(text: string, maxLen: number): string {
+  if (text.length <= maxLen) return text;
+  const sliced = text.slice(0, maxLen - 1);
+  const lastSpace = sliced.lastIndexOf(" ");
+  return `${(lastSpace > 40 ? sliced.slice(0, lastSpace) : sliced).trimEnd()}…`;
+}
+
+function buildProductPageTitle(name: string, seoTitle?: string): string {
+  const cleanedSeo = seoTitle
+    ?.replace(/\s*\|\s*Pure\s*&\s*Best\s*Quality\s*[–-]\s*Soham Enterprises$/i, "")
+    .replace(/\s*[|–-]\s*Soham Enterprises$/i, "")
+    .trim();
+
+  if (cleanedSeo && cleanedSeo.length <= 40) {
+    return `${cleanedSeo} – Bulk Oil`.length <= 40 ? `${cleanedSeo} – Bulk Oil` : cleanedSeo;
+  }
+
+  const candidates = [
+    `${name} Bulk Supplier Mumbai`,
+    `${name} Wholesale Supplier`,
+    `${name} Bulk Oil`,
+    name,
+  ];
+  return candidates.find((c) => c.length <= 40) || name.slice(0, 40);
+}
+
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const { slug } = await params;
   const product = getProductBySlug(slug);
 
   if (!product) {
     return {
-      title: "Product Not Found | Soham Enterprises",
+      title: "Product Not Found",
     };
   }
 
   const seo = productSeoData[slug];
 
-  const title = seo?.seoTitle || `${product.name} Wholesale Supplier & Bulk Manufacturer Mumbai | Soham Enterprises`;
-  const description = seo?.metaDescription || product.description || `Buy 100% pure lab-tested ${product.name} in bulk from Soham Enterprises, Kalbadevi, Mumbai. Available for cosmetic, pharmaceutical, and aroma formulations. Same-day Mumbai dispatch & pan-India delivery.`;
+  const title = buildProductPageTitle(product.name, seo?.seoTitle);
+  const rawDescription =
+    seo?.metaDescription ||
+    product.description ||
+    `Buy 100% pure ${product.name} in bulk from Soham Enterprises, Kalbadevi, Mumbai. Same-day Mumbai dispatch & pan-India delivery.`;
+  const description = clampMetaText(rawDescription, 155);
   const keywords = seo?.secondaryKeywords 
     ? [seo.primaryKeyword, ...seo.secondaryKeywords] 
     : [
@@ -116,13 +146,18 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
     }
   ];
 
-  // Related products lookup
-  const relatedProducts = (seo?.relatedSlugs || ["lavender-oil", "peppermint-oil", "tea-tree-oil"])
-    .map(s => getProductBySlug(s))
-    .filter((p): p is typeof product => Boolean(p && p.name !== product.name))
+  // Related products lookup: use curated slugs when available, otherwise cyclic catalog neighbors
+  // so every product receives multiple dofollow incoming internal links.
+  const currentIndex = products.findIndex((p) => getSlug(p.name) === slug);
+  const cyclicNeighbors = [1, 2, 3].map((offset) => products[(currentIndex + offset) % products.length]);
+  const curatedRelated = (seo?.relatedSlugs || [])
+    .map((s) => getProductBySlug(s))
+    .filter((p): p is typeof product => Boolean(p && p.name !== product.name));
+  const relatedProducts = (curatedRelated.length >= 3 ? curatedRelated : [...curatedRelated, ...cyclicNeighbors])
+    .filter((p, idx, arr) => p.name !== product.name && arr.findIndex((x) => x.name === p.name) === idx)
     .slice(0, 3);
 
-  const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://soham-enterprises.vercel.app";
+  const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://sohamenterprises.vercel.app";
 
   return (
     <main className="min-h-screen bg-[#fdfcf8] pt-28 pb-20">

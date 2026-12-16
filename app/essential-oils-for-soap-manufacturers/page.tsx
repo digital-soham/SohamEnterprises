@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import { B2BLandingPage } from "@/components/seo/B2BLandingPage";
 
 export const metadata: Metadata = {
-  title: "Essential Oils for Soap Manufacturers | Bulk Supplier | Soham Enterprises",
+  title: "Essential Oils for Soap Makers",
   description:
-    "Bulk essential oils and carrier oils for soap manufacturers from Soham Enterprises, Mumbai. Explore suitable oils, evaluation guidance, documentation, and B2B enquiries.",
+    "Bulk essential oils & carrier oils for soap manufacturers from Soham Enterprises, Mumbai. Explore suitable oils, COA docs & B2B enquiries.",
   alternates: {
     canonical: "/essential-oils-for-soap-manufacturers",
   },

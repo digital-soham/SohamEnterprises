@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import { B2BLandingPage } from "@/components/seo/B2BLandingPage";
 
 export const metadata: Metadata = {
-  title: "Peppermint Essential Oil Supplier in Mumbai | Soham Enterprises",
+  title: "Peppermint Oil Supplier Mumbai",
   description:
-    "Wholesale supply of Peppermint Essential Oil from Soham Enterprises, Kalbadevi, Mumbai. Enquire for bulk pricing, packaging options, supply terms, and documentation.",
+    "Wholesale Peppermint Essential Oil from Soham Enterprises, Kalbadevi, Mumbai. Enquire for bulk pricing, packaging options, and COA docs.",
   alternates: {
     canonical: "/peppermint-essential-oil-supplier",
   },

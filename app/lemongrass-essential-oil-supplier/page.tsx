@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import { B2BLandingPage } from "@/components/seo/B2BLandingPage";
 
 export const metadata: Metadata = {
-  title: "Lemongrass Essential Oil Supplier in Mumbai | Soham Enterprises",
+  title: "Lemongrass Oil Supplier Mumbai",
   description:
-    "Soham Enterprises supplies Lemongrass Essential Oil in bulk and sample quantities from Kalbadevi, Mumbai. Contact us for pack sizes, batch documentation, and B2B pricing.",
+    "Soham Enterprises supplies bulk Lemongrass Essential Oil from Kalbadevi, Mumbai. Contact us for pack sizes, COA documentation, and B2B pricing.",
   alternates: {
     canonical: "/lemongrass-essential-oil-supplier",
   },

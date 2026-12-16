@@ -14,8 +14,8 @@ export const CATEGORIES: Record<string, CategoryData> = {
   "essential-oils": {
     slug: "essential-oils",
     name: "Pure Essential Oils",
-    seoTitle: "Pure Essential Oils Wholesale Supplier & Manufacturer Mumbai | Soham Enterprises",
-    metaDescription: "Buy 100% pure steam-distilled essential oils in bulk from Soham Enterprises, Kalbadevi, Mumbai. Lab-tested GC/MS quality, wholesale drums, same-day Mumbai delivery.",
+    seoTitle: "Pure Essential Oils Wholesale Mumbai",
+    metaDescription: "Buy 100% pure steam-distilled essential oils in bulk from Soham Enterprises, Kalbadevi, Mumbai. Lab-tested GC/MS quality & same-day Mumbai delivery.",
     h1: "Pure Essential Oils – Wholesale Supplier & Manufacturer in Mumbai",
     intro: "Soham Enterprises is a premier bulk supplier and distiller of 100% pure, therapeutic-grade essential oils located in Kalbadevi, Mumbai. Sourced from pristine botanical origins, our oils undergo rigorous GC/MS validation to meet pharmaceutical, cosmetic, and perfumery standards. Available in sample bottles (500ml, 1kg) and bulk commercial drums (5kg, 25kg, 200kg) with same-day Mumbai dispatch.",
     faqs: [
@@ -36,8 +36,8 @@ export const CATEGORIES: Record<string, CategoryData> = {
   "carrier-oils": {
     slug: "carrier-oils",
     name: "Cold-Pressed Carrier Oils",
-    seoTitle: "Cold-Pressed Carrier Oils Wholesale Supplier Mumbai | Soham Enterprises",
-    metaDescription: "Wholesale supplier of virgin cold-pressed carrier oils in Mumbai. Bulk Golden Jojoba, Argan, Almond, Rosehip, Avocado & Kalonji oils for cosmetic formulation.",
+    seoTitle: "Cold-Pressed Carrier Oils Wholesale",
+    metaDescription: "Wholesale supplier of virgin cold-pressed carrier oils in Mumbai. Bulk Golden Jojoba, Argan, Almond, Rosehip & Kalonji oils for cosmetic formulation.",
     h1: "Cold-Pressed Carrier Oils – Bulk Cosmetic Grade Supplier in Mumbai",
     intro: "Discover our premium selection of virgin, cold-pressed carrier oils engineered for cosmetic laboratories, Ayurvedic formulators, and soap manufacturers. Cold-pressing preserves natural fatty acids, squalene, and vitamins, guaranteeing maximum stability and skin compatibility. Stocked at our Mumbai warehouse for immediate trade fulfillment.",
     faqs: [
@@ -54,7 +54,7 @@ export const CATEGORIES: Record<string, CategoryData> = {
   "aroma-chemicals": {
     slug: "aroma-chemicals",
     name: "Aroma Chemicals & Specialty Compounds",
-    seoTitle: "Aroma Chemicals & Flavor Compounds Supplier Mumbai | Soham Enterprises",
+    seoTitle: "Aroma Chemicals Supplier Mumbai",
     metaDescription: "Leading supplier of industrial aroma chemicals, isolated botanical fractions, Anethol, Methyl Salicylate, and Menthol Crystals in Kalbadevi, Mumbai.",
     h1: "Aroma Chemicals & Industrial Fragrance Compounds in Mumbai",
     intro: "Soham Enterprises provides high-assay aroma chemicals, pure isolated compounds, and flavoring fractions for fragrance creation, pharmaceuticals, and industrial formulations. Located in Mumbai's chemical trade center (Kalbadevi / Zaveri Bazaar), we offer immediate ex-stock availability and pan-India shipping.",
@@ -72,7 +72,7 @@ export const CATEGORIES: Record<string, CategoryData> = {
   "traditional-extracts": {
     slug: "traditional-extracts",
     name: "Traditional Herbal & Botanical Extracts",
-    seoTitle: "Traditional Herbal Extracts & Pure Camphor Supplier Mumbai | Soham Enterprises",
+    seoTitle: "Herbal Extracts & Camphor Mumbai",
     metaDescription: "Wholesale supplier of pure Bhimseni Kapoor, Nagarmotha Oil, Mehandi Oil, and traditional Indian herbal extracts in Kalbadevi, Mumbai.",
     h1: "Traditional Botanical Extracts & Authentic Bhimseni Kapoor Mumbai",
     intro: "Honor ancient Ayurvedic heritage with our range of traditional botanical extracts and unadulterated resins. From authentic edible-grade Bhimseni Kapoor (pure Borneo camphor) to artisanal Nagarmotha and Mehandi oils, we provide pristine raw materials for incense makers, Ayurvedic physicians, and wellness brands.",

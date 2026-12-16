@@ -4,6 +4,17 @@ const nextConfig: NextConfig = {
   async redirects() {
     return [
       {
+        source: '/:path*',
+        has: [
+          {
+            type: 'host',
+            value: 'soham-enterprises.vercel.app',
+          },
+        ],
+        destination: 'https://sohamenterprises.vercel.app/:path*',
+        statusCode: 301,
+      },
+      {
         source: '/products/jajoba-oil',
         destination: '/products/jojoba-oil',
         statusCode: 301,

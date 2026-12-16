@@ -222,7 +222,7 @@ export const productSeoData: Record<string, ProductSEO> = {
         answer: "It is commonly used by balm and ointment makers, fragrance houses, wellness brands, mainly for balms, rubs, massage oils, flavour and fragrance work and traditional formulations."
       }
     ],
-    relatedSlugs: ["clove-bud-oil", "black-pepper-oil", "thyme-oil"]
+    relatedSlugs: ["clove-oil-pg", "black-pepper-oil", "thyme-oil"]
   },
 
   "almond-oil-5": {
@@ -509,7 +509,7 @@ export const productSeoData: Record<string, ProductSEO> = {
         answer: "It is commonly used by fragrance makers, soap manufacturers and wellness brands, mainly for diffuser blends, soaps, massage blends, fragrance work and flavour applications."
       }
     ],
-    relatedSlugs: ["tulsi-oil", "rosemary-oil", "bergamot-oil"]
+    relatedSlugs: ["holy-basil-oil", "rosemary-oil", "bergamot-oil"]
   },
 
   "bergamot-oil": {

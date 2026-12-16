@@ -5,7 +5,7 @@ import { PurityGuides } from "@/components/home/PurityGuides";
 import { products } from "@/lib/products";
 
 export const metadata: Metadata = {
-  title: "Premium Essential Oils Catalog | Soham Enterprises",
+  title: "Essential Oils & Extracts Catalog",
   description: "Browse our expansive catalog of over 60+ natural extracts, industrial oils, and pharmaceutical grade compounds. Exporting global quality ingredients.",
   alternates: {
     canonical: "/products",

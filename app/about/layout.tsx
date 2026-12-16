@@ -1,7 +1,7 @@
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "About Us | Essential Oils Supplier Mumbai | Soham Enterprises",
+  title: "About Us | Pure Essential Oils Mumbai",
   description: "Established in 2014 in Kalbadevi, Mumbai, Soham Enterprises is a wholesale supplier of essential oils, carrier oils, and fragrance raw materials.",
   keywords: [
     "About Soham Enterprises",
@@ -30,7 +30,7 @@ export const metadata: Metadata = {
 };
 
 export default function AboutLayout({ children }: { children: React.ReactNode }) {
-  const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://soham-enterprises.vercel.app";
+  const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://sohamenterprises.vercel.app";
 
   const breadcrumbSchema = {
     "@context": "https://schema.org",

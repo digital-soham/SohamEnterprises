@@ -1,7 +1,7 @@
 import React from 'react';
 
 export const OrganizationSchema = () => {
-  const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://soham-enterprises.vercel.app";
+  const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://sohamenterprises.vercel.app";
 
   const schema = {
     "@context": "https://schema.org",
