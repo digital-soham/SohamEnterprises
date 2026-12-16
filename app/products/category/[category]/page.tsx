@@ -1,5 +1,6 @@
 import { CATEGORIES, getProductsByCategory } from "@/lib/categories";
 import { getSlug } from "@/lib/products";
+import { getWhatsAppUrl, TEL_HREF, PHONE_DISPLAY } from "@/lib/contact";
 import { blogPosts } from "@/lib/blogData";
 import { PurityGuides } from "@/components/home/PurityGuides";
 import { notFound } from "next/navigation";
@@ -293,7 +294,7 @@ export default async function CategoryPage({ params }: { params: Promise<{ categ
           </div>
           <div className="flex flex-wrap gap-3">
             <a
-              href="https://wa.me/919930996570?text=Hi%20Soham%20Enterprises,%20I%20would%20like%20to%20request%20a%20wholesale%20quote."
+              href={getWhatsAppUrl("Hi Soham Enterprises, I would like to request a wholesale quote.")}
               target="_blank"
               rel="noopener noreferrer"
               className="bg-[#D4AF37] text-[#1A3C2F] px-6 py-3.5 rounded-xl font-bold uppercase text-xs tracking-wider hover:bg-white transition-all flex items-center gap-2 shadow"
@@ -302,11 +303,11 @@ export default async function CategoryPage({ params }: { params: Promise<{ categ
               <span>WhatsApp Inquiries</span>
             </a>
             <a
-              href="tel:+919930996570"
+              href={TEL_HREF}
               className="bg-white/10 border border-white/20 text-white px-6 py-3.5 rounded-xl font-bold uppercase text-xs tracking-wider hover:bg-white hover:text-[#1A3C2F] transition-all flex items-center gap-2"
             >
               <Phone size={16} />
-              <span>Call: +91 99309 96570</span>
+              <span>Call: {PHONE_DISPLAY}</span>
             </a>
           </div>
         </div>

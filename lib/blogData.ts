@@ -11,6 +11,7 @@ export interface ContentBlock {
   author?: string;
   caption?: string;
   items?: string[];
+  ordered?: boolean;
   table?: ContentTable;
   href?: string;
   buttonLabel?: string;
@@ -860,12 +861,13 @@ export const blogPosts: BlogPost[] = [
       },
       {
         type: "list",
+        ordered: true,
         items: [
-          "1. Blend top notes (citrus, mint, eucalyptus) with a base note such as patchouli, cedarwood or sandalwood.",
-          "2. Add a small amount of kaolin or bentonite clay to the batter, which some soap makers use to help hold fragrance. Test it on a small batch first.",
-          "3. Add essential oil at light trace, mix well, and pour promptly.",
-          "4. Keep bars cool and out of direct sunlight while curing and in storage.",
-          "5. Buy fresh oil in an amount you will use within a few months.",
+          "Blend top notes (citrus, mint, eucalyptus) with a base note such as patchouli, cedarwood or sandalwood.",
+          "Add a small amount of kaolin or bentonite clay to the batter, which some soap makers use to help hold fragrance. Test it on a small batch first.",
+          "Add essential oil at light trace, mix well, and pour promptly.",
+          "Keep bars cool and out of direct sunlight while curing and in storage.",
+          "Buy fresh oil in an amount you will use within a few months.",
         ],
       },
       {
@@ -1108,13 +1110,14 @@ export const blogPosts: BlogPost[] = [
       },
       {
         type: "list",
+        ordered: true,
         items: [
-          "1. **Melt the wax** to the temperature your supplier recommends. For many soy waxes this is around **80–85°C**.",
-          "2. **Add the fragrance oil** and stir gently for about **two minutes**, scraping the sides and bottom of the pot.",
-          "3. **Let the wax cool** to the pour temperature on the data sheet. For many container soy waxes this is around **50–60°C**.",
-          "4. **Pour into jars** with the wick centred, and let the candles cool slowly at room temperature, away from drafts.",
-          "5. **Cure the candles.** Most makers wait at least **1–2 weeks** before judging the scent.",
-          "6. **Do a test burn** before selling.",
+          "**Melt the wax** to the temperature your supplier recommends. For many soy waxes this is around **80–85°C**.",
+          "**Add the fragrance oil** and stir gently for about **two minutes**, scraping the sides and bottom of the pot.",
+          "**Let the wax cool** to the pour temperature on the data sheet. For many container soy waxes this is around **50–60°C**.",
+          "**Pour into jars** with the wick centred, and let the candles cool slowly at room temperature, away from drafts.",
+          "**Cure the candles.** Most makers wait at least **1–2 weeks** before judging the scent.",
+          "**Do a test burn** before selling.",
         ],
       },
       {
@@ -1197,12 +1200,13 @@ export const blogPosts: BlogPost[] = [
       },
       {
         type: "list",
+        ordered: true,
         items: [
-          "1. Make three jars with the same wax, wick, and jar, at **6%, 8%, and 10% load**.",
-          "2. Label each one and cure for **1–2 weeks**.",
-          "3. Smell them unlit, then burn each for about **3 hours** in a closed room.",
-          "4. Record cold throw, hot throw, wax pool, soot, and any sweating.",
-          "5. Choose the **lowest load that gives good throw**. It performs well and saves money on fragrance in every candle you make.",
+          "Make three jars with the same wax, wick, and jar, at **6%, 8%, and 10% load**.",
+          "Label each one and cure for **1–2 weeks**.",
+          "Smell them unlit, then burn each for about **3 hours** in a closed room.",
+          "Record cold throw, hot throw, wax pool, soot, and any sweating.",
+          "Choose the **lowest load that gives good throw**. It performs well and saves money on fragrance in every candle you make.",
         ],
       },
       {

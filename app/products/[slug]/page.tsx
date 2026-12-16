@@ -1,4 +1,5 @@
 import { products, getSlug, getProductBySlug } from "@/lib/products";
+import { getWhatsAppUrl } from "@/lib/contact";
 import { productSeoData } from "@/lib/productSeoData";
 import { notFound } from "next/navigation";
 import { Metadata } from "next";
@@ -119,7 +120,7 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
   
   // WhatsApp quotation link
   const quoteMessage = `Hi Soham Enterprises, I would like to request a quote / sample for ${product.name} (Bulk Quantity). Please share details.`;
-  const whatsappUrl = `https://wa.me/919930996570?text=${encodeURIComponent(quoteMessage)}`;
+  const whatsappUrl = getWhatsAppUrl(quoteMessage);
 
   // Default / custom key features
   const keyFeatures = seo?.keyFeatures || [

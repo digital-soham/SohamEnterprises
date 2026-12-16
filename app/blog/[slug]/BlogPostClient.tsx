@@ -6,6 +6,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { Calendar, Clock, ArrowLeft, ArrowRight, Sparkles, Share2, FileDown, MessageCircle } from "lucide-react";
 import { BlogPost } from "@/lib/blogData";
+import { getWhatsAppUrl } from "@/lib/contact";
 import { MandalaIcon } from "@/components/ui/MandalaIcon";
 import { toast } from "sonner";
 
@@ -236,11 +237,18 @@ export default function BlogPostClient({ post, recommendedPosts }: BlogPostClien
                     key={idx}
                     className="my-10 p-8 bg-accent/40 border-l-4 border-secondary relative overflow-hidden shadow-sm rounded-r-lg"
                   >
-                    <div className="absolute right-4 top-4 text-secondary/15 text-8xl font-serif pointer-events-none select-none">
-                      &rdquo;
-                    </div>
-                    <p className="text-lg md:text-xl italic font-serif text-primary mb-4 leading-relaxed relative z-10">
-                      &ldquo;{block.value}&rdquo;
+                    <p
+                      className={`text-lg md:text-xl font-serif text-primary leading-relaxed relative z-10 ${
+                        block.author ? "italic mb-4" : ""
+                      }`}
+                    >
+                      {block.author ? (
+                        <>
+                          &ldquo;{renderRichText(block.value || "")}&rdquo;
+                        </>
+                      ) : (
+                        renderRichText(block.value || "")
+                      )}
                     </p>
                     {block.author && (
                       <footer className="text-xs uppercase tracking-widest font-bold text-secondary text-right relative z-10">
@@ -259,17 +267,33 @@ export default function BlogPostClient({ post, recommendedPosts }: BlogPostClien
                         {block.value}
                       </p>
                     )}
-                    <ul className="space-y-4">
-                      {block.items?.map((item, i) => (
-                        <li
-                          key={i}
-                          className="flex items-start gap-3.5 text-sm md:text-base leading-relaxed text-foreground/80 font-light"
-                        >
-                          <span className="w-1.5 h-1.5 rounded-full bg-secondary mt-2.5 flex-shrink-0 shadow-sm" />
-                          <span>{renderRichText(item)}</span>
-                        </li>
-                      ))}
-                    </ul>
+                    {block.ordered ? (
+                      <ol className="space-y-4">
+                        {block.items?.map((item, i) => (
+                          <li
+                            key={i}
+                            className="flex items-start gap-3.5 text-sm md:text-base leading-relaxed text-foreground/80 font-light"
+                          >
+                            <span className="font-bold text-secondary min-w-[1.25rem] flex-shrink-0">
+                              {i + 1}.
+                            </span>
+                            <span>{renderRichText(item)}</span>
+                          </li>
+                        ))}
+                      </ol>
+                    ) : (
+                      <ul className="space-y-4">
+                        {block.items?.map((item, i) => (
+                          <li
+                            key={i}
+                            className="flex items-start gap-3.5 text-sm md:text-base leading-relaxed text-foreground/80 font-light"
+                          >
+                            <span className="w-1.5 h-1.5 rounded-full bg-secondary mt-2.5 flex-shrink-0 shadow-sm" />
+                            <span>{renderRichText(item)}</span>
+                          </li>
+                        ))}
+                      </ul>
+                    )}
                   </div>
                 );
 
@@ -371,7 +395,7 @@ export default function BlogPostClient({ post, recommendedPosts }: BlogPostClien
                         </Link>
                       )}
                       <a
-                        href="https://wa.me/919930996570?text=Hi%20Soham%20Enterprises,%20I%20would%20like%20a%20sample%20COA%20and%20bulk%20wholesale%20quote."
+                        href={getWhatsAppUrl("Hi Soham Enterprises, I would like a sample COA and bulk wholesale quote.")}
                         target="_blank"
                         rel="noopener noreferrer"
                         className="inline-flex items-center gap-2 bg-[#25D366] text-white px-5 py-3.5 text-xs font-bold uppercase tracking-widest hover:bg-[#1fb857] transition-colors"
