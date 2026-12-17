@@ -394,6 +394,13 @@ export default function IndiaWholesaleSupplierPage() {
               <span>Navi Mumbai</span>
               <ArrowRight size={13} />
             </Link>
+            <Link
+              href="/blog/essential-oil-wholesale-price-india"
+              className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-[#1A3C2F] bg-white px-4 py-2.5 rounded-lg border border-stone-200 hover:border-[#D4AF37]"
+            >
+              <span>Wholesale Price Guide</span>
+              <ArrowRight size={13} />
+            </Link>
           </div>
         </section>
 

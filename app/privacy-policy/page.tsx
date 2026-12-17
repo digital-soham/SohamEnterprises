@@ -5,7 +5,7 @@ import { PHONE_DISPLAY } from "@/lib/contact";
 export const metadata: Metadata = {
   title: "Privacy Policy",
   description:
-    "Privacy Policy for Soham Enterprises — how we handle contact, sample, and wholesale enquiry information.",
+    "Privacy Policy for Soham Enterprises, Mumbai — how we collect, store, and protect contact, sample request, and B2B wholesale enquiry details.",
   alternates: {
     canonical: "/privacy-policy",
   },

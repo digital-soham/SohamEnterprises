@@ -39,8 +39,8 @@ const mumbaiJsonLd = {
   "@context": "https://schema.org",
   "@graph": [
     {
-      "@type": "Store",
-      "@id": "https://sohamenterprises.vercel.app/#organization",
+      "@type": "WholesaleStore",
+      "@id": "https://sohamenterprises.vercel.app/#store",
       "name": "Soham Enterprises",
       "url": "https://sohamenterprises.vercel.app/",
       "telephone": "+919930996570",
@@ -66,13 +66,7 @@ const mumbaiJsonLd = {
       "sameAs": [
         "https://maps.google.com/maps?cid=4273157469694114729",
         "https://wa.me/919930282855"
-      ],
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "5.0",
-        "reviewCount": "26",
-        "bestRating": "5"
-      }
+      ]
     },
     {
       "@type": "FAQPage",

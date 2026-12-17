@@ -5,7 +5,7 @@ import { PHONE_DISPLAY } from "@/lib/contact";
 export const metadata: Metadata = {
   title: "Terms of Use",
   description:
-    "Terms of Use for Soham Enterprises — product information, wholesale enquiries, samples, payment, and delivery terms.",
+    "Terms of Use for Soham Enterprises, Mumbai — B2B product specifications, wholesale bulk enquiries, sample requests, payment, and pan-India delivery terms.",
   alternates: {
     canonical: "/terms-of-use",
   },

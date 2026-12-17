@@ -16,57 +16,32 @@ export function Hero() {
       <div className="w-full lg:w-[55%] flex items-center justify-start p-6 lg:p-12 xl:p-20 pt-32 lg:pt-28 relative z-10">
         <div className="max-w-xl text-left">
           
-          <motion.div
-             initial={{ opacity: 0, x: -20 }}
-             animate={{ opacity: 1, x: 0 }}
-             transition={{ duration: 0.6 }}
-             className="flex items-center gap-3 mb-6"
-          >
+          <div className="flex items-center gap-3 mb-6">
             <div className="h-[2px] w-12 bg-secondary" />
             <span className="text-secondary font-bold uppercase tracking-[0.2em] text-xs">
               Est. 2014
             </span>
-          </motion.div>
+          </div>
 
-
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.8, delay: 0.15 }}
-            className="mb-3 mt-12 text-primary font-medium tracking-wider text-base lg:text-lg flex items-center gap-2"
-          >
+          <div className="mb-3 mt-12 text-primary font-medium tracking-wider text-base lg:text-lg flex items-center gap-2">
             <span>Kalbadevi, Mumbai • B2B Bulk &amp; Trade Supply</span>
-          </motion.div>
+          </div>
 
-          <motion.h1
-            initial={{ opacity: 0, y: 30 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.8, delay: 0.2 }}
-            className="text-3xl md:text-5xl lg:text-6xl font-serif font-bold text-primary mb-6 leading-[1.12]"
-          >
+          <h1 className="text-3xl md:text-5xl lg:text-6xl font-serif font-bold text-primary mb-6 leading-[1.12]">
             Essential Oils and Natural Raw Materials Supplier in Mumbai
-          </motion.h1>
+          </h1>
 
-          <motion.p
-            initial={{ opacity: 0, y: 30 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.8, delay: 0.4 }}
-            className="text-base md:text-lg text-muted-foreground mb-8 leading-relaxed max-w-lg"
-          >
+          <p className="text-base md:text-lg text-muted-foreground mb-8 leading-relaxed max-w-lg">
             Soham Enterprises supplies essential oils, carrier oils and fragrance raw materials from Kalbadevi, Mumbai, supplied to businesses across India. Get samples, bulk pricing and quotes on WhatsApp.
-          </motion.p>
+          </p>
 
-          <motion.div
-             initial={{ opacity: 0, y: 20 }}
-             animate={{ opacity: 1, y: 0 }}
-             transition={{ duration: 0.8, delay: 0.6 }}
-             className="flex flex-wrap gap-3"
-          >
-             <Link href="/products" className="w-full sm:w-auto">
-                <button className="bg-primary text-white px-7 py-4 rounded-none border border-primary text-sm md:text-base font-medium transition-all hover:bg-primary/90 hover:shadow-xl flex items-center gap-3 w-full justify-center">
-                  Explore Collection
-                  <ArrowRight size={18} />
-                </button>
+          <div className="flex flex-wrap gap-3">
+             <Link
+               href="/products"
+               className="w-full sm:w-auto bg-primary text-white px-7 py-4 rounded-none border border-primary text-sm md:text-base font-medium transition-all hover:bg-primary/90 hover:shadow-xl flex items-center gap-3 justify-center"
+             >
+               Explore Collection
+               <ArrowRight size={18} />
              </Link>
              <a
                href={getWhatsAppUrl("Hello Soham Enterprises, I would like to enquire about bulk essential oils.")}
@@ -82,15 +57,10 @@ export function Hero() {
              >
                Call {PHONE_DISPLAY}
              </a>
-          </motion.div>
+          </div>
 
           {/* Quick Stats / Trust */}
-          <motion.div 
-            initial={{ opacity: 0 }}
-            animate={{ opacity: 1 }}
-            transition={{ delay: 1, duration: 1 }}
-            className="mt-12 md:mt-16 flex items-center gap-8 border-t border-gray-200 pt-8"
-          >
+          <div className="mt-12 md:mt-16 flex items-center gap-8 border-t border-gray-200 pt-8">
             <div className="flex flex-col gap-1">
                 <div className="flex items-center gap-2 text-primary font-semibold">
                     <Leaf size={18} />
@@ -106,22 +76,18 @@ export function Hero() {
                 </div>
                 <span className="text-xs text-muted-foreground uppercase tracking-wider">Bulk &amp; Sample Supply</span>
             </div>
-          </motion.div>
+          </div>
         </div>
       </div>
 
       {/* RIGHT IMAGE SIDE */}
       <div className="hidden lg:block w-full lg:w-1/2 relative h-auto">
-        <motion.div
-            initial={{ scale: 1.1, opacity: 0 }}
-            animate={{ scale: 1, opacity: 1 }}
-            transition={{ duration: 1.2 }}
-            className="absolute inset-0 overflow-hidden"
-        >
+        <div className="absolute inset-0 overflow-hidden">
             <Image
                 src="/hero-bg.png"
                 alt="Soham Enterprises Essential Oils and Raw Materials Supplier Mumbai"
                 fill
+                priority
                 sizes="(max-width: 768px) 100vw, 50vw"
                 className="object-cover"
             />
@@ -136,7 +102,7 @@ export function Hero() {
 
              {/* Gradient Overlay for better blend on mobile */}
              <div className="absolute inset-x-0 bottom-0 h-32 bg-gradient-to-t from-[#fdfcf8] to-transparent lg:hidden" />
-        </motion.div>
+        </div>
 
         {/* Floating Badge - Absolute Center */}
         <motion.div 
@@ -170,12 +136,7 @@ export function Hero() {
       </div>
 
       {/* Stats Strip Overlay - Grid on Mobile, Absolute Bottom on Desktop */}
-      <motion.div 
-        initial={{ opacity: 0, y: 50 }}
-        animate={{ opacity: 1, y: 0 }}
-        transition={{ delay: 1.2, duration: 0.8 }}
-        className="relative lg:absolute lg:bottom-0 left-0 w-full z-40 bg-[#d4af37] text-[#1A3C2F] py-3 mt-0 lg:mt-0 shadow-[-10px_-10px_30px_rgba(0,0,0,0.1)]"
-      >
+      <div className="relative lg:absolute lg:bottom-0 left-0 w-full z-40 bg-[#d4af37] text-[#1A3C2F] py-3 mt-0 lg:mt-0 shadow-[-10px_-10px_30px_rgba(0,0,0,0.1)]">
           <div className="max-w-6xl mx-auto px-6">
               <div className="grid grid-cols-2 md:flex md:justify-center md:items-center gap-4 md:gap-8 xl:gap-12 text-center md:divide-x divide-[#1A3C2F]/10">
                   <div className="px-2 md:px-6 first:pl-0">
@@ -192,7 +153,7 @@ export function Hero() {
                   </div>
               </div>
           </div>
-      </motion.div>
+      </div>
     </section>
   );
 }

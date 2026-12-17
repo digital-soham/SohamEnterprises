@@ -12,6 +12,8 @@ const INDUSTRIES = [
   "Soap",
   "Candle",
   "Cosmetic",
+  "Perfumer / Fragrance",
+  "Ayurvedic / Herbal",
   "Spa or Salon",
   "Distributor",
   "Other",
@@ -121,11 +123,13 @@ export function ContactForm() {
       <form onSubmit={handleSubmit(onSubmit)} className="space-y-3 lg:space-y-6">
         <div className="grid grid-cols-1 md:grid-cols-2 gap-3 lg:gap-6">
           <UnderlineInput
+            id="enquiry-name"
             label="Full Name"
             {...register("name")}
             error={errors.name?.message}
           />
           <UnderlineInput
+            id="enquiry-phone"
             label="Phone Number"
             type="tel"
             {...register("phone")}
@@ -135,11 +139,13 @@ export function ContactForm() {
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-3 lg:gap-6">
           <UnderlineInput
+            id="enquiry-product"
             label="Product Name (e.g. Lavender Oil)"
             {...register("productName")}
             error={errors.productName?.message}
           />
           <UnderlineInput
+            id="enquiry-quantity"
             label="Quantity (e.g. 500 ml, 5 kg, 25 kg)"
             {...register("quantity")}
             error={errors.quantity?.message}
@@ -148,10 +154,11 @@ export function ContactForm() {
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-3 lg:gap-6">
           <div className="relative pt-2 lg:pt-4">
-            <label className="block text-[10px] lg:text-xs text-white/60 mb-1">
+            <label htmlFor="enquiry-industry" className="block text-[10px] lg:text-xs text-white/60 mb-1">
               Industry
             </label>
             <select
+              id="enquiry-industry"
               {...register("industry")}
               className="w-full bg-[#1A3C2F] border-b border-white/20 text-white focus:outline-none focus:border-[#d4af37] transition-all py-1.5 lg:py-2 text-sm lg:text-base"
             >
@@ -167,6 +174,7 @@ export function ContactForm() {
           </div>
 
           <UnderlineInput
+            id="enquiry-email"
             label="Email Address (Optional)"
             type="email"
             {...register("email")}
@@ -176,6 +184,7 @@ export function ContactForm() {
 
         <div className="relative group pt-1 lg:pt-3">
           <textarea
+            id="enquiry-message"
             {...register("message")}
             placeholder=" "
             rows={2}
@@ -183,7 +192,7 @@ export function ContactForm() {
               errors.message ? "border-red-500" : ""
             }`}
           />
-          <label className="absolute left-0 top-1 lg:top-2 text-[10px] lg:text-sm text-white/50 transition-all peer-placeholder-shown:text-sm lg:peer-placeholder-shown:text-base peer-placeholder-shown:text-white/50 peer-placeholder-shown:top-3 lg:peer-placeholder-shown:top-4 peer-focus:-top-1.5 lg:peer-focus:-top-2 peer-focus:text-[9px] lg:peer-focus:text-xs peer-focus:text-[#d4af37]">
+          <label htmlFor="enquiry-message" className="absolute left-0 top-1 lg:top-2 text-[10px] lg:text-sm text-white/50 transition-all peer-placeholder-shown:text-sm lg:peer-placeholder-shown:text-base peer-placeholder-shown:text-white/50 peer-placeholder-shown:top-3 lg:peer-placeholder-shown:top-4 peer-focus:-top-1.5 lg:peer-focus:-top-2 peer-focus:text-[9px] lg:peer-focus:text-xs peer-focus:text-[#d4af37]">
             Additional notes (Optional)
           </label>
           {errors.message && (
@@ -211,10 +220,11 @@ export function ContactForm() {
   );
 }
 
-function UnderlineInput({ label, error, type = "text", ...props }: any) {
+function UnderlineInput({ id, label, error, type = "text", ...props }: any) {
   return (
     <div className="relative group pt-2 lg:pt-4">
       <input
+        id={id}
         type={type}
         placeholder=" "
         className={`peer w-full bg-transparent border-b border-white/20 text-white placeholder-transparent focus:outline-none focus:border-[#d4af37] transition-all py-1.5 lg:py-2 text-sm lg:text-base ${
@@ -222,7 +232,7 @@ function UnderlineInput({ label, error, type = "text", ...props }: any) {
         }`}
         {...props}
       />
-      <label className="absolute left-0 top-2 lg:top-4 text-[10px] lg:text-sm text-white/50 transition-all peer-placeholder-shown:text-sm lg:peer-placeholder-shown:text-base peer-placeholder-shown:text-white/50 peer-placeholder-shown:top-3.5 lg:peer-placeholder-shown:top-6 peer-focus:-top-1 lg:peer-focus:top-0 peer-focus:text-[9px] lg:peer-focus:text-xs peer-focus:text-[#d4af37] pointer-events-none">
+      <label htmlFor={id} className="absolute left-0 top-2 lg:top-4 text-[10px] lg:text-sm text-white/50 transition-all peer-placeholder-shown:text-sm lg:peer-placeholder-shown:text-base peer-placeholder-shown:text-white/50 peer-placeholder-shown:top-3.5 lg:peer-placeholder-shown:top-6 peer-focus:-top-1 lg:peer-focus:top-0 peer-focus:text-[9px] lg:peer-focus:text-xs peer-focus:text-[#d4af37] pointer-events-none">
         {label}
       </label>
       {error && <span className="text-red-400 text-xs mt-1 block">{error}</span>}

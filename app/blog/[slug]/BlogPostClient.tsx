@@ -4,9 +4,9 @@ import React from "react";
 import { motion, useScroll, useSpring } from "framer-motion";
 import Link from "next/link";
 import Image from "next/image";
-import { Calendar, Clock, ArrowLeft, ArrowRight, Sparkles, Share2, FileDown, MessageCircle } from "lucide-react";
+import { Calendar, Clock, ArrowLeft, ArrowRight, Sparkles, Share2, FileDown, MessageCircle, Phone } from "lucide-react";
 import { BlogPost } from "@/lib/blogData";
-import { getWhatsAppUrl } from "@/lib/contact";
+import { getWhatsAppUrl, PHONE_DISPLAY, TEL_HREF, WHATSAPP_DISPLAY } from "@/lib/contact";
 import { MandalaIcon } from "@/components/ui/MandalaIcon";
 import { toast } from "sonner";
 
@@ -401,7 +401,14 @@ export default function BlogPostClient({ post, recommendedPosts }: BlogPostClien
                         className="inline-flex items-center gap-2 bg-[#25D366] text-white px-5 py-3.5 text-xs font-bold uppercase tracking-widest hover:bg-[#1fb857] transition-colors"
                       >
                         <MessageCircle size={15} />
-                        <span>WhatsApp Desk</span>
+                        <span>WhatsApp: {WHATSAPP_DISPLAY}</span>
+                      </a>
+                      <a
+                        href={TEL_HREF}
+                        className="inline-flex items-center gap-2 bg-white/10 border border-white/25 text-white px-5 py-3.5 text-xs font-bold uppercase tracking-widest hover:bg-white hover:text-primary transition-colors"
+                      >
+                        <Phone size={15} />
+                        <span>Call: {PHONE_DISPLAY}</span>
                       </a>
                     </div>
                   </div>

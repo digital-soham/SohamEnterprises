@@ -33,7 +33,7 @@ export interface BlogPost {
   seoTitle: string;
   metaDescription: string;
   slug: string;
-  category: "Quality & Lab Testing" | "Carrier Oils" | "Candle & Soap";
+  category: "Quality & Lab Testing" | "Carrier Oils" | "Candle & Soap" | "Sourcing & Pricing";
   relatedCategories: string[];
   date: string;
   updatedAt: string;
@@ -596,7 +596,7 @@ export const blogPosts: BlogPost[] = [
       {
         type: "paragraph",
         value:
-          "Ready to lock in wholesale pricing for your next production cycle? Explore our [Pure Essential Oils collection](/products/category/essential-oils), browse all [80 bulk botanicals](/products), or visit our [Mumbai Essential Oil Supplier page](/essential-oil-supplier-mumbai) for Kalbadevi supply office pickup details.",
+          "Ready to lock in wholesale pricing for your next production cycle? Explore our [Pure Essential Oils collection](/products/category/essential-oils), browse all [80 bulk botanicals](/products), read our [essential oil wholesale price guide](/blog/essential-oil-wholesale-price-india), or visit our [Mumbai Essential Oil Supplier page](/essential-oil-supplier-mumbai) for Kalbadevi supply office pickup details.",
       },
       {
         type: "cta",
@@ -954,7 +954,7 @@ export const blogPosts: BlogPost[] = [
   {
     id: "5",
     title: "Fragrance Load in Soy Candles: How Much Fragrance Oil to Use (and How to Fix Weak Scent Throw)",
-    seoTitle: "Fragrance Load in Soy Candles: Usage Chart & Scent Throw Guide",
+    seoTitle: "Soy Candle Fragrance Load: Chart & Fix",
     metaDescription:
       "How much fragrance oil to use in soy candles: load chart by candle type, how to add it, and how to fix weak scent throw.",
     slug: "fragrance-load-soy-candles",
@@ -1252,13 +1252,606 @@ export const blogPosts: BlogPost[] = [
       {
         type: "paragraph",
         value:
-          "**Can I make candles with only essential oils?** Yes, but essential oils often throw weaker and burn off faster than candle-tested fragrance oils. Test small batches and check each oil’s flash point.",
+          "**Can I make candles with only essential oils?** Yes, but essential oils often throw weaker and burn off faster than candle-tested fragrance oils. Test small batches and check each oil’s flash point. If you are launching a new line, see our complete guide on [how to start a candle making business in India](/blog/how-to-start-candle-making-business-india).",
       },
       {
         type: "cta",
         value: "Need fragrance oils for your candles?",
         caption:
-          "Soham Enterprises supplies fragrance oils, essential oils, and carrier oils for candle makers from Kalbadevi, Mumbai, in trial packs and bulk quantities. For samples or a quotation, message us on WhatsApp at +91 99302 82855 or call +91 99309 96570.",
+          "Soham Enterprises supplies fragrance oils, essential oils, and carrier oils for candle makers from Kalbadevi, Mumbai, in trial packs and bulk quantities.",
+        href: "/#contact",
+        buttonLabel: "Request Samples / Quote",
+        secondaryHref: "/essential-oils-for-candle-manufacturers",
+        secondaryLabel: "Essential Oils for Candle Makers",
+      },
+    ],
+  },
+  {
+    id: "6",
+    title: "Essential Oil Wholesale Price in India: What Decides the Price per Kg and How to Compare Quotes",
+    seoTitle: "Essential Oil Wholesale Price in India",
+    metaDescription:
+      "What decides the wholesale price of essential oils in India, how GST and packing change a quote, and how to compare supplier quotes fairly.",
+    slug: "essential-oil-wholesale-price-india",
+    category: "Sourcing & Pricing",
+    relatedCategories: ["essential-oils", "carrier-oils", "aroma-chemicals"],
+    date: "2026-12-17",
+    updatedAt: "2026-12-17",
+    readTime: "6 min read",
+    excerpt:
+      "Why the same oil can cost three times more from different sellers, how GST and packing change a quote, and a checklist to compare quotes fairly.",
+    mainImage: "/images/blog/essential-oil-wholesale-price-india.webp",
+    mainImageAlt: "Essential oil bottles in different pack sizes beside a quotation sheet",
+    author: {
+      name: "Soham Enterprises",
+      role: "Essential Oil & Fragrance Oil Suppliers, Kalbadevi, Mumbai (Since 2014)",
+      avatar: "/logo.png",
+      type: "Organization",
+      url: "https://sohamenterprises.vercel.app",
+    },
+    content: [
+      {
+        type: "paragraph",
+        value:
+          "Short answer: there is no single wholesale price for essential oils in India. The price per kg depends on the oil, the species, the grade, the extraction method, the pack size and the batch quality, and it changes with each harvest. Even for one oil name, quotes can differ by three times or more, so the lowest price is rarely the best deal. This guide explains what decides the price and how to compare quotes fairly when sourcing from an [essential oil wholesale](/essential-oil-wholesale-supplier-india) supplier.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        value: "Why the same oil can have very different prices",
+      },
+      {
+        type: "paragraph",
+        value:
+          "Take [peppermint oil](/products/peppermint-oil). In recent marketplace listings in India, the quoted price for “peppermint oil” ranges from roughly ₹740 to over ₹3,000 per kg, while export data for mid-2026 shows an average of around ₹1,950 per kg. That gap is not random. Common reasons include:",
+      },
+      {
+        type: "list",
+        items: [
+          "**Different species sold under one name.** Cornmint (*Mentha arvensis*) and true peppermint (*Mentha piperita*) are different oils with different prices.",
+          "**Different extraction methods.** Steam-distilled oil, cold-pressed oil and solvent extracts are priced very differently.",
+          "**Different grades.** Cosmetic, food and pharma grades can have different specifications and prices.",
+          "**Different pack sizes and sellers.** A listing for a 10 ml bottle, a 5 kg can and a drum are not comparable.",
+          "**Adulteration.** A price far below the market is often a sign that the oil has been diluted or blended.",
+        ],
+      },
+      {
+        type: "heading",
+        level: 2,
+        value: "What decides the price per kg",
+      },
+      {
+        type: "table",
+        caption: "Key Factors That Determine Essential Oil Wholesale Prices in India",
+        table: {
+          headers: ["Factor", "Why it changes the price", "What to ask the supplier"],
+          rows: [
+            [
+              "**Botanical species**",
+              "Rare or low-yield plants cost more. Look-alike species cost less.",
+              "The full botanical (Latin) name",
+            ],
+            [
+              "**Extraction method**",
+              "Steam distillation, cold pressing, CO2 and solvent extraction give different products and costs.",
+              "The extraction method and the plant part used",
+            ],
+            [
+              "**Grade and specification**",
+              "Higher grades need tighter quality limits.",
+              "The grade (cosmetic, food, pharma) and the specification sheet",
+            ],
+            [
+              "**Origin and crop year**",
+              "Weather and harvest size change supply and cost each year.",
+              "The country of origin and the harvest or batch date",
+            ],
+            [
+              "**Quality documents**",
+              "Testing and documents add cost but reduce your risk.",
+              "A batch-specific COA or GC-MS report",
+            ],
+            [
+              "**Pack size**",
+              "Larger packs usually cost less per kg than small bottles.",
+              "The price for each pack size you may buy",
+            ],
+            [
+              "**Packaging**",
+              "Drums, HDPE cans, aluminium bottles and glass cost differently.",
+              "The packaging type included in the price",
+            ],
+            [
+              "**Quantity and repeat orders**",
+              "Larger and regular orders often get better rates.",
+              "Whether a monthly commitment lowers the rate",
+            ],
+            [
+              "**Market conditions**",
+              "Demand, exports, exchange rates and crop failures move prices.",
+              "How long the quote stays valid",
+            ],
+          ],
+        },
+      },
+      {
+        type: "heading",
+        level: 2,
+        value: "GST, freight and other costs",
+      },
+      {
+        type: "paragraph",
+        value:
+          "A quote is only comparable if you know what it includes.",
+      },
+      {
+        type: "list",
+        items: [
+          "**GST:** most essential oils are classified under HSN code 3301, which is charged 18% GST at the time of writing. Other products such as carrier oils and fragrance oils can have different HSN codes and rates, so confirm the code and rate for each product with your chartered accountant or on your supplier’s invoice.",
+          "**Freight:** some quotes are ex-Mumbai, which means you pay for transport, while others include delivery.",
+          "**Packing and handling:** drums, labels and special packing can be charged separately.",
+          "**Payment terms:** advance payment, credit and different payment methods can change the final rate.",
+        ],
+      },
+      {
+        type: "paragraph",
+        value:
+          "Always ask whether the price is **with or without GST** and **with or without delivery**.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        value: "How to compare quotes fairly",
+      },
+      {
+        type: "paragraph",
+        value:
+          "Before you decide, check that every quote matches on these points:",
+      },
+      {
+        type: "list",
+        ordered: true,
+        items: [
+          "The same botanical name and plant part.",
+          "The same extraction method and grade.",
+          "The same pack size and packaging type.",
+          "The same terms: GST, freight and payment.",
+          "The same quote validity date.",
+          "A batch COA or GC-MS report available for the oil you will actually receive.",
+        ],
+      },
+      {
+        type: "paragraph",
+        value:
+          "If two quotes differ on any of these points, the prices are not truly comparable.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        value: "Red flags in a low-price quote",
+      },
+      {
+        type: "list",
+        items: [
+          "The price is far below every other quote.",
+          "There is no botanical name, or the name is vague.",
+          "The seller will not share a batch number, a report or a sample.",
+          "The seller says “100% pure” but cannot show any test data.",
+          "The listing mixes bottle prices and drum prices without saying which is which.",
+        ],
+      },
+      {
+        type: "paragraph",
+        value:
+          "If you are worried about quality, read our guide on [how to check if an essential oil is pure](/blog/how-to-test-essential-oil-purity-gc-ms-guide) before you place a large order, or see our [bulk essential oils buying guide](/blog/bulk-essential-oils-buying-guide-candle-soap-makers).",
+      },
+      {
+        type: "heading",
+        level: 2,
+        value: "What to send when you ask for a wholesale quote",
+      },
+      {
+        type: "paragraph",
+        value:
+          "Suppliers can quote faster and more accurately when you send:",
+      },
+      {
+        type: "list",
+        items: [
+          "The oil name (and the species if you know it).",
+          "The quantity you need and how often you need it.",
+          "The use (soap, candle, cosmetic, spa, distribution) and the grade you need.",
+          "The delivery city.",
+          "Whether you want samples first.",
+        ],
+      },
+      {
+        type: "heading",
+        level: 2,
+        value: "Why prices change and how to protect yourself",
+      },
+      {
+        type: "paragraph",
+        value:
+          "Essential oil prices follow harvests, demand and currency changes, so a price from three months ago may no longer apply. To manage this:",
+      },
+      {
+        type: "list",
+        items: [
+          "Ask how long the quote is valid.",
+          "For regular needs, ask about monthly or quarterly orders at a fixed rate.",
+          "Keep a safety stock of the oils you use every month.",
+          "Re-check quotes before each large order.",
+        ],
+      },
+      {
+        type: "heading",
+        level: 2,
+        value: "Frequently asked questions",
+      },
+      {
+        type: "paragraph",
+        value:
+          "**What is the wholesale price of essential oil per kg in India?** It depends on the oil, the species, the grade and the pack size, and it changes with each harvest. For example, [peppermint oil](/products/peppermint-oil) listings range from roughly ₹740 to over ₹3,000 per kg. Ask for a quote for the exact oil and quantity you need.",
+      },
+      {
+        type: "paragraph",
+        value:
+          "**Is GST included in the wholesale price?** Not always. Ask whether the quote is with or without GST. Most essential oils under HSN 3301 attract 18% GST, but confirm the rate for each product.",
+      },
+      {
+        type: "paragraph",
+        value:
+          "**Do I get a lower price for larger quantities?** Usually yes. Larger packs and regular orders often get a lower rate per kg, so ask for slab pricing.",
+      },
+      {
+        type: "paragraph",
+        value:
+          "**Why are online prices lower than the quote I received?** Online listings often show the price of the cheapest pack, a different species or a lower grade, and they may exclude GST and freight. Compare quotes point by point using the checklist above.",
+      },
+      {
+        type: "paragraph",
+        value:
+          "**Can I get a sample before a bulk order?** Ask the supplier for a sample from the same batch you will buy, and test it in your own product before ordering in bulk.",
+      },
+      {
+        type: "cta",
+        value: "Need a wholesale quote?",
+        caption:
+          "Soham Enterprises supplies essential oils, carrier oils and fragrance oils from Kalbadevi, Mumbai, to businesses across India. Send the oil names and quantities you need and we will share a quote.",
+        href: "/#contact",
+        buttonLabel: "Request Wholesale Quote",
+        secondaryHref: "/essential-oil-wholesale-supplier-india",
+        secondaryLabel: "India Wholesale Supply",
+      },
+    ],
+  },
+  {
+    id: "7",
+    title: "How to Start a Candle Making Business in India: Supplies, Costs, Pricing and Where to Sell",
+    seoTitle: "How to Start a Candle Business in India",
+    metaDescription:
+      "How to start a candle making business in India: supplies list, fragrance load, pricing formula, legal basics, where to sell and a 30-day plan.",
+    slug: "how-to-start-candle-making-business-india",
+    category: "Candle & Soap",
+    relatedCategories: ["essential-oils", "aroma-chemicals"],
+    date: "2026-12-17",
+    updatedAt: "2026-12-17",
+    readTime: "8 min read",
+    excerpt:
+      "A step-by-step guide for new candle makers: supplies, fragrance load, test burns, pricing formula, legal basics, sales channels and a 30-day plan.",
+    mainImage: "/images/blog/how-to-start-candle-making-business-india.webp",
+    mainImageAlt: "Soy wax candles in glass jars with wicks and fragrance oil bottles on a workbench",
+    author: {
+      name: "Soham Enterprises",
+      role: "Essential Oil & Fragrance Oil Suppliers, Kalbadevi, Mumbai (Since 2014)",
+      avatar: "/logo.png",
+      type: "Organization",
+      url: "https://sohamenterprises.vercel.app",
+    },
+    content: [
+      {
+        type: "paragraph",
+        value:
+          "Short answer: you can start a candle business in India with a small budget from home, but the businesses that last do five things well: choose one clear product, buy quality wax, wicks and fragrance, test every candle before selling, price with a proper margin, and sell where buyers already look. This guide walks through each step, with a supplies list, a pricing formula and a 30-day plan.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        value: "Step 1: Choose your product",
+      },
+      {
+        type: "paragraph",
+        value:
+          "Do not start with ten products. Pick one and make it well.",
+      },
+      {
+        type: "list",
+        items: [
+          "**Soy container candles** are the most popular choice for beginners. They burn cleanly and suit jars and gifting.",
+          "**Pillar and molded candles** need a different wax and technique, and they are harder to scent well.",
+          "**Wax melts** need no wick and are good for testing fragrances cheaply.",
+          "**Gift sets and festive candles** (Diwali, weddings, corporate gifts) can earn higher margins if you have a clear design style.",
+        ],
+      },
+      {
+        type: "paragraph",
+        value:
+          "A good rule: start with soy container candles in two sizes and four or five fragrances.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        value: "Step 2: Supplies you need",
+      },
+      {
+        type: "table",
+        caption: "Starter Supplies Checklist for Candle Makers",
+        table: {
+          headers: ["Item", "What to look for"],
+          rows: [
+            [
+              "**Wax**",
+              "Container soy wax or a soy blend. Ask the supplier for the data sheet with the melt point, pour temperature and maximum fragrance load.",
+            ],
+            [
+              "**Wicks**",
+              "Sized for your jar diameter and wax. Buy small packs of several sizes for testing.",
+            ],
+            [
+              "**Fragrance oil**",
+              "Candle-tested fragrance oils with a data sheet that states the flash point and maximum load.",
+            ],
+            [
+              "**Containers**",
+              "Heat-safe jars or tins with straight sides. Check that they are made for candles.",
+            ],
+            [
+              "**Colour (optional)**",
+              "Dyes made for candle wax. Many soy candles are left natural.",
+            ],
+            [
+              "**Tools**",
+              "Digital scale, thermometer, melting pot or double boiler, pouring pitcher, wick stickers, wick centring tools, a heat-safe work surface.",
+            ],
+            [
+              "**Packaging and labels**",
+              "Boxes, labels with your brand name, burn warnings and batch details.",
+            ],
+          ],
+        },
+      },
+      {
+        type: "paragraph",
+        value:
+          "Buy small quantities first. A large stock of the wrong wax or fragrance is the most common early mistake. You can also review our [buying guide](/blog/bulk-essential-oils-buying-guide-candle-soap-makers) for pour temperatures and pack sizes.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        value: "Step 3: Learn the basics of scent",
+      },
+      {
+        type: "paragraph",
+        value:
+          "Scent is what customers remember, and it is the part beginners get wrong. Two numbers matter:",
+      },
+      {
+        type: "list",
+        items: [
+          "**Fragrance load:** most soy container candles use about 6–10% fragrance oil by weight of the wax, never above your wax supplier’s maximum.",
+          "**Cure time:** most makers wait at least 1–2 weeks before judging the scent.",
+        ],
+      },
+      {
+        type: "paragraph",
+        value:
+          "Read our full guide on [fragrance load in soy candles](/blog/fragrance-load-soy-candles) for the formula, a load chart and fixes for weak scent throw.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        value: "Step 4: Test before you sell",
+      },
+      {
+        type: "paragraph",
+        value:
+          "Make test batches and write down what you did.",
+      },
+      {
+        type: "list",
+        ordered: true,
+        items: [
+          "Make three jars at different fragrance loads, for example 6%, 8% and 10%.",
+          "Cure them for 1–2 weeks.",
+          "Smell them unlit, then burn each for about 3 hours in a closed room.",
+          "Record cold throw, hot throw, wax pool, soot and any sweating.",
+          "If a candle tunnels, smokes or sweats, change the wick or the load and test again.",
+        ],
+      },
+      {
+        type: "paragraph",
+        value:
+          "Never sell a candle you have not burned yourself.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        value: "Step 5: Price your candles",
+      },
+      {
+        type: "paragraph",
+        value:
+          "Many new makers price by comparing with competitors and forget their own costs. Use this formula instead:",
+      },
+      {
+        type: "paragraph",
+        value:
+          "**Cost per candle** = wax + fragrance oil + wick + jar + label and box + your time and electricity",
+      },
+      {
+        type: "paragraph",
+        value:
+          "**Selling price** = cost per candle ÷ (1 − margin you want)",
+      },
+      {
+        type: "list",
+        value: "Illustration with made-up numbers (replace with your own quotes)",
+        items: [
+          "Wax, 200 g at ₹300 per kg: ₹60",
+          "Fragrance oil, 16 g (8% load) at ₹2,000 per kg: ₹32",
+          "Jar: ₹40",
+          "Wick: ₹5",
+          "Label and box: ₹30",
+          "Time and electricity: ₹20",
+          "**Total cost: about ₹190**",
+        ],
+      },
+      {
+        type: "paragraph",
+        value:
+          "For a 50% margin, the selling price is ₹190 ÷ 0.5 = **about ₹380**. Wholesale and marketplace sales need extra room for discounts, platform fees and shipping, so price with those in mind.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        value: "Step 6: Handle the legal and business basics",
+      },
+      {
+        type: "paragraph",
+        value:
+          "Requirements depend on your business size and how you sell, and rules change, so check the current position with a chartered accountant or the relevant authority:",
+      },
+      {
+        type: "list",
+        items: [
+          "Register your business (for example as a proprietorship, and consider Udyam registration).",
+          "Check whether GST registration applies to you, and the GST rate on candles.",
+          "Keep purchase bills for wax, fragrance and packaging.",
+          "Put clear burn warnings and your business details on your labels.",
+          "Protect your brand name and logo, and check that the name is free to use.",
+        ],
+      },
+      {
+        type: "heading",
+        level: 2,
+        value: "Step 7: Decide where to sell",
+      },
+      {
+        type: "table",
+        caption: "Sales Channels for Candle Businesses in India",
+        table: {
+          headers: ["Channel", "Good for", "Watch out for"],
+          rows: [
+            [
+              "**Instagram and WhatsApp**",
+              "Building a brand and repeat customers",
+              "You need regular photos and quick replies",
+            ],
+            [
+              "**Marketplaces (Amazon, Flipkart, Meesho and others)**",
+              "Reach and sales volume",
+              "Fees, returns and price competition",
+            ],
+            [
+              "**Your own website**",
+              "Higher margins and a direct customer list",
+              "You must bring your own traffic",
+            ],
+            [
+              "**Exhibitions and pop-up markets**",
+              "Quick feedback and festive sales",
+              "Stall costs and time",
+            ],
+            [
+              "**Corporate gifting and weddings**",
+              "Large orders and repeat business",
+              "Long sampling and approval cycles",
+            ],
+          ],
+        },
+      },
+      {
+        type: "paragraph",
+        value:
+          "Most successful makers start with Instagram and WhatsApp, then add one more channel once they can make candles consistently.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        value: "Common mistakes to avoid",
+      },
+      {
+        type: "list",
+        items: [
+          "Putting too much fragrance oil in the candle, which causes sweating, soot and weak burn quality.",
+          "Skipping wick testing for each jar size and fragrance.",
+          "Selling before the candles have cured.",
+          "Buying large stock before knowing what sells.",
+          "Pricing too low and then having no room for discounts or fees.",
+          "Using fragrance oils without a data sheet.",
+        ],
+      },
+      {
+        type: "heading",
+        level: 2,
+        value: "Your first 30 days",
+      },
+      {
+        type: "paragraph",
+        value:
+          "**Week 1:** choose your product, jar size and five fragrances, and request samples and data sheets from suppliers.",
+      },
+      {
+        type: "paragraph",
+        value:
+          "**Week 2:** buy small quantities of wax, wicks, jars and fragrance, and make your first test batches.",
+      },
+      {
+        type: "paragraph",
+        value:
+          "**Week 3:** cure and burn-test the candles, adjust the wicks and fragrance load, and finalise two or three best sellers.",
+      },
+      {
+        type: "paragraph",
+        value:
+          "**Week 4:** design labels, photograph the candles, calculate costs, set prices and sell your first batch to friends, family and local contacts for feedback.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        value: "Frequently asked questions",
+      },
+      {
+        type: "paragraph",
+        value:
+          "**How much money do I need to start a candle business in India?** You can start small by buying limited quantities of wax, wicks, jars and fragrance for test batches. The amount depends on your product, jar size and how many fragrances you offer, so get quotes first and calculate your cost per candle.",
+      },
+      {
+        type: "paragraph",
+        value:
+          "**Which wax is best for beginners?** Container soy wax or a soy blend is a common starting point. Follow the data sheet for temperatures and the maximum fragrance load.",
+      },
+      {
+        type: "paragraph",
+        value:
+          "**Do I need a licence to sell candles from home?** Rules depend on your location, turnover and sales channel. Check with a chartered accountant or the relevant authority before you start selling.",
+      },
+      {
+        type: "paragraph",
+        value:
+          "**How do I make my candles smell stronger?** Use a candle-tested fragrance oil, stay within your wax’s maximum load, cure the candles, and test the wick. Adding more fragrance than the wax can hold usually makes the candle worse.",
+      },
+      {
+        type: "paragraph",
+        value:
+          "**Where can I buy fragrance oils for candles in bulk?** Buy from a [wholesale supplier](/essential-oil-wholesale-supplier-india) who gives data sheets, samples and clear packing and delivery terms, and test a sample before ordering in bulk. Explore our dedicated page for [candle makers](/essential-oils-for-candle-manufacturers).",
+      },
+      {
+        type: "cta",
+        value: "Need fragrance oils for your candles?",
+        caption:
+          "Soham Enterprises supplies fragrance oils, essential oils and carrier oils from Kalbadevi, Mumbai, to candle makers across India. Send us the fragrances and quantities you need.",
         href: "/#contact",
         buttonLabel: "Request Samples / Quote",
         secondaryHref: "/essential-oils-for-candle-manufacturers",

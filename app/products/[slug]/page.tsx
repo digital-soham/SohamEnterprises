@@ -167,41 +167,21 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
         type="application/ld+json"
         dangerouslySetInnerHTML={{
           __html: JSON.stringify({
-            "@context": "https://schema.org/",
+            "@context": "https://schema.org",
             "@type": "Product",
-            "name": h1Title,
+            "name": product.name,
+            "alternateName": h1Title,
             "sku": `SO-${slug}`,
             "mpn": `MPN-${slug.toUpperCase()}`,
             "category": seo?.categoryType || "Essential Oils",
-            "image": product.image ? [`${baseUrl}${product.image}`] : [],
+            "image": product.image ? [`${baseUrl}${product.image}`] : [`${baseUrl}/logo.png`],
             "description": seo?.metaDescription || product.description || `Pure ${product.name} wholesale supply from Soham Enterprises, Mumbai.`,
             "brand": {
               "@type": "Brand",
               "name": "Soham Enterprises"
             },
-            "offers": {
-              "@type": "AggregateOffer",
-              "priceCurrency": "INR",
-              "lowPrice": "350",
-              "highPrice": "4500",
-              "offerCount": "10",
-              "priceValidUntil": "2027-12-31",
-              "itemCondition": "https://schema.org/NewCondition",
-              "availability": "https://schema.org/InStock",
-              "seller": {
-                "@type": "Organization",
-                "name": "Soham Enterprises",
-                "telephone": "+919930996570",
-                "url": baseUrl,
-                "address": {
-                  "@type": "PostalAddress",
-                  "streetAddress": "2nd Floor, 20/24, Old Hanuman Lane, Zaveri Bazaar, Kalbadevi",
-                  "addressLocality": "Mumbai",
-                  "addressRegion": "Maharashtra",
-                  "postalCode": "400002",
-                  "addressCountry": "IN"
-                }
-              }
+            "manufacturer": {
+              "@id": `${baseUrl}/#organization`
             }
           }),
         }}

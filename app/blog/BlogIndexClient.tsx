@@ -14,6 +14,7 @@ const categories = [
   "Quality & Lab Testing",
   "Carrier Oils",
   "Candle & Soap",
+  "Sourcing & Pricing",
 ];
 
 export default function BlogIndexClient() {

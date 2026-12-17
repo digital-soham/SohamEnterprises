@@ -7,7 +7,6 @@ import { LocationHub } from "@/components/home/LocationHub";
 import { CustomerReviews } from "@/components/home/CustomerReviews";
 import { IndiaSupplySection } from "@/components/home/IndiaSupplySection";
 import { PurityGuides } from "@/components/home/PurityGuides";
-import { LocalBusinessJsonLd } from "next-seo";
 
 export const metadata: Metadata = {
   title: {
@@ -36,28 +35,6 @@ export const metadata: Metadata = {
 export default function Home() {
   return (
     <main className="min-h-screen">
-      <LocalBusinessJsonLd
-        type="Store"
-        name="Soham Enterprises"
-        description="Wholesale supplier of essential oils, carrier oils, and fragrance raw materials based in Kalbadevi, Mumbai."
-        url="https://sohamenterprises.vercel.app"
-        telephone="+919930996570"
-        address={{
-          streetAddress: '20/24 Old Hanuman Lane, 2nd Floor, Near K M Chavan Tailor, Kalbadevi',
-          addressLocality: 'Mumbai',
-          addressRegion: 'Maharashtra',
-          postalCode: '400002',
-          addressCountry: 'IN',
-        }}
-        geo={{
-          latitude: 18.948604,
-          longitude: 72.828613,
-        }}
-        image={[
-          'https://sohamenterprises.vercel.app/logo.png',
-          'https://sohamenterprises.vercel.app/hero-bg.png'
-        ]}
-      />
       <Hero />
       <FeaturedProducts />
       <Benefits />

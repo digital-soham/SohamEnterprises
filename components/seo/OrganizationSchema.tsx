@@ -58,6 +58,11 @@ export const OrganizationSchema = () => {
         "image": `${baseUrl}/logo.png`,
         "telephone": "+919930996570",
         "priceRange": "$$",
+        "parentOrganization": { "@id": `${baseUrl}/#organization` },
+        "sameAs": [
+          "https://maps.google.com/maps?cid=4273157469694114729",
+          "https://wa.me/919930282855"
+        ],
         "address": {
           "@type": "PostalAddress",
           "streetAddress": "20/24 Old Hanuman Lane, 2nd Floor, Near K M Chavan Tailor, Kalbadevi",
@@ -79,6 +84,14 @@ export const OrganizationSchema = () => {
             "closes": "18:00"
           }
         ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": `${baseUrl}/#website`,
+        "url": baseUrl,
+        "name": "Soham Enterprises",
+        "publisher": { "@id": `${baseUrl}/#organization` },
+        "inLanguage": "en-IN"
       }
     ]
   };

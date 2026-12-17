@@ -76,6 +76,8 @@ export function Navbar() {
           {/* Icons & CTA */}
           <div className="hidden md:flex items-center gap-6">
             <button 
+              type="button"
+              aria-label="Open quote enquiry bag"
               onClick={() => setIsCartOpen(true)}
               className="relative p-2 rounded-full hover:bg-black/5 transition-colors text-foreground"
             >
@@ -94,15 +96,18 @@ export function Navbar() {
                 )}
               </AnimatePresence>
             </button>
-            <Link href="/products">
-                <button className="bg-primary text-white px-6 py-2.5 text-xs font-bold uppercase tracking-widest hover:bg-primary/90 transition-all rounded-full shadow-lg hover:shadow-primary/20 hover:-translate-y-0.5 active:translate-y-0">
-                    Get Started
-                </button>
+            <Link
+              href="/products"
+              className="bg-primary text-white px-6 py-2.5 text-xs font-bold uppercase tracking-widest hover:bg-primary/90 transition-all rounded-full shadow-lg hover:shadow-primary/20 hover:-translate-y-0.5 active:translate-y-0 inline-flex items-center justify-center"
+            >
+              Get Started
             </Link>
           </div>
 
           <div className="flex items-center gap-3 md:hidden">
             <button 
+                type="button"
+                aria-label="Open quote enquiry bag"
                 onClick={() => setIsCartOpen(true)}
                 className="relative p-2 rounded-full hover:bg-black/5 transition-colors text-foreground"
             >
@@ -124,6 +129,9 @@ export function Navbar() {
 
             {/* Mobile Menu Button */}
             <button
+                type="button"
+                aria-label={isMobileMenuOpen ? "Close navigation menu" : "Open navigation menu"}
+                aria-expanded={isMobileMenuOpen}
                 className="z-50 w-10 h-10 flex items-center justify-center relative rounded-full hover:bg-black/5 transition-colors"
                 onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
             >
