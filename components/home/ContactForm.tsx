@@ -3,10 +3,11 @@
 import { useState } from "react";
 import { useForm } from "react-hook-form";
 import { motion } from "framer-motion";
-import { Send, Loader2, CheckCircle2 } from "lucide-react";
+import { Send, Loader2, CheckCircle2, MessageCircle, Mail } from "lucide-react";
 import { z } from "zod";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { toast } from "sonner";
+import { getWhatsAppUrl } from "@/lib/contact";
 
 const INDUSTRIES = [
   "Soap",
@@ -25,7 +26,7 @@ const formSchema = z.object({
     .trim()
     .min(2, "Name is required")
     .max(100, "Name is too long")
-    .regex(/^[a-zA-Z\s]*$/, "Name can only contain letters and spaces"),
+    .regex(/^[a-zA-Z0-9\s.,'&()-]*$/, "Please enter a valid name or company name"),
   phone: z
     .string()
     .trim()
@@ -66,6 +67,7 @@ type FormData = z.infer<typeof formSchema>;
 export function ContactForm() {
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [isSubmitted, setIsSubmitted] = useState(false);
+  const [lastEnquiryUrls, setLastEnquiryUrls] = useState<{ whatsapp: string; mailto: string } | null>(null);
 
   const {
     register,
@@ -82,18 +84,47 @@ export function ContactForm() {
   const onSubmit = async (data: FormData) => {
     setIsSubmitting(true);
     setIsSubmitted(false);
-    await new Promise((resolve) => setTimeout(resolve, 600));
 
     const now = new Date();
     const formattedDate = `${String(now.getDate()).padStart(2, "0")}/${String(
       now.getMonth() + 1
     ).padStart(2, "0")}/${now.getFullYear()}`;
 
-    console.log({ ...data, date: formattedDate });
+    const lines = [
+      "*New Wholesale Enquiry — Soham Enterprises*",
+      `Date: ${formattedDate}`,
+      `Name: ${data.name}`,
+      `Phone: ${data.phone}`,
+      `Product: ${data.productName}`,
+      `Quantity: ${data.quantity}`,
+      `Industry: ${data.industry}`,
+      data.email ? `Email: ${data.email}` : "",
+      data.message ? `Notes: ${data.message}` : "",
+    ].filter(Boolean);
+
+    const summaryText = lines.join("\n");
+
+    try {
+      await fetch("/api/enquiry", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(data),
+      });
+    } catch {
+      // Non-blocking: WhatsApp and Email handoff still work immediately
+    }
+    const whatsappUrl = getWhatsAppUrl(summaryText);
+    const mailtoUrl = `mailto:sohamessentialoilsofficial@gmail.com?subject=${encodeURIComponent(
+      `Wholesale Enquiry: ${data.productName} (${data.quantity})`
+    )}&body=${encodeURIComponent(summaryText)}`;
+
+    setLastEnquiryUrls({ whatsapp: whatsappUrl, mailto: mailtoUrl });
+    window.open(whatsappUrl, "_blank", "noopener,noreferrer");
+
     setIsSubmitting(false);
     setIsSubmitted(true);
     reset();
-    toast.success("Enquiry received! Our Kalbadevi sales desk will reply shortly.");
+    toast.success("Enquiry prepared! Send on WhatsApp or Email to our Kalbadevi desk.");
   };
 
   return (
@@ -110,13 +141,32 @@ export function ContactForm() {
       {isSubmitted && (
         <div
           role="status"
-          className="mb-6 p-4 rounded-xl bg-[#25D366]/15 border border-[#25D366]/40 text-white flex items-start gap-3 text-xs lg:text-sm"
+          className="mb-6 p-4 rounded-xl bg-[#25D366]/15 border border-[#25D366]/40 text-white flex flex-col gap-3 text-xs lg:text-sm"
         >
-          <CheckCircle2 size={18} className="text-[#25D366] shrink-0 mt-0.5" />
-          <span>
-            Thank you! Your enquiry has been recorded. Our Kalbadevi wholesale desk will respond
-            with pricing and availability shortly.
-          </span>
+          <div className="flex items-start gap-3">
+            <CheckCircle2 size={18} className="text-[#25D366] shrink-0 mt-0.5" />
+            <span>
+              Your enquiry is ready! If WhatsApp did not open automatically, use the direct buttons below to reach our Kalbadevi desk immediately.
+            </span>
+          </div>
+          {lastEnquiryUrls && (
+            <div className="flex flex-wrap gap-2 pl-7">
+              <a
+                href={lastEnquiryUrls.whatsapp}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-[#25D366] text-[#0b2619] font-bold text-xs hover:brightness-110 transition"
+              >
+                <MessageCircle size={14} /> Send on WhatsApp
+              </a>
+              <a
+                href={lastEnquiryUrls.mailto}
+                className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-white/10 border border-white/20 text-white font-medium text-xs hover:bg-white/20 transition"
+              >
+                <Mail size={14} /> Send via Email
+              </a>
+            </div>
+          )}
         </div>
       )}
 

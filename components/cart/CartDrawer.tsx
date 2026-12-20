@@ -2,11 +2,12 @@
 
 import { motion, AnimatePresence } from "framer-motion";
 import { X, Minus, Plus, ShoppingBag, Send, Trash2 } from "lucide-react";
-import { useCart } from "@/context/CartContext";
+import { useCart, PACK_SIZES } from "@/context/CartContext";
+import { getWhatsAppUrl } from "@/lib/contact";
 import { useEffect } from "react";
 
 export function CartDrawer() {
-  const { items, isCartOpen, setIsCartOpen, removeFromCart, updateQuantity, cartCount } = useCart();
+  const { items, isCartOpen, setIsCartOpen, removeFromCart, updateQuantity, updatePackSize, cartCount } = useCart();
 
   useEffect(() => {
     if (isCartOpen) {
@@ -21,17 +22,17 @@ export function CartDrawer() {
 
     const now = new Date();
     const formattedDate = `${String(now.getDate()).padStart(2, '0')}/${String(now.getMonth() + 1).padStart(2, '0')}/${now.getFullYear()}`;
-    let message = "*New Order Request*\n";
+    let message = "*New Bulk Quote Request — Soham Enterprises*\n";
     message += `Date: ${formattedDate} | Time: ${now.toLocaleTimeString()}\n\n`;
     
     items.forEach((item, index) => {
-      message += `${index + 1}. ${item.name} - Qty: ${item.quantity}\n`;
+      message += `${index + 1}. ${item.name} (${item.packSize || "1 kg"}) × ${item.quantity}\n`;
     });
-    message += `\nTotal Items: ${cartCount}\n`;
-    message += "Please confirm availability and pricing.";
+    message += `\nTotal Units: ${cartCount}\n`;
+    message += "Please confirm wholesale pricing, COA/MSDS availability, and dispatch timeline.";
 
-    const whatsappUrl = `https://wa.me/919930282855?text=${encodeURIComponent(message)}`;
-    window.open(whatsappUrl, '_blank');
+    const whatsappUrl = getWhatsAppUrl(message);
+    window.open(whatsappUrl, '_blank', 'noopener,noreferrer');
   };
 
   return (
@@ -59,10 +60,11 @@ export function CartDrawer() {
             <div className="p-4 md:p-6 border-b border-gray-100 flex items-center justify-between bg-white text-primary">
               <div className="flex items-center gap-3">
                 <ShoppingBag size={20} />
-                <h2 className="text-xl font-serif font-bold">Your Cart ({cartCount})</h2>
+                <h2 className="text-xl font-serif font-bold">Quote Bag ({cartCount})</h2>
               </div>
               <button
                 onClick={() => setIsCartOpen(false)}
+                aria-label="Close quote bag"
                 className="p-2 hover:bg-gray-100 rounded-full transition-colors"
               >
                 <X size={20} />
@@ -74,12 +76,12 @@ export function CartDrawer() {
               {items.length === 0 ? (
                 <div className="h-full flex flex-col items-center justify-center text-center text-gray-400 space-y-4">
                   <ShoppingBag size={48} className="opacity-20" />
-                  <p>Your cart is currently empty.</p>
+                  <p>Your quote bag is currently empty.</p>
                   <button 
                      onClick={() => setIsCartOpen(false)}
                      className="text-primary font-bold hover:underline text-sm"
                   >
-                    Continue Shopping
+                    Browse Oils
                   </button>
                 </div>
               ) : (
@@ -115,22 +117,36 @@ export function CartDrawer() {
                         </button>
                       </div>
 
-                      <div className="flex items-center justify-between mt-3">
-                        <div className="flex items-center gap-2 bg-gray-50 border border-gray-100 rounded-lg px-2 py-1">
-                          <button
-                            onClick={() => updateQuantity(item.id, -1)}
-                            className="p-0.5 hover:bg-white rounded shadow-sm text-gray-600 transition-all"
-                            disabled={item.quantity <= 1}
+                      <div className="flex flex-wrap items-center justify-between gap-2 mt-3">
+                        <div className="flex items-center gap-2">
+                          <div className="flex items-center gap-2 bg-gray-50 border border-gray-100 rounded-lg px-2 py-1">
+                            <button
+                              onClick={() => updateQuantity(item.id, -1)}
+                              aria-label="Decrease quantity"
+                              className="p-0.5 hover:bg-white rounded shadow-sm text-gray-600 transition-all"
+                              disabled={item.quantity <= 1}
+                            >
+                              <Minus size={12} />
+                            </button>
+                            <span className="text-xs font-bold w-4 text-center">{item.quantity}</span>
+                            <button
+                              onClick={() => updateQuantity(item.id, 1)}
+                              aria-label="Increase quantity"
+                              className="p-0.5 hover:bg-white rounded shadow-sm text-gray-600 transition-all"
+                            >
+                              <Plus size={12} />
+                            </button>
+                          </div>
+                          <select
+                            aria-label={`Pack size for ${item.name}`}
+                            value={item.packSize || "1 kg"}
+                            onChange={(e) => updatePackSize(item.id, e.target.value)}
+                            className="text-[11px] bg-gray-50 border border-gray-200 rounded-lg px-2 py-1 text-gray-700 focus:outline-none focus:border-[#1A3C2F]"
                           >
-                            <Minus size={12} />
-                          </button>
-                          <span className="text-xs font-bold w-4 text-center">{item.quantity}</span>
-                          <button
-                            onClick={() => updateQuantity(item.id, 1)}
-                            className="p-0.5 hover:bg-white rounded shadow-sm text-gray-600 transition-all"
-                          >
-                            <Plus size={12} />
-                          </button>
+                            {PACK_SIZES.map((size) => (
+                              <option key={size} value={size}>{size}</option>
+                            ))}
+                          </select>
                         </div>
                         <div className="text-sm font-bold text-primary">
                             {item.price && !`${item.price}`.includes('/') ? item.price : 'On Request'}

@@ -84,7 +84,7 @@ export function Hero() {
       <div className="hidden lg:block w-full lg:w-1/2 relative h-auto">
         <div className="absolute inset-0 overflow-hidden">
             <Image
-                src="/hero-bg.png"
+                src="/hero-bg.webp"
                 alt="Soham Enterprises Essential Oils and Raw Materials Supplier Mumbai"
                 fill
                 priority
@@ -94,7 +94,7 @@ export function Hero() {
             {/* Divine Ganesh Pattern Overlay */}
             <div className="absolute inset-0 z-10 opacity-20 pointer-events-none mix-blend-overlay" 
                  style={{ 
-                     backgroundImage: "url('/patterns/ganesh-pattern.png')",
+                     backgroundImage: "url('/patterns/ganesh-pattern.webp')",
                      backgroundRepeat: "repeat",
                      backgroundSize: "300px"
                  }}

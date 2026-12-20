@@ -3,7 +3,8 @@
 import { motion, AnimatePresence } from "framer-motion";
 import { X, Send, Sparkles, Tag, ArrowRight, ShoppingBag, Check, Share2, Copy, ExternalLink, Info, Activity } from "lucide-react";
 import { useEffect, useState } from "react";
-import { useCart } from "@/context/CartContext";
+import { useCart, PACK_SIZES } from "@/context/CartContext";
+import { getWhatsAppUrl } from "@/lib/contact";
 import { Product } from "@/lib/products";
 
 interface ProductModalProps {
@@ -27,6 +28,7 @@ export function ProductModal({ product, isOpen, onClose, relatedProducts = [], o
   const { addToCart } = useCart();
   const [isAdded, setIsAdded] = useState(false);
   const [activeTab, setActiveTab] = useState<'description' | 'specs'>('description');
+  const [selectedPackSize, setSelectedPackSize] = useState<string>("1 kg");
   const [copied, setCopied] = useState(false);
 
   // Prevent body scrolling when modal is open
@@ -52,9 +54,8 @@ export function ProductModal({ product, isOpen, onClose, relatedProducts = [], o
   const displayTags = product.tags || ["Premium", "Organic", "Certified"];
 
   const handleEnquire = () => {
-    const message = `Hi, I am interested in ${displayName}. Please provide more details.`;
-    const whatsappUrl = `https://wa.me/919930282855?text=${encodeURIComponent(message)}`;
-    window.open(whatsappUrl, '_blank');
+    const message = `Hi Soham Enterprises, I would like a wholesale quote for ${displayName} (${selectedPackSize}). Please share pricing and COA/availability.`;
+    window.open(getWhatsAppUrl(message), '_blank', 'noopener,noreferrer');
   };
 
   const handleShare = () => {
@@ -71,9 +72,9 @@ export function ProductModal({ product, isOpen, onClose, relatedProducts = [], o
   };
 
   const handleAddToCart = () => {
-    const message = `Hi, I would like to order: ${displayName}. Please provide more details.`;
-    const whatsappUrl = `https://wa.me/919930282855?text=${encodeURIComponent(message)}`;
-    window.open(whatsappUrl, '_blank');
+    addToCart({ ...product, packSize: selectedPackSize }, true);
+    setIsAdded(true);
+    setTimeout(() => setIsAdded(false), 1800);
   };
 
   return (
@@ -207,11 +208,11 @@ export function ProductModal({ product, isOpen, onClose, relatedProducts = [], o
                                     <div className="grid grid-cols-2 gap-3 md:gap-4">
                                         <div className="p-2 md:p-3 bg-gray-50 rounded-lg">
                                             <span className="text-[10px] md:text-xs text-gray-400 uppercase tracking-wider block mb-1">Purity</span>
-                                            <span className="font-semibold text-xs md:text-base text-[#1A3C2F]">Unknown</span>
+                                            <span className="font-semibold text-xs md:text-base text-[#1A3C2F]">100% Pure (GC/MS Tested)</span>
                                         </div>
                                         <div className="p-2 md:p-3 bg-gray-50 rounded-lg">
-                                            <span className="text-[10px] md:text-xs text-gray-400 uppercase tracking-wider block mb-1">Grade</span>
-                                            <span className="font-semibold text-xs md:text-base text-[#1A3C2F]">Pharma / Cosmetic</span>
+                                            <span className="text-[10px] md:text-xs text-gray-400 uppercase tracking-wider block mb-1">Pack Sizes / MOQ</span>
+                                            <span className="font-semibold text-xs md:text-base text-[#1A3C2F]">100 ml Sample – 25 kg Drum</span>
                                         </div>
                                         <div className="p-2 md:p-3 bg-gray-50 rounded-lg">
                                             <span className="text-[10px] md:text-xs text-gray-400 uppercase tracking-wider block mb-1">Origin</span>
@@ -223,9 +224,19 @@ export function ProductModal({ product, isOpen, onClose, relatedProducts = [], o
                                         </div>
                                     </div>
                                     <div className="p-3 md:p-4 border border-dashed border-gray-200 rounded-lg bg-yellow-50/50">
-                                        <div className="flex gap-2 text-yellow-700/80 text-[10px] md:text-xs leading-relaxed">
-                                            <Info size={14} className="mt-0.5 flex-shrink-0" />
-                                            <p>Technical Data Sheet (TDS) and Certificate of Analysis (COA) available upon request.</p>
+                                        <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 text-yellow-800 text-[10px] md:text-xs leading-relaxed">
+                                            <div className="flex gap-2">
+                                                <Info size={14} className="mt-0.5 flex-shrink-0" />
+                                                <p>COA, GC-MS, TDS & SDS/MSDS available on request.</p>
+                                            </div>
+                                            <a
+                                                href="/docs/sample-coa-gcms-lavender-oil.pdf"
+                                                target="_blank"
+                                                rel="noopener noreferrer"
+                                                className="inline-flex items-center gap-1 font-bold text-[#1A3C2F] underline whitespace-nowrap"
+                                            >
+                                                Sample COA PDF <ExternalLink size={12} />
+                                            </a>
                                         </div>
                                     </div>
                                 </motion.div>
@@ -262,21 +273,40 @@ export function ProductModal({ product, isOpen, onClose, relatedProducts = [], o
 
 
     
-                {/* Footer Buttons - Compact Grid on Mobile */}
-                <div className="p-4 md:p-8 bg-white/50 backdrop-blur-sm border-t border-[#D4AF37]/10 flex flex-row md:flex-col gap-3 md:gap-3 shrink-0 relative z-20">
-                    <button
-                        onClick={handleAddToCart}
-                        className="flex-1 py-3.5 md:py-4 bg-[#FDFCF8] border border-[#1A3C2F]/10 text-[#1A3C2F] rounded-xl text-xs md:text-sm font-bold uppercase tracking-widest hover:bg-[#D4AF37]/10 hover:border-[#D4AF37]/30 transition-all flex items-center justify-center gap-2 active:scale-[0.98]"
-                    >
-                        <ShoppingBag size={16} /> <span className="hidden md:inline">Order Now</span><span className="md:hidden">Order</span>
-                    </button>
-                    <button
-                        onClick={handleEnquire}
-                        className="flex-[2] py-3.5 md:py-4 bg-[#1A3C2F] text-[#FDFCF8] rounded-xl text-xs md:text-sm font-bold uppercase tracking-widest hover:bg-[#142e24] transition-all flex items-center justify-center gap-2 shadow-lg shadow-[#1A3C2F]/20 group active:scale-[0.98] border border-[#1A3C2F]"
-                    >
-                    <Send size={16} className="text-[#D4AF37] group-hover:-translate-y-1 group-hover:translate-x-1 transition-transform" />
-                    Enquire Now
-                    </button>
+                {/* Footer Buttons - Pack Size + Actions */}
+                <div className="p-4 md:px-8 md:py-5 bg-white/80 backdrop-blur-sm border-t border-[#D4AF37]/10 flex flex-col gap-3 shrink-0 relative z-20">
+                    <div className="flex items-center gap-1.5 flex-wrap">
+                        <span className="text-[10px] font-bold uppercase tracking-wider text-gray-400 mr-1">Pack:</span>
+                        {PACK_SIZES.map((size) => (
+                            <button
+                                key={size}
+                                type="button"
+                                onClick={() => setSelectedPackSize(size)}
+                                className={`px-2.5 py-1 rounded-full text-[10px] md:text-xs font-semibold transition-all border ${
+                                    selectedPackSize === size
+                                        ? "bg-[#1A3C2F] text-[#d4af37] border-[#1A3C2F]"
+                                        : "bg-white text-gray-600 border-gray-200 hover:border-[#1A3C2F]/40"
+                                }`}
+                            >
+                                {size}
+                            </button>
+                        ))}
+                    </div>
+                    <div className="flex flex-row gap-3">
+                        <button
+                            onClick={handleAddToCart}
+                            className="flex-1 py-3 md:py-3.5 bg-[#FDFCF8] border border-[#1A3C2F]/20 text-[#1A3C2F] rounded-xl text-xs md:text-sm font-bold uppercase tracking-widest hover:bg-[#D4AF37]/10 hover:border-[#D4AF37]/40 transition-all flex items-center justify-center gap-2 active:scale-[0.98]"
+                        >
+                            <ShoppingBag size={16} /> <span>{isAdded ? "Added" : "Add to Bag"}</span>
+                        </button>
+                        <button
+                            onClick={handleEnquire}
+                            className="flex-[1.5] py-3 md:py-3.5 bg-[#1A3C2F] text-[#FDFCF8] rounded-xl text-xs md:text-sm font-bold uppercase tracking-widest hover:bg-[#142e24] transition-all flex items-center justify-center gap-2 shadow-lg shadow-[#1A3C2F]/20 group active:scale-[0.98] border border-[#1A3C2F]"
+                        >
+                        <Send size={16} className="text-[#D4AF37] group-hover:-translate-y-1 group-hover:translate-x-1 transition-transform" />
+                        WhatsApp Quote
+                        </button>
+                    </div>
                 </div>
             </div>
           </motion.div>

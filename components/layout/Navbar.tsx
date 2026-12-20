@@ -97,10 +97,10 @@ export function Navbar() {
               </AnimatePresence>
             </button>
             <Link
-              href="/products"
+              href="/#contact"
               className="bg-primary text-white px-6 py-2.5 text-xs font-bold uppercase tracking-widest hover:bg-primary/90 transition-all rounded-full shadow-lg hover:shadow-primary/20 hover:-translate-y-0.5 active:translate-y-0 inline-flex items-center justify-center"
             >
-              Get Started
+              Request Quote
             </Link>
           </div>
 
@@ -187,6 +187,8 @@ export function Navbar() {
              <div className="absolute top-6 left-0 w-full px-8 flex justify-between items-center z-50">
                 <span className="text-white/80 font-serif tracking-widest text-sm">MENU</span>
                 <button 
+                  type="button"
+                  aria-label="Close navigation menu"
                   onClick={() => setIsMobileMenuOpen(false)}
                   className="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center text-white hover:bg-white/20 transition-all backdrop-blur-md"
                 >

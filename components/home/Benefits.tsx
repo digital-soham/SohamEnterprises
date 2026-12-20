@@ -174,7 +174,7 @@ export function Benefits() {
                     { label: "Years (Since 2014)", value: "12+" },
                     { label: "Products", value: "80" },
                     { label: "Dispatch", value: "Pan-India" },
-                    { label: "Certified", value: "ISO" }
+                    { label: "COA & GC-MS", value: "On Request" }
                 ].map((stat, i) => (
                     <div key={i} className="text-center group relative p-2 lg:p-4">
                         {/* Decorative side borders for mid elements */}

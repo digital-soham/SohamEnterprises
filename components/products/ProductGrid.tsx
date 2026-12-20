@@ -7,6 +7,7 @@ import { products, Product, getSlug } from "@/lib/products";
 import Link from "next/link";
 import { ProductModal } from "@/components/ui/ProductModal";
 import { useCart } from "@/context/CartContext";
+import { getWhatsAppUrl } from "@/lib/contact";
 import { ShoppingBag, Check, Flower2, Send } from "lucide-react";
 
 // --- Custom Modern-Indian Assets ---
@@ -45,9 +46,8 @@ const ProductImage = ({ product }: { product: Product }) => {
 
   const handleQuickAdd = (e: React.MouseEvent) => {
     e.stopPropagation();
-    const message = `Hi, I would like to order: ${product.name}. Please provide more details.`;
-    const whatsappUrl = `https://wa.me/919930282855?text=${encodeURIComponent(message)}`;
-    window.open(whatsappUrl, '_blank');
+    const message = `Hi Soham Enterprises, I would like a wholesale quote for ${product.name}. Please share rates and pack sizes.`;
+    window.open(getWhatsAppUrl(message), '_blank', 'noopener,noreferrer');
   };
 
   return (
@@ -108,9 +108,9 @@ const ProductCard = ({ product, onClick }: { product: Product; onClick: (product
 
   const handleAddToCart = (e: React.MouseEvent) => {
     e.stopPropagation();
-    const message = `Hi, I would like to order: ${product.name}. Please provide more details.`;
-    const whatsappUrl = `https://wa.me/919930282855?text=${encodeURIComponent(message)}`;
-    window.open(whatsappUrl, '_blank');
+    addToCart({ ...product, packSize: "1 kg" }, true);
+    setIsAdded(true);
+    setTimeout(() => setIsAdded(false), 1500);
   };
 
   const itemVariants = {
@@ -164,7 +164,7 @@ const ProductCard = ({ product, onClick }: { product: Product; onClick: (product
             onClick={handleAddToCart}
             className="w-full py-2 md:py-3 px-2 rounded-lg md:rounded-xl text-[10px] md:text-sm font-bold uppercase tracking-wide transition-all flex items-center justify-center gap-1.5 whitespace-nowrap overflow-hidden bg-stone-900 text-white hover:bg-[#D4AF37] hover:shadow-lg shadow-stone-200 font-serif tracking-widest"
           >
-            <Send size={14} className="md:w-4 md:h-4" /> <span className="truncate">Order Now</span>
+            <ShoppingBag size={14} className="md:w-4 md:h-4" /> <span className="truncate">{isAdded ? "Added" : "Add to Bag"}</span>
           </button>
         </div>
       </div>
@@ -173,6 +173,7 @@ const ProductCard = ({ product, onClick }: { product: Product; onClick: (product
 };
 
 export function ProductGrid() {
+  const { addToCart } = useCart();
   const [searchTerm, setSearchTerm] = useState("");
   const [isFocused, setIsFocused] = useState(false);
   const [selectedProduct, setSelectedProduct] = useState<Product | null>(null);
@@ -347,7 +348,8 @@ export function ProductGrid() {
             
             <button 
                 onClick={() => setIsFilterOpen(!isFilterOpen)}
-                className={`p-3 transition-colors border-l border-stone-100 px-6 hidden sm:flex items-center gap-2 ${isFilterOpen ? 'text-primary bg-stone-50' : 'text-stone-500 hover:text-primary'}`}
+                aria-label="Toggle product category filters"
+                className={`p-3 transition-colors border-l border-stone-100 px-4 sm:px-6 flex items-center gap-2 ${isFilterOpen ? 'text-primary bg-stone-50' : 'text-stone-500 hover:text-primary'}`}
             >
                 <SlidersHorizontal size={16} />
                 <span className="text-xs uppercase font-bold tracking-wider">Filters</span>
@@ -486,10 +488,7 @@ export function ProductGrid() {
                             <div className="p-5 flex-grow flex flex-col">
                                 <div className="mb-2">
                                     <div className="flex items-center gap-1 mb-2">
-                                        {[1, 2, 3, 4, 5].map((s) => (
-                                            <Sparkles key={s} size={10} className="text-[#FFD700] fill-[#FFD700]" />
-                                        ))}
-                                        <span className="text-[10px] text-stone-400 ml-1 font-medium">(4.9)</span>
+                                        <span className="text-[10px] text-[#8a701f] font-bold uppercase tracking-wider">Bulk & Trial Packs</span>
                                     </div>
                                     <h3 className="text-xl font-serif text-primary mb-1 group-hover:text-secondary transition-colors duration-300 line-clamp-1">
                                         {product.name}
@@ -501,10 +500,18 @@ export function ProductGrid() {
                                     Premium grade essential oil. 100% pure extraction.
                                 </p>
 
-                                <div className="mt-auto flex items-center justify-between">
+                                <div className="mt-auto flex items-center justify-between relative z-20">
                                     <div>
                                     </div>
-                                    <button className="px-4 py-2 rounded-none bg-[#1a1a1a] text-white text-xs font-bold uppercase tracking-wider shadow-lg shadow-stone-200 group-hover:bg-[#D4AF37] transition-all hover:scale-105 active:scale-95 flex items-center gap-2">
+                                    <button
+                                      type="button"
+                                      onClick={(e) => {
+                                        e.preventDefault();
+                                        e.stopPropagation();
+                                        addToCart({ ...product, packSize: "1 kg" }, true);
+                                      }}
+                                      className="px-4 py-2 rounded-none bg-[#1a1a1a] text-white text-xs font-bold uppercase tracking-wider shadow-lg shadow-stone-200 group-hover:bg-[#D4AF37] transition-all hover:scale-105 active:scale-95 flex items-center gap-2"
+                                    >
                                         <ShoppingBag size={14} /> Add
                                     </button>
                                 </div>
@@ -621,13 +628,15 @@ export function ProductGrid() {
         )}
         
         <div className="mt-20 text-center">
-            <button 
-                onClick={() => alert("Catalog PDF will be available soon!")}
-                className="px-10 py-4 border-2 border-[#D4AF37] text-[#D4AF37] text-sm font-bold tracking-[0.2em] hover:bg-[#D4AF37] hover:text-white transition-all uppercase relative overflow-hidden group"
+            <a 
+                href={getWhatsAppUrl("Hi Soham Enterprises, please share your latest wholesale price list and product catalog PDF.")}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-block px-10 py-4 border-2 border-[#D4AF37] text-[#D4AF37] text-sm font-bold tracking-[0.2em] hover:bg-[#D4AF37] hover:text-white transition-all uppercase relative overflow-hidden group"
             >
-                <span className="relative z-10">Download Royal Catalog</span>
+                <span className="relative z-10">Request Wholesale Price List</span>
                 <div className="absolute inset-0 bg-white/20 transform -translate-x-full group-hover:translate-x-0 transition-transform duration-500 ease-out" />
-            </button>
+            </a>
         </div>
 
       </div>

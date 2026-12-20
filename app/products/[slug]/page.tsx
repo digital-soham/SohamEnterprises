@@ -1,5 +1,7 @@
 import { products, getSlug, getProductBySlug } from "@/lib/products";
 import { getWhatsAppUrl } from "@/lib/contact";
+import { ProductQuoteActions } from "@/components/products/ProductQuoteActions";
+import { productSpecs } from "@/lib/productSpecs";
 import { productSeoData } from "@/lib/productSeoData";
 import { notFound } from "next/navigation";
 import { Metadata } from "next";
@@ -65,6 +67,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   }
 
   const seo = productSeoData[slug];
+  const spec = productSpecs[slug];
 
   const title = buildProductPageTitle(product.name, seo?.seoTitle);
   const rawDescription =
@@ -115,6 +118,7 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
   }
 
   const seo = productSeoData[slug];
+  const spec = productSpecs[slug];
   const h1Title = seo?.h1 || `${product.name} – Pure Essential Oil Supplier in Mumbai`;
   const imageAlt = seo?.imageAlt || `Pure ${product.name} Essential Oil – best quality supplier in Mumbai, Soham Enterprises`;
   
@@ -355,27 +359,13 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
               )}
             </div>
 
-            {/* CTAs Section: Direct WhatsApp Quote & Phone Call */}
-            <div className="pt-6 border-t border-stone-200/70">
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 mb-4">
-                <a 
-                  href={whatsappUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="bg-[#1A3C2F] text-white py-4 px-6 rounded-xl font-bold uppercase tracking-wider text-xs hover:bg-[#D4AF37] hover:text-[#1A3C2F] transition-all shadow-md flex items-center justify-center gap-2.5 active:scale-95 group"
-                >
-                  <MessageCircle size={18} className="text-[#D4AF37] group-hover:text-[#1A3C2F] transition-colors" />
-                  <span>Request Quote / WhatsApp</span>
-                </a>
-
-                <a 
-                  href="tel:+919930996570" 
-                  className="bg-white border-2 border-[#1A3C2F] text-[#1A3C2F] py-4 px-6 rounded-xl font-bold uppercase tracking-wider text-xs hover:bg-[#1A3C2F] hover:text-white transition-all flex items-center justify-center gap-2.5 active:scale-95"
-                >
-                  <Phone size={17} />
-                  <span>Call: +91 99309 96570</span>
-                </a>
-              </div>
+            {/* CTAs Section: Pack-Size Selector, Quote Bag, Direct WhatsApp & Call */}
+            <div>
+              <ProductQuoteActions
+                productName={product.name}
+                productImage={product.image}
+                category={seo?.categoryType}
+              />
 
               <p className="text-[11px] text-stone-500 text-center sm:text-left flex items-center justify-center sm:justify-start gap-1.5">
                 <Truck size={14} className="text-[#D4AF37]" />
@@ -404,6 +394,44 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
                 {seo?.aboutDescription || product.description || `Our ${product.name} is meticulously extracted ensuring the highest therapeutic properties. Ideal for professionals in pharmaceuticals, cosmetics, and aromatherapy seeking consistent chemical profiles.`}
               </p>
             </div>
+
+            {spec && (
+              <div className="mt-8 bg-white border border-stone-200 rounded-2xl overflow-hidden shadow-sm">
+                <div className="px-5 py-3.5 bg-[#1A3C2F] text-white text-xs font-bold uppercase tracking-widest">
+                  Technical Specifications &amp; Pack Sizes
+                </div>
+                <div className="overflow-x-auto">
+                  <table className="w-full text-left border-collapse text-xs md:text-sm">
+                    <tbody className="divide-y divide-stone-100">
+                      <tr>
+                        <th className="py-3 px-5 font-semibold text-[#1A3C2F] bg-[#FDFCF8] w-1/3">Botanical / Chemical Name</th>
+                        <td className="py-3 px-5 text-stone-700 italic">{spec.botanicalName}</td>
+                      </tr>
+                      <tr>
+                        <th className="py-3 px-5 font-semibold text-[#1A3C2F] bg-[#FDFCF8]">CAS Number</th>
+                        <td className="py-3 px-5 text-stone-700">{spec.casNo}</td>
+                      </tr>
+                      <tr>
+                        <th className="py-3 px-5 font-semibold text-[#1A3C2F] bg-[#FDFCF8]">Extraction / Grade</th>
+                        <td className="py-3 px-5 text-stone-700">{spec.extractionMethod}</td>
+                      </tr>
+                      <tr>
+                        <th className="py-3 px-5 font-semibold text-[#1A3C2F] bg-[#FDFCF8]">Approx. Flash Point</th>
+                        <td className="py-3 px-5 text-stone-700">{spec.flashPoint}</td>
+                      </tr>
+                      <tr>
+                        <th className="py-3 px-5 font-semibold text-[#1A3C2F] bg-[#FDFCF8]">Available Pack Sizes</th>
+                        <td className="py-3 px-5 text-stone-700">{spec.packSizes}</td>
+                      </tr>
+                      <tr>
+                        <th className="py-3 px-5 font-semibold text-[#1A3C2F] bg-[#FDFCF8]">Quality Documents</th>
+                        <td className="py-3 px-5 text-stone-700">COA, GC-MS Report &amp; SDS/MSDS available on request</td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+            )}
 
             {/* Quick Sourcing & Quality Box */}
             <div className="mt-8 grid grid-cols-1 md:grid-cols-3 gap-4">

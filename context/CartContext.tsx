@@ -2,6 +2,16 @@
 
 import { createContext, useContext, useState, useEffect, ReactNode } from "react";
 
+export const PACK_SIZES = [
+  "100 ml (Sample)",
+  "500 ml",
+  "1 kg",
+  "5 kg Carboy",
+  "25 kg Drum",
+] as const;
+
+export type PackSize = (typeof PACK_SIZES)[number];
+
 export interface CartItem {
   id: string | number;
   name: string;
@@ -9,6 +19,7 @@ export interface CartItem {
   image?: string;
   quantity: number;
   category?: string;
+  packSize?: string;
 }
 
 interface CartContextType {
@@ -17,6 +28,7 @@ interface CartContextType {
   removeFromCart: (id: string | number) => void;
   clearCart: () => void;
   updateQuantity: (id: string | number, delta: number) => void;
+  updatePackSize: (id: string | number, packSize: string) => void;
   isCartOpen: boolean;
   setIsCartOpen: (isOpen: boolean) => void;
   cartCount: number;
@@ -46,14 +58,17 @@ export function CartProvider({ children }: { children: ReactNode }) {
   }, [items]);
 
   const addToCart = (product: any, openCart = false) => {
+    const packSize = product.packSize || "1 kg";
+    const baseId = product.id || product.name;
+    const itemKey = `${baseId}::${packSize}`;
     setItems((prev) => {
-      const existing = prev.find((item) => item.id === product.id);
+      const existing = prev.find((item) => item.id === itemKey || item.id === baseId && (item.packSize || "1 kg") === packSize);
       if (existing) {
         return prev.map((item) =>
-          item.id === product.id ? { ...item, quantity: item.quantity + 1 } : item
+          item.id === existing.id ? { ...item, quantity: item.quantity + 1 } : item
         );
       }
-      return [...prev, { ...product, quantity: 1, id: product.id || product.name }];
+      return [...prev, { ...product, id: itemKey, packSize, quantity: 1 }];
     });
     if (openCart) setIsCartOpen(true);
   };
@@ -74,6 +89,12 @@ export function CartProvider({ children }: { children: ReactNode }) {
     );
   };
 
+  const updatePackSize = (id: string | number, packSize: string) => {
+    setItems((prev) =>
+      prev.map((item) => (item.id === id ? { ...item, packSize } : item))
+    );
+  };
+
   const clearCart = () => {
     setItems([]);
   };
@@ -88,6 +109,7 @@ export function CartProvider({ children }: { children: ReactNode }) {
         removeFromCart,
         clearCart,
         updateQuantity,
+        updatePackSize,
         isCartOpen,
         setIsCartOpen,
         cartCount,

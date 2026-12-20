@@ -64,10 +64,10 @@ export const blogPosts: BlogPost[] = [
     mainImageAlt:
       "Amber essential oil bottles beside chromatography vials and laboratory pipette for GC/MS purity testing at Soham Enterprises Mumbai",
     author: {
-      name: "Soham Enterprises Quality & Formulation Desk",
-      role: "GC/MS & COA Lab Verification",
+      name: "Mr. Bhosale",
+      role: "Founder & Wholesale Desk, Soham Enterprises (Est. 2014)",
       avatar: "/logo.png",
-      type: "Organization",
+      type: "Person",
       url: "https://sohamenterprises.vercel.app",
     },
     content: [
@@ -263,10 +263,10 @@ export const blogPosts: BlogPost[] = [
     mainImageAlt:
       "Golden cold-pressed carrier oil bottles with almonds, dried rosehips, and botanical seeds on travertine marble",
     author: {
-      name: "Soham Enterprises Quality & Formulation Desk",
-      role: "Botanical Formulation Advisory",
+      name: "Mr. Bhosale",
+      role: "Founder & Wholesale Desk, Soham Enterprises (Est. 2014)",
       avatar: "/logo.png",
-      type: "Organization",
+      type: "Person",
       url: "https://sohamenterprises.vercel.app",
     },
     content: [
@@ -457,10 +457,10 @@ export const blogPosts: BlogPost[] = [
     mainImageAlt:
       "Soy wax candles, handmade cold-process soap bars, amber wholesale essential oil bottles, lavender and lemongrass in workshop",
     author: {
-      name: "Soham Commercial Desk",
-      role: "Industrial Fragrance & Bulk Supply",
+      name: "Mr. Bhosale",
+      role: "Founder & Wholesale Desk, Soham Enterprises (Est. 2014)",
       avatar: "/logo.png",
-      type: "Organization",
+      type: "Person",
       url: "https://sohamenterprises.vercel.app",
     },
     content: [
@@ -628,10 +628,10 @@ export const blogPosts: BlogPost[] = [
     mainImageAlt:
       "Handmade cold-process soap bars beside amber wholesale essential oil bottles from Soham Enterprises in Kalbadevi, Mumbai",
     author: {
-      name: "Soham Enterprises",
-      role: "Essential Oil & Raw Material Suppliers, Kalbadevi, Mumbai (Since 2014)",
+      name: "Mr. Bhosale",
+      role: "Founder & Wholesale Desk, Soham Enterprises (Est. 2014)",
       avatar: "/logo.png",
-      type: "Organization",
+      type: "Person",
       url: "https://sohamenterprises.vercel.app",
     },
     content: [
@@ -969,10 +969,10 @@ export const blogPosts: BlogPost[] = [
     mainImageAlt:
       "Soy wax candles beside amber essential oil and fragrance oil bottles from Soham Enterprises in Kalbadevi, Mumbai",
     author: {
-      name: "Soham Enterprises",
-      role: "Essential Oil & Fragrance Oil Suppliers, Kalbadevi, Mumbai (Since 2014)",
+      name: "Mr. Bhosale",
+      role: "Founder & Wholesale Desk, Soham Enterprises (Est. 2014)",
       avatar: "/logo.png",
-      type: "Organization",
+      type: "Person",
       url: "https://sohamenterprises.vercel.app",
     },
     content: [
@@ -1283,10 +1283,10 @@ export const blogPosts: BlogPost[] = [
     mainImage: "/images/blog/essential-oil-wholesale-price-india.webp",
     mainImageAlt: "Essential oil bottles in different pack sizes beside a quotation sheet",
     author: {
-      name: "Soham Enterprises",
-      role: "Essential Oil & Fragrance Oil Suppliers, Kalbadevi, Mumbai (Since 2014)",
+      name: "Mr. Bhosale",
+      role: "Founder & Wholesale Desk, Soham Enterprises (Est. 2014)",
       avatar: "/logo.png",
-      type: "Organization",
+      type: "Person",
       url: "https://sohamenterprises.vercel.app",
     },
     content: [
@@ -1543,10 +1543,10 @@ export const blogPosts: BlogPost[] = [
     mainImage: "/images/blog/how-to-start-candle-making-business-india.webp",
     mainImageAlt: "Soy wax candles in glass jars with wicks and fragrance oil bottles on a workbench",
     author: {
-      name: "Soham Enterprises",
-      role: "Essential Oil & Fragrance Oil Suppliers, Kalbadevi, Mumbai (Since 2014)",
+      name: "Mr. Bhosale",
+      role: "Founder & Wholesale Desk, Soham Enterprises (Est. 2014)",
       avatar: "/logo.png",
-      type: "Organization",
+      type: "Person",
       url: "https://sohamenterprises.vercel.app",
     },
     content: [

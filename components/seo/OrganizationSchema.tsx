@@ -45,9 +45,7 @@ export const OrganizationSchema = () => {
         ],
         "sameAs": [
           "https://maps.google.com/maps?cid=4273157469694114729",
-          "https://wa.me/919930282855",
-          "https://www.linkedin.com/company/soham-enterprise",
-          "https://twitter.com/sohamentofficial"
+          "https://wa.me/919930282855"
         ]
       },
       {

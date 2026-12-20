@@ -39,36 +39,23 @@ const thaneJsonLd = {
   "@context": "https://schema.org",
   "@graph": [
     {
-      "@type": "WholesaleStore",
-      "@id": "https://sohamenterprises.vercel.app/#store",
-      "name": "Soham Enterprises",
+      "@type": "Service",
+      "@id": "https://sohamenterprises.vercel.app/essential-oil-supplier-thane#service",
+      "name": "Essential Oil & Fragrance Raw Material Wholesale Supply in Thane",
+      "serviceType": "Wholesale Essential Oil Supply",
+      "provider": { "@id": "https://sohamenterprises.vercel.app/#store" },
       "url": "https://sohamenterprises.vercel.app/essential-oil-supplier-thane",
-      "telephone": "+919930996570",
-      "foundingDate": "2014-06-03",
       "description": "Supplier of 100% pure essential oils, carrier oils, candle fragrance oils, and perfume raw materials serving manufacturers, spas, and small businesses in Thane, Maharashtra from Kalbadevi, Mumbai.",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "20/24 Old Hanuman Lane, 2nd Floor, Near K M Chavan Tailor, Kalbadevi",
-        "addressLocality": "Mumbai",
-        "addressRegion": "Maharashtra",
-        "postalCode": "400002",
-        "addressCountry": "IN"
-      },
       "areaServed": [
         { "@type": "City", "name": "Thane" },
         { "@type": "City", "name": "Mumbai" }
-      ],
-      "openingHoursSpecification": [
-        {
-          "@type": "OpeningHoursSpecification",
-          "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
-          "opens": "11:30",
-          "closes": "18:00"
-        }
-      ],
-      "sameAs": [
-        "https://maps.google.com/maps?cid=4273157469694114729",
-        "https://wa.me/919930282855"
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://sohamenterprises.vercel.app/" },
+        { "@type": "ListItem", "position": 2, "name": "Essential Oil Supplier in Thane", "item": "https://sohamenterprises.vercel.app/essential-oil-supplier-thane" }
       ]
     },
     {
@@ -157,7 +144,7 @@ export default function ThaneLocationPage() {
             {/* CTA Block */}
             <div className="bg-white/10 backdrop-blur-md border border-white/20 p-6 rounded-2xl flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
               <div className="space-y-1 text-sm text-white/90">
-                <p className="font-bold text-[#D4AF37]">CTA Block: Direct Thane Sourcing &amp; Dispatch</p>
+                <p className="font-bold text-[#D4AF37]">Direct Thane Sourcing &amp; Dispatch</p>
                 <p>Call: <a href="tel:+919930996570" className="underline font-bold hover:text-[#D4AF37]">+91 99309 96570</a> | WhatsApp: <a href="https://wa.me/919930282855" target="_blank" rel="noopener noreferrer" className="underline font-bold text-green-400 hover:text-green-300">+91 99302 82855</a></p>
                 <p className="text-xs text-white/70">Dispatch &amp; Storefront: 20/24 Old Hanuman Lane, 2nd Floor, Near K M Chavan Tailor, Kalbadevi, Mumbai 400002</p>
               </div>

@@ -39,33 +39,20 @@ const mumbaiJsonLd = {
   "@context": "https://schema.org",
   "@graph": [
     {
-      "@type": "WholesaleStore",
-      "@id": "https://sohamenterprises.vercel.app/#store",
-      "name": "Soham Enterprises",
-      "url": "https://sohamenterprises.vercel.app/",
-      "telephone": "+919930996570",
-      "foundingDate": "2014-06-03",
+      "@type": "Service",
+      "@id": "https://sohamenterprises.vercel.app/essential-oil-supplier-mumbai#service",
+      "name": "Essential Oil & Fragrance Raw Material Wholesale Supply in Mumbai",
+      "serviceType": "Wholesale Essential Oil Supply",
+      "provider": { "@id": "https://sohamenterprises.vercel.app/#store" },
+      "url": "https://sohamenterprises.vercel.app/essential-oil-supplier-mumbai",
       "description": "Mumbai-based supplier of 100% pure essential oils, carrier oils, aromatherapy blends, perfume raw materials, and candle fragrance oils for wholesale and retail buyers.",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "20/24 Old Hanuman Lane, 2nd Floor, Near K M Chavan Tailor, Kalbadevi",
-        "addressLocality": "Mumbai",
-        "addressRegion": "Maharashtra",
-        "postalCode": "400002",
-        "addressCountry": "IN"
-      },
-      "areaServed": { "@type": "City", "name": "Mumbai" },
-      "openingHoursSpecification": [
-        {
-          "@type": "OpeningHoursSpecification",
-          "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
-          "opens": "11:30",
-          "closes": "18:00"
-        }
-      ],
-      "sameAs": [
-        "https://maps.google.com/maps?cid=4273157469694114729",
-        "https://wa.me/919930282855"
+      "areaServed": { "@type": "City", "name": "Mumbai" }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://sohamenterprises.vercel.app/" },
+        { "@type": "ListItem", "position": 2, "name": "Essential Oil Supplier in Mumbai", "item": "https://sohamenterprises.vercel.app/essential-oil-supplier-mumbai" }
       ]
     },
     {
@@ -170,7 +157,7 @@ export default function MumbaiLocationPage() {
             {/* CTA Block */}
             <div className="bg-white/10 backdrop-blur-md border border-white/20 p-6 rounded-2xl flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
               <div className="space-y-1 text-sm text-white/90">
-                <p className="font-bold text-[#D4AF37]">CTA Block: Storefront &amp; Direct Wholesale Supply</p>
+                <p className="font-bold text-[#D4AF37]">Storefront &amp; Direct Wholesale Supply</p>
                 <p>Call: <a href="tel:+919930996570" className="underline font-bold hover:text-[#D4AF37]">+91 99309 96570</a> | WhatsApp: <a href="https://wa.me/919930282855" target="_blank" rel="noopener noreferrer" className="underline font-bold text-green-400 hover:text-green-300">+91 99302 82855</a></p>
                 <p className="text-xs text-white/70">Address: 20/24 Old Hanuman Lane, 2nd Floor, Near K M Chavan Tailor, Kalbadevi, Mumbai, Maharashtra 400002</p>
               </div>
@@ -473,7 +460,7 @@ export default function MumbaiLocationPage() {
       <section className="max-w-4xl mx-auto px-6 py-12">
         <div className="text-center mb-8">
           <h2 className="text-2xl md:text-3xl font-serif text-[#1A3C2F]">
-            Frequently Asked Questions (Mumbai Page)
+            Frequently Asked Questions
           </h2>
         </div>
 

@@ -1,12 +1,32 @@
 "use client";
 
+import { useState } from "react";
 import Link from "next/link";
 import Image from "next/image";
 import { ArrowUp, Mail, Phone } from "lucide-react";
+import { toast } from "sonner";
 import { MandalaIcon } from "../ui/MandalaIcon";
-import { PHONE_DISPLAY, TEL_HREF, WHATSAPP_DISPLAY, WHATSAPP_URL } from "@/lib/contact";
+import { PHONE_DISPLAY, TEL_HREF, WHATSAPP_DISPLAY, WHATSAPP_URL, getWhatsAppUrl } from "@/lib/contact";
 
 export function Footer() {
+  const [newsletterEmail, setNewsletterEmail] = useState("");
+
+  const handlePriceListSubmit = (e: React.FormEvent) => {
+    e.preventDefault();
+    const trimmed = newsletterEmail.trim();
+    if (!trimmed || !trimmed.includes("@")) {
+      toast.error("Please enter a valid email address.");
+      return;
+    }
+    window.open(
+      getWhatsAppUrl(`Hi Soham Enterprises, please send your wholesale price list & updates to ${trimmed}.`),
+      "_blank",
+      "noopener,noreferrer"
+    );
+    setNewsletterEmail("");
+    toast.success("Opening WhatsApp to send your wholesale price list request!");
+  };
+
   const scrollToTop = () => {
     window.scrollTo({ top: 0, behavior: 'smooth' });
   };
@@ -48,23 +68,25 @@ export function Footer() {
                             <span className="text-[#d4af37] italic opacity-80">Refined by Science.</span>
                         </h2>
                         
-                        <div className="flex flex-col sm:flex-row gap-4 max-w-md w-full">
+                        <form onSubmit={handlePriceListSubmit} className="flex flex-col sm:flex-row gap-4 max-w-md w-full">
                             <div className="relative flex-1 group">
                                 <input 
                                     id="footer-newsletter-email"
                                     type="email" 
+                                    value={newsletterEmail}
+                                    onChange={(e) => setNewsletterEmail(e.target.value)}
                                     placeholder=" " 
-                                    aria-label="Email address for newsletter"
+                                    aria-label="Email address for wholesale price list"
                                     className="peer w-full bg-white/5 border-b border-[#d4af37]/30 py-3 pl-0 pr-4 text-base lg:text-lg focus:outline-none focus:border-[#d4af37] transition-all text-white placeholder-transparent"
                                 />
                                 <label htmlFor="footer-newsletter-email" className="absolute left-0 top-3 text-white/40 transition-all peer-focus:-top-3 peer-focus:text-xs peer-focus:text-[#d4af37] peer-[&:not(:placeholder-shown)]:-top-3 peer-[&:not(:placeholder-shown)]:text-xs">
-                                    Join our newsletter
+                                    Get wholesale price list (Email)
                                 </label>
                             </div>
-                            <button className="bg-[#d4af37] text-[#0F231B] px-8 py-3 font-bold uppercase tracking-widest text-xs hover:bg-white transition-all shadow-[0_0_20px_-10px_#d4af37] whitespace-nowrap">
+                            <button type="submit" className="bg-[#d4af37] text-[#0F231B] px-8 py-3 font-bold uppercase tracking-widest text-xs hover:bg-white transition-all shadow-[0_0_20px_-10px_#d4af37] whitespace-nowrap">
                                 Subscribe
                             </button>
-                        </div>
+                        </form>
                     </div>
 
                     {/* Links Grid - Responsive 4 Columns */}
@@ -186,6 +208,7 @@ export function Footer() {
                       {/* Inner Container for Map */}
                       <div className="relative w-full h-full rounded-[1.5rem] lg:rounded-none overflow-hidden border border-[#d4af37]/30">
                           <iframe 
+                            title="Soham Enterprises Kalbadevi Mumbai Location Map"
                             src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3773.963428983944!2d72.82861387607424!3d18.948604856455644!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7cf1fb4aa3371%3A0x3b4d4e141a6cbba9!2sSoham%20Enterprises%20-%20essential%20oil%20supplier!5e0!3m2!1sen!2sin!4v1705421000000!5m2!1sen!2sin"
                             width="100%" 
                             height="100%" 

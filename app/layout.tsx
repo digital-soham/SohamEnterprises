@@ -7,6 +7,7 @@ import { CartDrawer } from "@/components/cart/CartDrawer";
 import { OrganizationSchema } from "@/components/seo/OrganizationSchema";
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
+import { MobileStickyBar } from "@/components/layout/MobileStickyBar";
 
 const playfair = Playfair_Display({
   subsets: ["latin"],
@@ -120,6 +121,7 @@ export default function RootLayout({
           <Navbar />
           {children}
           <Footer />
+          <MobileStickyBar />
           <CartDrawer />
           <Toaster richColors position="top-center" />
         </CartProvider>

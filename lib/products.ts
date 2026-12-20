@@ -210,13 +210,13 @@ export const products: Product[] = [
     },
     { 
         name: "Hazel Nut Oil",  
-        image: "/images/products/hazel-nut-oil.jpg",
+        image: "",
         description: "A nutrient-dense 'drying' oil that penetrates deeply without leaving a greasy residue. Effectively tightens pores and provides intense hydration for combination skin.",
         tags: ["Fast Absorbing", "Pore Refining", "Moisturizing", "Nutrient Rich"]
     },
     { 
         name: "Holy Basil Oil",  
-        image: "/images/products/holy-basil-oil.jpg",
+        image: "",
         description: "The 'Queen of Herbs' in Ayurveda, this adaptogenic oil reduces stress and enhances mental clarity. A powerful tool for emotional balance and respiratory support.",
         tags: ["Adaptogen", "Tulsi", "Stress Relief", "Mental Clarity"]
     },
@@ -228,19 +228,19 @@ export const products: Product[] = [
     },
     { 
         name: "Juniper Berry Oil",  
-        image: "/images/products/juniper-berry-oil.jpg",
+        image: "",
         description: "A powerful detoxifying oil that stimulates the lymphatic system and purifies the air. Acts as a natural cleanser for skin pores while clearing mental fog.",
         tags: ["Detoxifying", "Purifying", "Lymphatic Support", "Grounding"]
     },
     { 
         name: "Jatamansi Oil",  
-        image: "/images/products/jatamansi-oil.jpg",
+        image: "",
         description: "A prized Ayurvedic brain tonic also known as Spikenard. Highly effective for promoting deep sleep, reducing anxiety, and strengthening hair follicles at the root.",
         tags: ["Sleep Aid", "Brain Tonic", "Anxiety Relief", "Hair Strengthener"]
     },
     { 
         name: "Kovai Fruit Oil",  
-        image: "/images/products/kovai-fruit-oil.jpg",
+        image: "",
         description: "Extracted from the Ivy Gourd, this traditional oil is valued for its unique anti-inflammatory and skin-soothing properties. Used in specialized therapeutic formulations.",
         tags: ["Traditional", "Anti-Inflammatory", "Skin Soothing", "Rare Extract"]
     },
@@ -318,7 +318,7 @@ export const products: Product[] = [
     },
     { 
         name: "Pine Oil",  
-        image: "/images/products/pine-oil.jpg",
+        image: "",
         description: "A powerful natural disinfectant and industrial-grade cleaner. Effectively cuts through grime and neutralizes stubborn odors while providing a fresh, woody forest aroma.",
         tags: ["Disinfectant", "Industrial Strength", "Odor Neutralizer", "Woody"]
     },
