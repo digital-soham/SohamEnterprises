@@ -124,6 +124,7 @@ export default function SoapManufacturersPage() {
         },
       ]}
       relatedLinks={[
+        { label: "How to Start a Soap Business in India", href: "/blog/how-to-start-soap-making-business-india" },
         { label: "Lemongrass Essential Oil Supplier", href: "/lemongrass-essential-oil-supplier" },
         { label: "Peppermint Essential Oil Supplier", href: "/peppermint-essential-oil-supplier" },
         { label: "Essential Oils for Candle Manufacturers", href: "/essential-oils-for-candle-manufacturers" },

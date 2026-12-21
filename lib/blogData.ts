@@ -596,7 +596,7 @@ export const blogPosts: BlogPost[] = [
       {
         type: "paragraph",
         value:
-          "Ready to lock in wholesale pricing for your next production cycle? Explore our [Pure Essential Oils collection](/products/category/essential-oils), browse all [80 bulk botanicals](/products), read our [essential oil wholesale price guide](/blog/essential-oil-wholesale-price-india), or visit our [Mumbai Essential Oil Supplier page](/essential-oil-supplier-mumbai) for Kalbadevi supply office pickup details.",
+          "Ready to lock in wholesale pricing for your next production cycle? Explore our [Pure Essential Oils collection](/products/category/essential-oils), browse all [80 bulk botanicals](/products), read our [essential oil wholesale price guide](/blog/essential-oil-wholesale-price-india) or [how to start a soap making business in India](/blog/how-to-start-soap-making-business-india), or visit our [Mumbai Essential Oil Supplier page](/essential-oil-supplier-mumbai) for Kalbadevi supply office pickup details.",
       },
       {
         type: "cta",
@@ -937,7 +937,7 @@ export const blogPosts: BlogPost[] = [
       {
         type: "paragraph",
         value:
-          "**Can I use a different rate for facial bars?** Facial and sensitive-skin bars are usually made with lower rates, often around 1% or less, and with milder oils. Patch-test them carefully.",
+          "**Can I use a different rate for facial bars?** Facial and sensitive-skin bars are usually made with lower rates, often around 1% or less, and with milder oils. Patch-test them carefully. If you are planning a new brand, read our step-by-step guide on [how to start a soap making business in India](/blog/how-to-start-soap-making-business-india).",
       },
       {
         type: "cta",
@@ -1856,6 +1856,399 @@ export const blogPosts: BlogPost[] = [
         buttonLabel: "Request Samples / Quote",
         secondaryHref: "/essential-oils-for-candle-manufacturers",
         secondaryLabel: "Essential Oils for Candle Makers",
+      },
+    ],
+  },
+  {
+    id: "8",
+    title: "How to Start a Soap Making Business in India: Methods, Supplies, Pricing and Where to Sell",
+    seoTitle: "How to Start a Soap Making Business in India",
+    metaDescription:
+      "How to start a soap making business in India: methods, supplies, lye safety, pricing formula, legal basics, where to sell and a 30-day plan.",
+    slug: "how-to-start-soap-making-business-india",
+    category: "Candle & Soap",
+    relatedCategories: ["essential-oils", "carrier-oils"],
+    date: "2026-12-21",
+    updatedAt: "2026-12-21",
+    readTime: "9 min read",
+    excerpt:
+      "A step-by-step guide for new soap makers in India: choosing a method, niche, supplies list, lye safety, essential oil usage rates, pricing formula, legal basics, and a 30-day launch plan.",
+    mainImage: "/images/blog/how-to-start-soap-making-business-india.webp",
+    mainImageAlt:
+      "Handmade cold-process soap bars curing beside amber essential oil dropper bottles and botanical herbs on a workbench",
+    author: {
+      name: "Mr. Bhosale",
+      role: "Founder & Wholesale Desk, Soham Enterprises (Est. 2014)",
+      avatar: "/logo.png",
+      type: "Person",
+      url: "https://sohamenterprises.vercel.app",
+    },
+    content: [
+      {
+        type: "paragraph",
+        value:
+          "Short answer: you can start a soap making business in India from home with a small first batch, but the makers who last do six things well: pick one soap method and a clear niche, learn lye safety, use a tested recipe, cure and test every batch, price with a real margin, and follow the cosmetic rules that apply to them. This guide covers each step, with a supplies list, a pricing example and a 30-day plan.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        value: "Step 1: Choose your soap method",
+      },
+      {
+        type: "table",
+        caption: "Comparison of Soap Making Methods for Beginners and Brands",
+        table: {
+          headers: ["Method", "How it works", "Best for", "Watch out for"],
+          rows: [
+            [
+              "**Cold process**",
+              "Oils are mixed with a lye solution and the soap cures for weeks",
+              "Handmade bars you can design and brand",
+              "Lye safety, long cure time, scent and colour changes",
+            ],
+            [
+              "**Hot process**",
+              "Like cold process, but the batter is cooked so it sets faster",
+              "Faster turnaround, rustic bars",
+              "Harder to make smooth designs",
+            ],
+            [
+              "**Melt and pour**",
+              "A ready-made soap base is melted, scented and poured into moulds",
+              "Beginners, gifts, small trial batches",
+              "Less control over ingredients, and higher cost per bar",
+            ],
+            [
+              "**Rebatching**",
+              "Grated soap is melted again with new ingredients",
+              "Fixing or reusing soap",
+              "Less common for a first business",
+            ],
+          ],
+        },
+      },
+      {
+        type: "paragraph",
+        value:
+          "Many beginners start with melt and pour to learn scent and design, then move to cold process for better margins and control.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        value: "Step 2: Pick a niche",
+      },
+      {
+        type: "paragraph",
+        value:
+          "Do not try to sell “soap for everyone.” A clear niche makes your branding, scents and pricing easier. Examples: Ayurvedic herbal bars, kids’ soaps, luxury gift soaps, hotel and spa amenities, men’s grooming bars, or shampoo bars.",
+      },
+      {
+        type: "paragraph",
+        value:
+          "Be careful with claims. Do not promise to cure acne, eczema or other skin conditions, because that can mislead buyers and create legal problems. Describe what the soap contains and how it feels.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        value: "Step 3: Supplies you need",
+      },
+      {
+        type: "table",
+        caption: "Starter Supplies Checklist for Soap Makers",
+        table: {
+          headers: ["Item", "What to look for"],
+          rows: [
+            [
+              "**Oils and butters**",
+              "Coconut, olive, castor, shea, cocoa and other soap-safe [carrier oils](/blog/top-carrier-oils-for-ayurvedic-cosmetics-formulation). Buy from a supplier who gives clear product names and batch details.",
+            ],
+            [
+              "**Lye (sodium hydroxide)**",
+              "Caustic soda flakes of known quality, stored safely and labelled. Needed only for cold and hot process.",
+            ],
+            [
+              "**Water**",
+              "Distilled or clean water.",
+            ],
+            [
+              "**Essential oils or fragrance oils**",
+              "Skin-safe and soap-tested, with a data sheet and recommended maximum use.",
+            ],
+            [
+              "**Colour**",
+              "Skin-safe colourants made for soap. Avoid colours not meant for skin.",
+            ],
+            [
+              "**Equipment**",
+              "Digital scale, stick blender, stainless steel or heat-safe plastic pots (never aluminium for lye), thermometer, silicone spatulas, moulds, a soap cutter.",
+            ],
+            [
+              "**Safety gear**",
+              "Chemical-resistant gloves, safety goggles, long sleeves, a well-ventilated room.",
+            ],
+            [
+              "**Curing space**",
+              "Racks with good airflow, away from direct sun and damp.",
+            ],
+            [
+              "**Packaging and labels**",
+              "Boxes or wraps and labels with your brand, ingredients and batch details.",
+            ],
+          ],
+        },
+      },
+      {
+        type: "paragraph",
+        value:
+          "Start small. Buy only what one or two batches need until you know what you will sell.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        value: "Step 4: Learn lye safety before you make anything",
+      },
+      {
+        type: "paragraph",
+        value:
+          "Cold and hot process soap use lye, which is a strong caustic chemical. Treat it with respect:",
+      },
+      {
+        type: "list",
+        ordered: true,
+        items: [
+          "Wear gloves, goggles and long sleeves every time.",
+          "Work in a well-ventilated space, away from children and pets.",
+          "**Always add lye slowly to water, never water to lye.** Stir gently and let the fumes clear.",
+          "Use only stainless steel, heat-safe plastic or glass containers. Never aluminium.",
+          "Let the lye solution cool to your recipe’s temperature before using it.",
+          "Keep vinegar-free, clean running water nearby for skin splashes, and seek medical help for any serious burn or eye contact.",
+          "Label and store lye safely, and never reuse food containers for it.",
+        ],
+      },
+      {
+        type: "heading",
+        level: 2,
+        value: "Step 5: Use a tested recipe and a lye calculator",
+      },
+      {
+        type: "paragraph",
+        value:
+          "Never guess the amount of lye. Use a trusted online lye calculator for the exact oils in your recipe. Most makers use a superfat of about 5–8%, which leaves a little extra oil in the soap for mildness. Weigh every ingredient on a scale, and keep a written record of each batch.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        value: "Step 6: Add essential oil and fragrance correctly",
+      },
+      {
+        type: "paragraph",
+        value:
+          "Most cold-process soap uses about 2–3% essential oil by weight of the oils in the recipe, and strong oils like peppermint, clove and cinnamon need much less. Read our full guide on [essential oil usage rates in cold-process soap](/blog/essential-oil-usage-rate-in-soap) for a chart of 20 popular oils.",
+      },
+      {
+        type: "paragraph",
+        value:
+          "Some oils speed up trace, and some fragrance oils can change the colour of soap. For example, vanilla-containing fragrances often turn soap brown over time. Always check the supplier’s data sheet and test a small batch first.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        value: "Step 7: Cure, test and track every batch",
+      },
+      {
+        type: "list",
+        items: [
+          "**Cure** cold-process soap for about 4–6 weeks so it becomes hard, mild and long-lasting.",
+          "**Test** every new recipe on a small batch before selling it.",
+          "**Record** the recipe, date, scent, colour and cure time of each batch.",
+          "**Patch-test** new soaps on a small area of skin before giving them to customers.",
+          "**Check** the bars after a few weeks for scent loss, discolouration, sweating or soft spots.",
+        ],
+      },
+      {
+        type: "heading",
+        level: 2,
+        value: "Step 8: Price your soap",
+      },
+      {
+        type: "paragraph",
+        value:
+          "Use this formula instead of copying competitors:",
+      },
+      {
+        type: "paragraph",
+        value:
+          "**Cost per bar** = oils and butters + lye and water + essential oil or fragrance + colour + packaging + your time and electricity, all divided by the number of bars",
+      },
+      {
+        type: "paragraph",
+        value:
+          "**Selling price** = cost per bar ÷ (1 − margin you want)",
+      },
+      {
+        type: "list",
+        value: "Illustration with made-up numbers (replace with your own quotes)",
+        items: [
+          "A batch with 1 kg of oils makes about 1.4–1.5 kg of soap, or around 14 bars of 100 g.",
+          "Oils and butters: ₹300",
+          "Lye and water: ₹30",
+          "Essential oil, 25 g (2.5%) at ₹2,500 per kg: ₹62",
+          "Colour: ₹10",
+          "Packaging for 14 bars at ₹15 each: ₹210",
+          "Time and electricity: ₹100",
+          "**Total: about ₹712, or roughly ₹51 per bar**",
+        ],
+      },
+      {
+        type: "paragraph",
+        value:
+          "For a 50% margin, the selling price is ₹51 ÷ 0.5 = **about ₹100 per 100 g bar**. Wholesale, marketplaces and gift boxes need extra room for discounts, platform fees and shipping. You can also check how to [get quotes](/blog/essential-oil-wholesale-price-india) and compare supplier prices per kg.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        value: "Step 9: Handle the legal and business basics",
+      },
+      {
+        type: "paragraph",
+        value:
+          "Soap sold for use on skin is generally treated as a cosmetic in India, and rules depend on what you make, how you label it and how you sell. These rules change, so check the current position with the relevant authority and a chartered accountant:",
+      },
+      {
+        type: "list",
+        items: [
+          "Whether you need a cosmetics manufacturing licence or registration, and which standards apply to your soap.",
+          "Labelling requirements, such as the product name, ingredients, net weight, batch number, manufacturing date and your business address.",
+          "GST registration and the GST rate on soaps.",
+          "Business registration (for example proprietorship) and Udyam registration.",
+          "Brand name and logo checks.",
+          "Keep purchase bills for all raw materials and record your batches.",
+        ],
+      },
+      {
+        type: "heading",
+        level: 2,
+        value: "Step 10: Decide where to sell",
+      },
+      {
+        type: "table",
+        caption: "Sales Channels for Handmade Soap Businesses in India",
+        table: {
+          headers: ["Channel", "Good for", "Watch out for"],
+          rows: [
+            [
+              "**Instagram and WhatsApp**",
+              "Building a brand and repeat customers",
+              "Needs regular photos and quick replies",
+            ],
+            [
+              "**Marketplaces (Amazon, Flipkart, Meesho and others)**",
+              "Reach and volume",
+              "Fees, returns and price competition",
+            ],
+            [
+              "**Your own website**",
+              "Higher margins and a customer list",
+              "You must bring your own traffic",
+            ],
+            [
+              "**Exhibitions and pop-up markets**",
+              "Quick feedback and festive sales",
+              "Stall costs and time",
+            ],
+            [
+              "**Spas, hotels and gifting**",
+              "Bulk and repeat orders",
+              "Sampling and approval cycles",
+            ],
+          ],
+        },
+      },
+      {
+        type: "paragraph",
+        value:
+          "Most successful makers start with Instagram and WhatsApp and add one more channel after they can make soap consistently.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        value: "Common mistakes to avoid",
+      },
+      {
+        type: "list",
+        items: [
+          "Skipping lye safety or guessing lye amounts.",
+          "Cutting bars too early or selling before the cure is complete.",
+          "Using too much essential or fragrance oil, which can irritate skin.",
+          "Using fragrance oils that discolour soap without testing them first.",
+          "Pricing too low and leaving no room for discounts or fees.",
+          "Making health claims you cannot support.",
+        ],
+      },
+      {
+        type: "heading",
+        level: 2,
+        value: "Your first 30 days",
+      },
+      {
+        type: "paragraph",
+        value:
+          "**Week 1:** choose your method and niche, learn lye safety, and request samples and data sheets from suppliers.",
+      },
+      {
+        type: "paragraph",
+        value:
+          "**Week 2:** buy small quantities of oils, essential oils, moulds and safety gear, and make your first small test batch.",
+      },
+      {
+        type: "paragraph",
+        value:
+          "**Week 3:** record results, adjust the recipe and scent, and plan your labels, packaging and brand name.",
+      },
+      {
+        type: "paragraph",
+        value:
+          "**Week 4:** check the legal points with your accountant, photograph your first bars as they cure, calculate costs and prices, and give samples to friends and family for feedback.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        value: "Frequently asked questions",
+      },
+      {
+        type: "paragraph",
+        value:
+          "**How much money do I need to start a soap making business in India?** You can start with a small first batch. The amount depends on your method, recipe, number of scents and packaging, so get quotes first and calculate your cost per bar.",
+      },
+      {
+        type: "paragraph",
+        value:
+          "**Which soap method is best for beginners?** Melt and pour is easier to start with because it does not need lye. Cold process gives more control and better margins but needs lye safety and a long cure.",
+      },
+      {
+        type: "paragraph",
+        value:
+          "**How much essential oil should I use in soap?** Most cold-process soap uses about 2–3% essential oil by weight of the oils, with lower amounts for strong oils such as peppermint, clove and cinnamon.",
+      },
+      {
+        type: "paragraph",
+        value:
+          "**Do I need a licence to sell handmade soap in India?** Soap for skin use is generally treated as a cosmetic, and the rules depend on what you make and how you sell. Check the current requirements with the relevant authority and your chartered accountant before you sell.",
+      },
+      {
+        type: "paragraph",
+        value:
+          "**Where can I buy essential oils and carrier oils for soap in bulk?** Buy from a [wholesale](/essential-oil-wholesale-supplier-india) supplier who provides samples, product details and clear packing and delivery terms, and test a sample before ordering in bulk. See our dedicated page for [soap makers](/essential-oils-for-soap-manufacturers).",
+      },
+      {
+        type: "cta",
+        value: "Need oils for your soap line?",
+        caption:
+          "Soham Enterprises supplies essential oils, carrier oils and fragrance oils from Kalbadevi, Mumbai, to soap makers across India. Send us the oils and quantities you need.",
+        href: "/#contact",
+        buttonLabel: "Request Samples / Quote",
+        secondaryHref: "/essential-oils-for-soap-manufacturers",
+        secondaryLabel: "Essential Oils for Soap Makers",
       },
     ],
   },
