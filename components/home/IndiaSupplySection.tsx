@@ -32,6 +32,13 @@ export function IndiaSupplySection() {
             <span>Cosmetic Manufacturers</span>
             <ArrowRight size={15} />
           </Link>
+          <Link
+            href="/essential-oils-for-spa-and-salon"
+            className="inline-flex items-center gap-2 border border-white/30 text-white px-7 py-4 rounded-xl text-xs font-bold uppercase tracking-widest hover:bg-white hover:text-[#1A3C2F] transition-colors"
+          >
+            <span>Spa and Salon</span>
+            <ArrowRight size={15} />
+          </Link>
         </div>
       </div>
     </section>

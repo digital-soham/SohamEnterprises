@@ -106,6 +106,7 @@ export function Footer() {
                                 <li><Link href="/essential-oils-for-soap-manufacturers" className="hover:text-[#d4af37] hover:pl-2 transition-all duration-300 block">Soap Manufacturers</Link></li>
                                 <li><Link href="/essential-oils-for-candle-manufacturers" className="hover:text-[#d4af37] hover:pl-2 transition-all duration-300 block">Candle Manufacturers</Link></li>
                                 <li><Link href="/essential-oils-for-cosmetic-manufacturers" className="hover:text-[#d4af37] hover:pl-2 transition-all duration-300 block">Cosmetic Manufacturers</Link></li>
+                                <li><Link href="/essential-oils-for-spa-and-salon" className="hover:text-[#d4af37] hover:pl-2 transition-all duration-300 block">Spa and Salon</Link></li>
                             </ul>
                         </div>
 
