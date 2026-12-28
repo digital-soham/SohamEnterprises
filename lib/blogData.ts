@@ -892,7 +892,7 @@ export const blogPosts: BlogPost[] = [
       {
         type: "paragraph",
         value:
-          "Melt-and-pour is calculated against the weight of the soap base, not oils. Many makers use roughly 1–3% essential oil, depending on the oil and how strong a scent they want. Add the oil after melting and cooling the base slightly, because high heat drives scent off.",
+          "Melt-and-pour is calculated against the weight of the soap base, not oils. Many makers use roughly 1–3% essential oil, depending on the oil and how strong a scent they want. Add the oil after melting and cooling the base slightly, because high heat drives scent off. Working with a ready-made base? See our [melt and pour fragrance oil chart](/blog/fragrance-oil-usage-rate-melt-and-pour-soap) for measurements in grams and ounces.",
       },
       {
         type: "heading",
@@ -2249,6 +2249,244 @@ export const blogPosts: BlogPost[] = [
         buttonLabel: "Request Samples / Quote",
         secondaryHref: "/essential-oils-for-soap-manufacturers",
         secondaryLabel: "Essential Oils for Soap Makers",
+      },
+    ],
+  },
+  {
+    id: "9",
+    title: "How Much Fragrance Oil Should You Use in Melt and Pour Soap?",
+    seoTitle: "Melt and Pour Soap Fragrance Oil Chart | Grams & Ounces",
+    metaDescription:
+      "How much fragrance oil do you need for melt and pour soap? Use charts in grams and ounces, check IFRA Category 9 limits and calculate your batch size.",
+    slug: "fragrance-oil-usage-rate-melt-and-pour-soap",
+    category: "Candle & Soap",
+    relatedCategories: ["essential-oils", "carrier-oils"],
+    date: "2026-12-28",
+    updatedAt: "2026-12-28",
+    readTime: "7 min read",
+    excerpt:
+      "Making one bar or a batch of 100? Find the fragrance weight for your soap base, work backwards from mould capacity and compare two test bars before scaling up.",
+    mainImage: "/images/blog/fragrance-oil-usage-rate-melt-and-pour-soap.webp",
+    mainImageAlt:
+      "Fragrance oil weighed on a digital scale beside cubes of melt and pour soap base",
+    author: {
+      name: "Mr. Bhosale",
+      role: "Founder & Wholesale Desk, Soham Enterprises (Est. 2014)",
+      avatar: "/logo.png",
+      type: "Person",
+      url: "https://sohamenterprises.vercel.app",
+    },
+    content: [
+      {
+        type: "paragraph",
+        value:
+          "For 500 g of melt and pour soap base, a 1% fragrance load works out to 5 g of fragrance oil. For 1 kg of base, the same rate gives you 10 g. Both examples use the weight of the base before you add fragrance.",
+      },
+      {
+        type: "paragraph",
+        value:
+          "Is 1% right for your bar? That depends on the exact fragrance and soap base. Check the base maker’s instructions and the fragrance supplier’s limit for bar soap before choosing a column below. The percentages are calculation examples, not universal usage recommendations.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        value: "Fragrance oil chart for 100 g to 5 kg of soap base",
+      },
+      {
+        type: "table",
+        caption: "Melt and Pour Fragrance Oil Chart (Grams)",
+        table: {
+          headers: ["Soap base", "At 0.5%", "At 1%", "At 2%"],
+          rows: [
+            ["**100 g**", "0.5 g", "1 g", "2 g"],
+            ["**250 g**", "1.25 g", "2.5 g", "5 g"],
+            ["**500 g**", "2.5 g", "5 g", "10 g"],
+            ["**750 g**", "3.75 g", "7.5 g", "15 g"],
+            ["**1000 g**", "5 g", "10 g", "20 g"],
+            ["**2000 g**", "10 g", "20 g", "40 g"],
+            ["**5000 g**", "25 g", "50 g", "100 g"],
+          ],
+        },
+      },
+      {
+        type: "heading",
+        level: 2,
+        value: "How to calculate fragrance oil for any batch",
+      },
+      {
+        type: "paragraph",
+        value:
+          "**Fragrance oil (g) = soap base (g) × percentage ÷ 100**",
+      },
+      {
+        type: "paragraph",
+        value:
+          "Suppose you have 375 g of clear soap base left after a larger pour. If your chosen rate is 1%, multiply 375 by 1 and divide by 100. Weigh out 3.75 g of fragrance. The mixture will weigh 378.75 g before any other additions or pouring losses.",
+      },
+      {
+        type: "paragraph",
+        value:
+          "If you are making several scents, weigh each portion separately. Splitting 500 g into 300 g and 200 g portions gives you 3 g and 2 g of fragrance at 1%. Adding 5 g to each portion would put both over your intended rate.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        value: "How much fragrance oil per pound of soap base?",
+      },
+      {
+        type: "paragraph",
+        value:
+          "One pound of soap base weighs 16 oz, or about 453.6 g. At 1% of the base weight, you need 0.16 oz of fragrance oil, about 4.54 g. These are ounces by weight. A measuring cup marked in fluid ounces measures volume.",
+      },
+      {
+        type: "table",
+        caption: "Melt and Pour Fragrance Oil Chart (Pounds & Ounces by Weight)",
+        table: {
+          headers: ["Soap base", "At 0.5%", "At 1%", "At 2%"],
+          rows: [
+            ["**1 lb**", "0.08 oz", "0.16 oz", "0.32 oz"],
+            ["**2 lb**", "0.16 oz", "0.32 oz", "0.64 oz"],
+            ["**3 lb**", "0.24 oz", "0.48 oz", "0.96 oz"],
+            ["**4 lb**", "0.32 oz", "0.64 oz", "1.28 oz"],
+            ["**5 lb**", "0.40 oz", "0.80 oz", "1.60 oz"],
+            ["**10 lb**", "0.80 oz", "1.60 oz", "3.20 oz"],
+          ],
+        },
+      },
+      {
+        type: "heading",
+        level: 2,
+        value: "What if your mould holds exactly 1 kg?",
+      },
+      {
+        type: "paragraph",
+        value:
+          "A 1 kg block of base plus 10 g of fragrance makes 1,010 g of mixture. That extra 10 g matters when you are filling ten 100 g cavities. To work backwards from the finished weight, divide by the factor for your chosen base-weight rate.",
+      },
+      {
+        type: "list",
+        value: "For a 1% load and a 1,000 g target, using only base and fragrance",
+        items: [
+          "Soap base = 1,000 ÷ 1.01 = **990.10 g**",
+          "Fragrance oil = 1,000 − 990.10 = **9.90 g**",
+          "Total mixture = **1,000 g** before pouring losses",
+        ],
+      },
+      {
+        type: "heading",
+        level: 2,
+        value: "Why the IFRA percentage can look different",
+      },
+      {
+        type: "paragraph",
+        value:
+          "The International Fragrance Association (IFRA) places ordinary rinse-off bar soap in Category 9. Ask the fragrance supplier for the current Certificate of Conformity for the exact fragrance. The maximum applies to the finished product by weight.",
+      },
+      {
+        type: "paragraph",
+        value:
+          "For example, 5 g of fragrance in 500 g of base gives a final concentration of 5 ÷ 505 × 100, or about 0.99%. If your certificate sets a 0.8% maximum, that batch exceeds it. Reduce the amount and recalculate before mixing.",
+      },
+      {
+        type: "paragraph",
+        value:
+          "Check both the base instructions and the applicable fragrance restrictions. A high Category 9 maximum does not mean your base can hold that much oil. An IFRA certificate alone cannot establish the safety of the finished bar.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        value: "When to add fragrance oil to melt and pour soap",
+      },
+      {
+        type: "paragraph",
+        value:
+          "Add the fragrance after the base has melted and you have removed it from the heat. Follow the temperature guidance for your specific base and fragrance. If the suppliers give different ranges, confirm compatibility before making a full batch.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        value: "A simple way to compare two scent levels",
+      },
+      {
+        type: "paragraph",
+        value:
+          "Use the same base, fragrance, mould and packaging for both samples. Change just the fragrance amount so you can tell what made the difference.",
+      },
+      {
+        type: "list",
+        ordered: true,
+        items: [
+          "Check the documents. Only run the following example if both rates are suitable for your materials. Otherwise, choose two lower permitted rates.",
+          "Weigh two portions of 100 g each. Label them A and B. Use a scale that can measure small quantities accurately.",
+          "Melt the portions according to the base instructions. For this example, weigh 0.50 g of fragrance for A and 1.00 g for B.",
+          "Stir each portion slowly and thoroughly, scraping the sides and bottom. Pour into separate moulds and let the bars set completely.",
+          "Compare the bars once set and again after a week in identical packaging. Record scent strength, clarity, colour, firmness and any visible separation.",
+        ],
+      },
+      {
+        type: "heading",
+        level: 2,
+        value: "Why does my soap smell weaker after it sets?",
+      },
+      {
+        type: "paragraph",
+        value:
+          "A strong scent above a warm jug can be misleading. Compare cooled bars at the same age. If both samples smell weak, check your recorded weights, heating time and storage conditions. Ask whether the fragrance has been tested in your type of base.",
+      },
+      {
+        type: "paragraph",
+        value:
+          "If the higher dose gives little improvement, try another soap-compatible fragrance before increasing the amount. A small side-by-side test can save you from buying a bulk pack of a scent that performs poorly in your formula.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        value: "What if oil collects on the surface?",
+      },
+      {
+        type: "paragraph",
+        value:
+          "Set the batch aside. Check the weighing record, mixing process and total amount of additives against the base instructions. If you see separated oil, do not use or sell the bars until the cause has been resolved with your supplier.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        value: "Frequently asked questions",
+      },
+      {
+        type: "paragraph",
+        value:
+          "**Can I measure fragrance oil in drops or millilitres?** Weigh it in grams whenever possible. Drop size varies with the dispenser, and different oils have different densities. A 10 ml bottle may contain more or less than 10 g. If you need to convert, multiply the volume in ml by the supplier’s density in g/ml.",
+      },
+      {
+        type: "paragraph",
+        value:
+          "**Can I use a candle fragrance in soap?** Only if the supplier confirms that the exact fragrance is suitable for rinse-off bar soap and provides the relevant usage information. A candle usage rate cannot tell you how much to use in a soap bar.",
+      },
+      {
+        type: "paragraph",
+        value:
+          "**Can I swap fragrance oil for essential oil at the same rate?** Check the specific essential oil first. Its composition, restrictions and performance can differ from those of a fragrance blend. If you combine oils, ask for an assessment of the whole blend because different oils can contribute the same restricted constituent.",
+      },
+      {
+        type: "paragraph",
+        value:
+          "**Do cold process and melt and pour soap use the same formula?** Melt and pour starts with a prepared base. Cold process recipes often calculate scent from the weight of the recipe oils. If you work with both methods, keep separate batch sheets. See our [cold process soap usage chart for 20 essential oils](/blog/essential-oil-usage-rate-in-soap).",
+      },
+      {
+        type: "paragraph",
+        value:
+          "**How much fragrance should I order for 100 bars?** For 100 bars of 100 g each, you need 10 kg of finished mixture before losses. At a verified 1% of base weight, a two-ingredient formula uses about 99 g of fragrance. Allow separately for sample batches and the amount left in your pouring jug.",
+      },
+      {
+        type: "cta",
+        value: "Request a soap fragrance sample or bulk quote",
+        caption:
+          "Soham Enterprises supplies soap makers from Kalbadevi, Mumbai. Share your base type, preferred scent, batch size and delivery city. Ask for sample availability, bulk pricing and the Category 9 documentation available for your shortlisted fragrance.",
+        href: "/#contact",
+        buttonLabel: "Request a quote from Soham Enterprises",
+        secondaryHref: "/essential-oils-for-soap-manufacturers",
+        secondaryLabel: "Explore supplies for soap makers",
       },
     ],
   },
