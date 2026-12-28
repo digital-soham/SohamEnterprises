@@ -132,7 +132,7 @@ export function Footer() {
                                 </li>
                                 <li>
                                     <Link href="/essential-oil-supplier-palghar" className="hover:text-[#d4af37] hover:pl-2 transition-all duration-300 block leading-snug">
-                                        Essential Oil Supplier Serving Palghar
+                                        Essential Oil Supplier in Palghar
                                     </Link>
                                 </li>
                             </ul>
