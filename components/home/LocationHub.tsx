@@ -17,7 +17,7 @@ export function LocationHub() {
           </p>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-6xl mx-auto">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 max-w-7xl mx-auto">
           {/* Mumbai Location Card */}
           <div className="bg-white rounded-3xl p-7 border border-stone-200 shadow-sm hover:shadow-xl hover:border-[#D4AF37]/60 transition-all duration-300 flex flex-col justify-between group">
             <div>
@@ -106,6 +106,37 @@ export function LocationHub() {
                 className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-widest text-[#1A3C2F] group-hover:text-[#D4AF37] group-hover:translate-x-1 transition-all"
               >
                 <span>Visit Navi Mumbai Hub</span>
+                <ArrowRight size={14} />
+              </Link>
+            </div>
+          </div>
+
+          {/* Palghar Location Card */}
+          <div className="bg-white rounded-3xl p-7 border border-stone-200 shadow-sm hover:shadow-xl hover:border-[#D4AF37]/60 transition-all duration-300 flex flex-col justify-between group">
+            <div>
+              <div className="w-12 h-12 rounded-2xl bg-[#1A3C2F] text-[#D4AF37] flex items-center justify-center mb-5 shadow-md">
+                <Truck size={24} />
+              </div>
+              <span className="text-[11px] font-bold uppercase tracking-widest text-[#D4AF37]">Palghar • Boisar &amp; Tarapur MIDC</span>
+              <h3 className="text-xl font-serif text-[#1A3C2F] mt-2 mb-3">
+                <Link
+                  href="/essential-oil-supplier-palghar"
+                  className="hover:text-[#D4AF37] transition-colors"
+                >
+                  Essential Oil Supplier Serving Palghar
+                </Link>
+              </h3>
+              <p className="text-gray-600 text-sm leading-relaxed mb-6 font-light">
+                Source oils and fragrance compounds for workshops in Boisar and production units in Tarapur MIDC. Ask for sample packs, batch documents and freight from Mumbai.
+              </p>
+            </div>
+            <div className="pt-4 border-t border-stone-100 flex items-center justify-between">
+              <span className="text-xs text-stone-500 font-medium">Palghar &amp; Tarapur MIDC</span>
+              <Link
+                href="/essential-oil-supplier-palghar"
+                className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-widest text-[#1A3C2F] group-hover:text-[#D4AF37] group-hover:translate-x-1 transition-all"
+              >
+                <span>Explore Palghar and Boisar supply options</span>
                 <ArrowRight size={14} />
               </Link>
             </div>
