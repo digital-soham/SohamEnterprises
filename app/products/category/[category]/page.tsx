@@ -1,6 +1,7 @@
 import { CATEGORIES, getProductsByCategory } from "@/lib/categories";
 import { getSlug } from "@/lib/products";
 import { getWhatsAppUrl, TEL_HREF, PHONE_DISPLAY } from "@/lib/contact";
+import { SITE_URL } from "@/lib/site";
 import { blogPosts } from "@/lib/blogData";
 import { PurityGuides } from "@/components/home/PurityGuides";
 import { notFound } from "next/navigation";
@@ -28,13 +29,6 @@ export async function generateMetadata({ params }: { params: Promise<{ category:
   return {
     title: data.seoTitle,
     description: data.metaDescription,
-    keywords: [
-      data.name,
-      `${data.name} Mumbai`,
-      `${data.name} wholesale India`,
-      `${data.name} bulk manufacturer`,
-      "Soham Enterprises Kalbadevi"
-    ],
     alternates: {
       canonical: `/products/category/${category}`,
     },
@@ -66,7 +60,7 @@ export default async function CategoryPage({ params }: { params: Promise<{ categ
   const categoryProducts = getProductsByCategory(category);
   const categoryGuides = blogPosts.filter((p) => p.relatedCategories.includes(category));
   const guidesToShow = categoryGuides.length > 0 ? categoryGuides : blogPosts.slice(0, 1);
-  const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://sohamenterprises.vercel.app";
+  const baseUrl = SITE_URL;
 
   const breadcrumbSchema = {
     "@context": "https://schema.org",

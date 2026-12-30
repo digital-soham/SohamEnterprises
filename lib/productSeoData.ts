@@ -674,5 +674,197 @@ export const productSeoData: Record<string, ProductSEO> = {
       }
     ],
     relatedSlugs: ["tea-tree-oil", "eucalyptus-oil", "peppermint-oil"]
+  },
+  "eucalyptus-oil": {
+    slug: "eucalyptus-oil",
+    botanicalName: "Eucalyptus globulus",
+    categoryType: "Essential Oil",
+    seoTitle: "Eucalyptus Oil Supplier in Mumbai | Soham Enterprises",
+    metaDescription: "Buy Eucalyptus Essential Oil in bulk from Soham Enterprises, Kalbadevi, Mumbai. Request samples, packaging options, and wholesale quotations.",
+    h1: "Eucalyptus Oil Wholesale Supplier in Mumbai",
+    primaryKeyword: "eucalyptus essential oil supplier mumbai",
+    secondaryKeywords: ["eucalyptus oil wholesale mumbai", "bulk eucalyptus oil india"],
+    imageAlt: "Eucalyptus Essential Oil wholesale supplier in Mumbai - Soham Enterprises",
+    aboutHeading: "About Eucalyptus Oil",
+    aboutDescription: "Eucalyptus Oil from Soham Enterprises is supplied for soaps, balms, room sprays, diffuser blends, and personal care formulations. Operating from Kalbadevi, Mumbai since 2014, we provide trial packs starting from 100 ml alongside bulk commercial quantities.",
+    keyFeatures: [
+      "Supplied directly from Soham Enterprises, Kalbadevi, Mumbai",
+      "Suitable for soaps, balms, diffusers, and home care formulations",
+      "Trial packs and bulk commercial quantities available",
+      "Same-day Mumbai delivery and pan-India courier dispatch",
+      "Product documentation shared on request where available"
+    ],
+    faqs: [
+      {
+        question: "Where can I buy Eucalyptus Oil in bulk in Mumbai?",
+        answer: "You can order Eucalyptus Oil in trial or bulk quantities from Soham Enterprises, 20/24 Old Hanuman Lane, Kalbadevi, Mumbai 400002. Call +91 99309 96570 or WhatsApp +91 99302 82855."
+      },
+      {
+        question: "Can I request a sample of Eucalyptus Oil before bulk ordering?",
+        answer: "Yes. Paid sample packs starting from 100 ml are available so you can test the aroma and performance in your formulation."
+      }
+    ],
+    relatedSlugs: ["peppermint-oil", "tea-tree-oil", "rosemary-oil"]
+  },
+  "lemongrass-oil": {
+    slug: "lemongrass-oil",
+    botanicalName: "Cymbopogon flexuosus",
+    categoryType: "Essential Oil",
+    seoTitle: "Lemongrass Oil Supplier in Mumbai | Soham Enterprises",
+    metaDescription: "Source Lemongrass Essential Oil in bulk from Soham Enterprises, Kalbadevi, Mumbai. Available for soaps, home care, candles, and diffusers.",
+    h1: "Lemongrass Oil Wholesale Supplier in Mumbai",
+    primaryKeyword: "lemongrass essential oil supplier mumbai",
+    secondaryKeywords: ["lemongrass oil wholesale mumbai", "bulk lemongrass oil"],
+    imageAlt: "Lemongrass Essential Oil wholesale supplier in Mumbai - Soham Enterprises",
+    aboutHeading: "About Lemongrass Oil",
+    aboutDescription: "Lemongrass Oil is a crisp, citrus-herbaceous essential oil widely used in cold-process soaps, floor cleaners, candles, room sprays, and aromatherapy blends. Soham Enterprises supplies Lemongrass Oil from Kalbadevi, Mumbai for both small-batch makers and commercial manufacturers.",
+    keyFeatures: [
+      "Supplied directly from Soham Enterprises, Kalbadevi, Mumbai",
+      "Popular for soaps, candles, home care, and diffuser blends",
+      "Pack sizes from 100 ml samples to 25 kg bulk drums",
+      "Same-day Mumbai delivery and pan-India dispatch",
+      "COA and batch details shared on request where available"
+    ],
+    faqs: [
+      {
+        question: "Do you supply Lemongrass Oil for soap and home care manufacturing?",
+        answer: "Yes. Soap makers and home-care manufacturers source Lemongrass Oil in 1 kg, 5 kg, and 25 kg packs from our Kalbadevi, Mumbai office."
+      },
+      {
+        question: "How can I get current wholesale pricing for Lemongrass Oil?",
+        answer: "Message +91 99302 82855 on WhatsApp or call +91 99309 96570 with your required quantity for an updated quote."
+      }
+    ],
+    relatedSlugs: ["citronella-oil", "lemon-oil", "eucalyptus-oil"]
+  },
+  "citronella-oil": {
+    slug: "citronella-oil",
+    botanicalName: "Cymbopogon winterianus",
+    categoryType: "Essential Oil",
+    seoTitle: "Citronella Oil Supplier in Mumbai | Soham Enterprises",
+    metaDescription: "Buy Citronella Essential Oil in bulk from Soham Enterprises, Kalbadevi, Mumbai for candles, soaps, and outdoor home care formulations.",
+    h1: "Citronella Oil Wholesale Supplier in Mumbai",
+    primaryKeyword: "citronella essential oil supplier mumbai",
+    secondaryKeywords: ["citronella oil wholesale mumbai", "citronella oil for candles"],
+    imageAlt: "Citronella Essential Oil wholesale supplier in Mumbai - Soham Enterprises",
+    aboutHeading: "About Citronella Oil",
+    aboutDescription: "Citronella Oil is a fresh, lemony essential oil commonly used in outdoor candles, soaps, surface cleaners, and insect-repellent blends. Supplied from Kalbadevi, Mumbai in trial and bulk commercial packs.",
+    keyFeatures: [
+      "Supplied from Kalbadevi, Mumbai since 2014",
+      "Widely used in outdoor candles, soaps, and home-care sprays",
+      "Samples from 100 ml and bulk 5 kg / 25 kg packs available",
+      "Same-day Mumbai delivery and pan-India shipping"
+    ],
+    faqs: [
+      {
+        question: "Is Citronella Oil available for candle making in bulk?",
+        answer: "Yes. Candle makers and home-care brands can order Citronella Oil in 500 ml, 1 kg, 5 kg, and 25 kg quantities from Soham Enterprises, Mumbai."
+      }
+    ],
+    relatedSlugs: ["lemongrass-oil", "lemon-oil", "eucalyptus-oil"]
+  },
+  "orange-oil": {
+    slug: "orange-oil",
+    botanicalName: "Citrus sinensis",
+    categoryType: "Essential Oil",
+    seoTitle: "Orange Oil Supplier in Mumbai | Soham Enterprises",
+    metaDescription: "Wholesale Sweet Orange Essential Oil from Soham Enterprises, Kalbadevi, Mumbai for soaps, cosmetics, cleaners, and fragrance blends.",
+    h1: "Orange Oil Wholesale Supplier in Mumbai",
+    primaryKeyword: "orange essential oil supplier mumbai",
+    secondaryKeywords: ["sweet orange oil wholesale mumbai", "bulk orange oil india"],
+    imageAlt: "Orange Essential Oil wholesale supplier in Mumbai - Soham Enterprises",
+    aboutHeading: "About Orange Oil",
+    aboutDescription: "Orange Oil offers a bright, sweet citrus aroma suited for soaps, personal care products, household cleaners, and uplifting diffuser blends. Available from Soham Enterprises in Kalbadevi, Mumbai.",
+    keyFeatures: [
+      "Supplied directly from Soham Enterprises, Kalbadevi, Mumbai",
+      "Ideal for soaps, cosmetic formulations, and citrus blends",
+      "Available in sample and bulk trade packaging",
+      "Pan-India dispatch with GST invoicing"
+    ],
+    faqs: [
+      {
+        question: "Where can I source bulk Orange Oil in Mumbai?",
+        answer: "Contact Soham Enterprises in Kalbadevi, Mumbai at +91 99309 96570 or WhatsApp +91 99302 82855 for current Orange Oil stock and wholesale rates."
+      }
+    ],
+    relatedSlugs: ["lemon-oil", "bergamot-oil", "lemongrass-oil"]
+  },
+  "lemon-oil": {
+    slug: "lemon-oil",
+    botanicalName: "Citrus limon",
+    categoryType: "Essential Oil",
+    seoTitle: "Lemon Oil Supplier in Mumbai | Soham Enterprises",
+    metaDescription: "Buy Lemon Essential Oil in bulk from Soham Enterprises, Kalbadevi, Mumbai for perfumery, soaps, cleaners, and personal care.",
+    h1: "Lemon Oil Wholesale Supplier in Mumbai",
+    primaryKeyword: "lemon essential oil supplier mumbai",
+    secondaryKeywords: ["lemon oil wholesale mumbai", "bulk lemon oil india"],
+    imageAlt: "Lemon Essential Oil wholesale supplier in Mumbai - Soham Enterprises",
+    aboutHeading: "About Lemon Oil",
+    aboutDescription: "Lemon Oil provides a clean, zesty citrus top note for soaps, surface care, diffusers, and fragrance compounds. Supplied from our Kalbadevi, Mumbai office for trial and commercial orders.",
+    keyFeatures: [
+      "Supplied from Kalbadevi, Mumbai since 2014",
+      "Used in soaps, cleaners, diffusers, and fragrance blending",
+      "Trial packs and bulk quantities available",
+      "Same-day Mumbai delivery and pan-India courier"
+    ],
+    faqs: [
+      {
+        question: "Do you supply Lemon Oil in bulk quantities?",
+        answer: "Yes. We supply Lemon Oil in 500 ml, 1 kg, 5 kg, and 25 kg packs, alongside 100 ml sample bottles for evaluation."
+      }
+    ],
+    relatedSlugs: ["orange-oil", "lemongrass-oil", "bergamot-oil"]
+  },
+  "clove-oil-pg": {
+    slug: "clove-oil-pg",
+    botanicalName: "Syzygium aromaticum",
+    categoryType: "Essential Oil",
+    seoTitle: "Clove Oil Supplier in Mumbai | Soham Enterprises",
+    metaDescription: "Source Clove Oil (PG) in bulk from Soham Enterprises, Kalbadevi, Mumbai for oral care, balms, soaps, and fragrance formulations.",
+    h1: "Clove Oil (PG) Wholesale Supplier in Mumbai",
+    primaryKeyword: "clove oil supplier mumbai",
+    secondaryKeywords: ["clove oil wholesale mumbai", "bulk clove oil india"],
+    imageAlt: "Clove Oil (PG) wholesale supplier in Mumbai - Soham Enterprises",
+    aboutHeading: "About Clove Oil (PG)",
+    aboutDescription: "Clove Oil (PG) is a warm, spicy aromatic oil widely used in oral care, topical balms, soaps, and spicy fragrance blends. Available from Soham Enterprises in Kalbadevi, Mumbai.",
+    keyFeatures: [
+      "Supplied from Kalbadevi, Mumbai since 2014",
+      "Used in oral care, balms, soaps, and perfumery",
+      "Samples and bulk trade quantities available",
+      "Pan-India dispatch with GST invoicing"
+    ],
+    faqs: [
+      {
+        question: "Where can I buy Clove Oil in bulk in Mumbai?",
+        answer: "Soham Enterprises supplies Clove Oil (PG) and Clove Leaf Oil from Kalbadevi, Mumbai. Call +91 99309 96570 or WhatsApp +91 99302 82855 for a quote."
+      }
+    ],
+    relatedSlugs: ["clove-leaf-oil", "cinnamon-oil", "ajowain-oil"]
+  },
+  "cinnamon-oil": {
+    slug: "cinnamon-oil",
+    botanicalName: "Cinnamomum verum / zeylanicum",
+    categoryType: "Essential Oil",
+    seoTitle: "Cinnamon Oil Supplier in Mumbai | Soham Enterprises",
+    metaDescription: "Buy Cinnamon Essential Oil in bulk from Soham Enterprises, Kalbadevi, Mumbai for candles, soaps, and warm fragrance formulations.",
+    h1: "Cinnamon Oil Wholesale Supplier in Mumbai",
+    primaryKeyword: "cinnamon essential oil supplier mumbai",
+    secondaryKeywords: ["cinnamon oil wholesale mumbai", "bulk cinnamon oil india"],
+    imageAlt: "Cinnamon Essential Oil wholesale supplier in Mumbai - Soham Enterprises",
+    aboutHeading: "About Cinnamon Oil",
+    aboutDescription: "Cinnamon Oil offers a rich, warm, spicy aroma suited for festive candles, specialty soaps, and perfumery accords. Supplied from Soham Enterprises, Kalbadevi, Mumbai.",
+    keyFeatures: [
+      "Supplied from Kalbadevi, Mumbai since 2014",
+      "Popular for candles, specialty soaps, and warm fragrance blends",
+      "Trial packs and bulk quantities available on enquiry",
+      "Same-day Mumbai delivery and pan-India shipping"
+    ],
+    faqs: [
+      {
+        question: "Can I order Cinnamon Oil for candle and soap making?",
+        answer: "Yes. We supply Cinnamon Oil in sample and bulk pack sizes for candle makers, soap brands, and fragrance formulators."
+      }
+    ],
+    relatedSlugs: ["cinnamon-bark-oil", "cinnamon-leaf-oil", "clove-oil-pg"]
   }
 };

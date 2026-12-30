@@ -6,11 +6,12 @@ import { PurityGuides } from "@/components/home/PurityGuides";
 import { products } from "@/lib/products";
 
 export const metadata: Metadata = {
-  title: "Essential Oils & Extracts Catalog",
-  description: "Browse our wholesale catalog of 80+ pure essential oils, cold-pressed carrier oils, aroma chemicals, and natural extracts from Kalbadevi, Mumbai.",
+  title: "Essential Oils, Carrier Oils & Natural Raw Materials Catalogue",
+  description:
+    "Explore our wholesale catalogue of 80+ essential oils, cold-pressed carrier oils, aroma compounds, and natural extracts from Kalbadevi, Mumbai.",
   alternates: {
     canonical: "/products",
-  }
+  },
 };
 
 export default function ProductsPage() {

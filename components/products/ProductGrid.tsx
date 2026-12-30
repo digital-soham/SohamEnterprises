@@ -5,6 +5,7 @@ import { motion, AnimatePresence } from "framer-motion";
 import { Search, SlidersHorizontal, ArrowUpRight, Leaf, Sparkles, AlertCircle, ChevronLeft, ChevronRight } from "lucide-react";
 import { products, Product, getSlug } from "@/lib/products";
 import Link from "next/link";
+import Image from "next/image";
 import { ProductModal } from "@/components/ui/ProductModal";
 import { useCart } from "@/context/CartContext";
 import { getWhatsAppUrl } from "@/lib/contact";
@@ -53,12 +54,12 @@ const ProductImage = ({ product }: { product: Product }) => {
   return (
     <div className="w-full aspect-square relative bg-[#f5f5f5] group-hover:bg-[#f0f0f0] transition-colors duration-500 overflow-hidden flex items-center justify-center">
       {product.image && !imageError ? (
-        <motion.img
-          whileHover={{ scale: 1.1 }}
-          transition={{ duration: 0.7, ease: "easeOut" }}
+        <Image
           src={product.image}
-          alt={`Pure ${product.name} Essential Oil - Soham Enterprises`}
-          className="object-contain w-full h-full mix-blend-multiply"
+          alt={`${product.name} wholesale essential oil - Soham Enterprises Mumbai`}
+          fill
+          sizes="(max-width: 768px) 50vw, 25vw"
+          className="object-contain mix-blend-multiply transition-transform duration-700 group-hover:scale-105"
           onError={() => setImageError(true)}
         />
       ) : (
@@ -152,6 +153,11 @@ const ProductCard = ({ product, onClick }: { product: Product; onClick: (product
             {product.name || "Unknown Product"}
           </h3>
         </Link>
+        {product.description && (
+          <p className="text-xs text-stone-500 line-clamp-2 mb-3 px-2 leading-relaxed">
+            {product.description}
+          </p>
+        )}
         <div className="flex items-center gap-2 mb-3 opacity-60">
              <div className="h-px w-6 bg-[#D4AF37]" />
              <div className="rotate-45 w-1 h-1 bg-[#D4AF37]" />
@@ -300,11 +306,11 @@ export function ProductGrid() {
                 >
                     ✦ Royal Ayurvedic Selection ✦
                 </motion.span>
-                <h1 className="text-5xl md:text-7xl font-serif mb-6 text-[#fdfcf8]">
-                    Natural Compounds
+                <h1 className="text-4xl md:text-6xl font-serif mb-6 text-[#fdfcf8] leading-tight">
+                    Essential Oils, Carrier Oils &amp; Natural Raw Materials Catalogue
                 </h1>
                 <p className="max-w-xl text-white/70 text-lg font-light leading-relaxed">
-                    Premium grade essential oils and raw materials for the pharmaceutical, cosmetic, and fragrance industries.
+                    Explore 80+ essential oils, cold-pressed carrier oils, aroma compounds, and traditional extracts for cosmetic, soap, candle, and fragrance manufacturers.
                 </p>
             </motion.div>
         </div>
@@ -472,12 +478,12 @@ export function ProductGrid() {
 
                                 {/* Image */}
                                 {product.image ? (
-                                   <motion.img 
-                                        whileHover={{ scale: 1.1 }}
-                                        transition={{ duration: 0.5 }}
-                                        src={product.image} 
-                                        className="w-full h-full object-contain mix-blend-multiply drop-shadow-sm"
-                                        alt={`Pure ${product.name} Essential Oil - Soham Enterprises`}
+                                   <Image
+                                        src={product.image}
+                                        fill
+                                        sizes="(max-width: 768px) 280px, 25vw"
+                                        className="object-contain p-4 mix-blend-multiply drop-shadow-sm transition-transform duration-500 group-hover:scale-105"
+                                        alt={`${product.name} wholesale essential oil - Soham Enterprises Mumbai`}
                                    />
                                 ) : (
                                    <Leaf className="w-1/2 h-1/2 text-primary/20" />
@@ -497,7 +503,7 @@ export function ProductGrid() {
                                 
                                 {/* Description */}
                                 <p className="text-xs text-stone-500 line-clamp-2 mb-4 leading-relaxed">
-                                    Premium grade essential oil. 100% pure extraction.
+                                    {product.description || `${product.name} available in trial and bulk packs from Kalbadevi, Mumbai.`}
                                 </p>
 
                                 <div className="mt-auto flex items-center justify-between relative z-20">

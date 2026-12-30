@@ -33,7 +33,7 @@ export function CustomerReviews() {
           </h2>
           <p className="inline-flex items-center gap-2 text-sm md:text-base font-semibold text-[#1A3C2F] bg-[#FDFCF8] border border-[#D4AF37]/40 px-4 py-1.5 rounded-full">
             <Star size={15} className="text-[#D4AF37] fill-[#D4AF37]" />
-            <span>5.0 on Google (26 reviews)</span>
+            <span>Verified Google Reviews</span>
           </p>
         </div>
 

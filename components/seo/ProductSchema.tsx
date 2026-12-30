@@ -1,39 +1,43 @@
 import React from 'react';
 import { Product, getSlug } from '@/lib/products';
+import { SITE_URL } from '@/lib/site';
 
 interface ProductSchemaProps {
   products: Product[];
 }
 
 export const ProductSchema: React.FC<ProductSchemaProps> = ({ products }) => {
-  const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://sohamenterprises.vercel.app";
-
   const schema = {
     "@context": "https://schema.org",
-    "@type": "ItemList",
-    "name": "Pure Essential Oils & Botanical Extracts Catalog | Soham Enterprises",
-    "description": "Wholesale catalog of 100% pure essential oils, carrier oils, and aroma chemicals in Mumbai.",
-    "numberOfItems": products.length,
-    "itemListElement": products.map((product, index) => {
-      const slug = getSlug(product.name);
-      return {
-        "@type": "ListItem",
-        "position": index + 1,
-        "name": product.name,
-        "url": `${baseUrl}/products/${slug}`,
-        "item": {
-          "@type": "Product",
+    "@type": "CollectionPage",
+    "@id": `${SITE_URL}/products#collection`,
+    "name": "Essential Oils, Carrier Oils & Natural Raw Materials Catalogue | Soham Enterprises",
+    "description": "Wholesale catalogue of essential oils, cold-pressed carrier oils, aroma chemicals, and natural extracts from Soham Enterprises, Kalbadevi, Mumbai.",
+    "url": `${SITE_URL}/products`,
+    "mainEntity": {
+      "@type": "ItemList",
+      "numberOfItems": products.length,
+      "itemListElement": products.map((product, index) => {
+        const slug = getSlug(product.name);
+        return {
+          "@type": "ListItem",
+          "position": index + 1,
           "name": product.name,
-          "url": `${baseUrl}/products/${slug}`,
-          "description": product.description || `Pure ${product.name} extracted for cosmetic, pharmaceutical, and aroma formulations.`,
-          "image": product.image ? `${baseUrl}${product.image}` : `${baseUrl}/logo.png`,
-          "brand": {
-            "@type": "Brand",
-            "name": "Soham Enterprises"
+          "url": `${SITE_URL}/products/${slug}`,
+          "item": {
+            "@type": "Product",
+            "name": product.name,
+            "url": `${SITE_URL}/products/${slug}`,
+            "description": product.description || `${product.name} wholesale supply from Soham Enterprises, Kalbadevi, Mumbai.`,
+            "image": product.image ? `${SITE_URL}${product.image}` : `${SITE_URL}/logo.png`,
+            "brand": {
+              "@type": "Brand",
+              "name": "Soham Enterprises"
+            }
           }
-        }
-      };
-    })
+        };
+      })
+    }
   };
 
   return (

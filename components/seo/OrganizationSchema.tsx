@@ -1,94 +1,107 @@
 import React from 'react';
+import { SITE_URL, BUSINESS_INFO } from '@/lib/site';
+import { PHONE_E164, WHATSAPP_DIGITS, WHATSAPP_URL } from '@/lib/contact';
 
 export const OrganizationSchema = () => {
-  const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://sohamenterprises.vercel.app";
-
   const schema = {
     "@context": "https://schema.org",
     "@graph": [
       {
         "@type": "Organization",
-        "@id": `${baseUrl}/#organization`,
-        "name": "Soham Enterprises",
-        "url": baseUrl,
+        "@id": `${SITE_URL}/#organization`,
+        "name": BUSINESS_INFO.name,
+        "url": SITE_URL,
         "logo": {
           "@type": "ImageObject",
-          "url": `${baseUrl}/logo.png`,
+          "url": `${SITE_URL}/logo.png`,
           "width": 512,
           "height": 512
         },
         "description": "Wholesale supplier of essential oils, carrier oils, and fragrance raw materials based in Kalbadevi, Mumbai, India.",
-        "foundingDate": "2014-06-03",
+        "foundingDate": BUSINESS_INFO.foundingDate,
+        "email": BUSINESS_INFO.email,
         "address": {
           "@type": "PostalAddress",
-          "streetAddress": "20/24 Old Hanuman Lane, 2nd Floor, Near K M Chavan Tailor, Kalbadevi",
-          "addressLocality": "Mumbai",
-          "addressRegion": "Maharashtra",
-          "postalCode": "400002",
-          "addressCountry": "IN"
+          "streetAddress": BUSINESS_INFO.address.streetAddress,
+          "addressLocality": BUSINESS_INFO.address.locality,
+          "addressRegion": BUSINESS_INFO.address.region,
+          "postalCode": BUSINESS_INFO.address.postalCode,
+          "addressCountry": BUSINESS_INFO.address.country
         },
         "contactPoint": [
           {
             "@type": "ContactPoint",
-            "telephone": "+919930996570",
+            "telephone": PHONE_E164,
             "contactType": "sales",
-            "areaServed": ["IN", "Worldwide"],
+            "areaServed": {
+              "@type": "Country",
+              "name": "India"
+            },
             "availableLanguage": ["English", "Hindi", "Gujarati", "Marathi"]
           },
           {
             "@type": "ContactPoint",
-            "telephone": "+919930282855",
+            "telephone": `+${WHATSAPP_DIGITS}`,
             "contactType": "customer support",
-            "areaServed": ["IN", "Worldwide"],
+            "areaServed": {
+              "@type": "Country",
+              "name": "India"
+            },
             "availableLanguage": ["English", "Hindi"]
           }
         ],
         "sameAs": [
-          "https://maps.google.com/maps?cid=4273157469694114729",
-          "https://wa.me/919930282855"
+          BUSINESS_INFO.mapsUrl,
+          WHATSAPP_URL
         ]
       },
       {
         "@type": "WholesaleStore",
-        "@id": `${baseUrl}/#store`,
-        "name": "Soham Enterprises - Essential Oils & Extracts Wholesale",
-        "url": baseUrl,
-        "image": `${baseUrl}/logo.png`,
-        "telephone": "+919930996570",
+        "@id": `${SITE_URL}/#store`,
+        "name": `${BUSINESS_INFO.name} - Essential Oils & Extracts Wholesale`,
+        "url": SITE_URL,
+        "image": `${SITE_URL}/logo.png`,
+        "telephone": PHONE_E164,
+        "email": BUSINESS_INFO.email,
+        "foundingDate": BUSINESS_INFO.foundingDate,
         "priceRange": "$$",
-        "parentOrganization": { "@id": `${baseUrl}/#organization` },
+        "parentOrganization": { "@id": `${SITE_URL}/#organization` },
         "sameAs": [
-          "https://maps.google.com/maps?cid=4273157469694114729",
-          "https://wa.me/919930282855"
+          BUSINESS_INFO.mapsUrl,
+          WHATSAPP_URL
         ],
         "address": {
           "@type": "PostalAddress",
-          "streetAddress": "20/24 Old Hanuman Lane, 2nd Floor, Near K M Chavan Tailor, Kalbadevi",
-          "addressLocality": "Mumbai",
-          "addressRegion": "Maharashtra",
-          "postalCode": "400002",
-          "addressCountry": "IN"
+          "streetAddress": BUSINESS_INFO.address.streetAddress,
+          "addressLocality": BUSINESS_INFO.address.locality,
+          "addressRegion": BUSINESS_INFO.address.region,
+          "postalCode": BUSINESS_INFO.address.postalCode,
+          "addressCountry": BUSINESS_INFO.address.country
         },
         "geo": {
           "@type": "GeoCoordinates",
-          "latitude": 18.948604,
-          "longitude": 72.828613
+          "latitude": BUSINESS_INFO.geo.latitude,
+          "longitude": BUSINESS_INFO.geo.longitude
         },
+        "areaServed": BUSINESS_INFO.serviceAreas.map((area) => ({
+          "@type": area === "India" ? "Country" : area === "Maharashtra" ? "State" : "City",
+          "name": area
+        })),
         "openingHoursSpecification": [
           {
             "@type": "OpeningHoursSpecification",
-            "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
-            "opens": "11:30",
-            "closes": "18:00"
+            "dayOfWeek": BUSINESS_INFO.hours.days,
+            "opens": BUSINESS_INFO.hours.opens,
+            "closes": BUSINESS_INFO.hours.closes
           }
         ]
       },
       {
         "@type": "WebSite",
-        "@id": `${baseUrl}/#website`,
-        "url": baseUrl,
-        "name": "Soham Enterprises",
-        "publisher": { "@id": `${baseUrl}/#organization` },
+        "@id": `${SITE_URL}/#website`,
+        "url": SITE_URL,
+        "name": BUSINESS_INFO.name,
+        "publisher": { "@id": `${SITE_URL}/#organization` },
         "inLanguage": "en-IN"
       }
     ]

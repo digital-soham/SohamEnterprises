@@ -34,7 +34,7 @@ export default function AboutPage() {
             </h1>
             <p className="text-base md:text-lg text-stone-700 leading-relaxed mb-4">
               Founded in 2014 by Mr. Bhosale in Old Hanuman Lane, Kalbadevi (Zaveri Bazaar),
-              Mumbai, Soham Enterprises is an ISO certified wholesale supplier of essential oils,
+              Mumbai, Soham Enterprises is a B2B wholesale supplier of essential oils,
               cold-pressed carrier oils, aroma chemicals, fragrance oils, and traditional botanical
               extracts.
             </p>
@@ -83,7 +83,7 @@ export default function AboutPage() {
             { num: "2014", label: "Established in Mumbai" },
             { num: "80+", label: "Oils, Extracts & Compounds" },
             { num: "100 ml – 25 kg", label: "Samples to Bulk Drums" },
-            { num: "ISO", label: "Certified Supplier" },
+            { num: "Pan-India", label: "Courier & Freight Dispatch" },
           ].map((stat) => (
             <div
               key={stat.label}

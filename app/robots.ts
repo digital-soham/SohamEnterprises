@@ -1,7 +1,17 @@
 import type { MetadataRoute } from "next";
+import { SITE_URL, IS_PREVIEW_DEPLOYMENT } from "@/lib/site";
 
 export default function robots(): MetadataRoute.Robots {
-  const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://sohamenterprises.vercel.app";
+  if (IS_PREVIEW_DEPLOYMENT) {
+    return {
+      rules: [
+        {
+          userAgent: "*",
+          disallow: "/",
+        },
+      ],
+    };
+  }
 
   return {
     rules: [
@@ -22,6 +32,6 @@ export default function robots(): MetadataRoute.Robots {
         disallow: ["/private/", "/api/"],
       },
     ],
-    sitemap: `${baseUrl}/sitemap.xml`,
+    sitemap: `${SITE_URL}/sitemap.xml`,
   };
 }

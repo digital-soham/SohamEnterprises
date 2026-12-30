@@ -25,13 +25,6 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   return {
     title: post.seoTitle,
     description,
-    keywords: [
-      post.seoTitle,
-      post.category,
-      "Essential Oils Mumbai",
-      "Essential Oil Wholesale India",
-      "Soham Enterprises Blog",
-    ],
     alternates: {
       canonical: `/blog/${slug}`,
     },

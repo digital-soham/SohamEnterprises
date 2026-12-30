@@ -333,6 +333,27 @@ export default function BlogPostClient({ post, recommendedPosts }: BlogPostClien
                   </div>
                 );
 
+              case "image":
+                if (!block.value) return null;
+                return (
+                  <figure key={idx} className="my-10 bg-white border border-secondary/25 p-2 shadow-sm">
+                    <div className="relative w-full aspect-[16/9] overflow-hidden bg-stone-100">
+                      <Image
+                        src={block.value}
+                        alt={block.caption || post.title}
+                        fill
+                        sizes="(max-width: 768px) 100vw, 768px"
+                        className="object-cover"
+                      />
+                    </div>
+                    {block.caption && (
+                      <figcaption className="px-3 pt-3 pb-1 text-xs text-muted-foreground italic text-center">
+                        {block.caption}
+                      </figcaption>
+                    )}
+                  </figure>
+                );
+
               case "download":
                 return (
                   <div

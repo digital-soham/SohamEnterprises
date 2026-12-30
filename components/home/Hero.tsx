@@ -2,6 +2,7 @@
 
 import { motion } from "framer-motion";
 import { getWhatsAppUrl, PHONE_DISPLAY, TEL_HREF } from "@/lib/contact";
+import { trackEvent } from "@/lib/analytics";
 import { ArrowRight, Leaf, Droplets, Sparkles } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
@@ -28,11 +29,11 @@ export function Hero() {
           </div>
 
           <h1 className="text-3xl md:text-5xl lg:text-6xl font-serif font-bold text-primary mb-6 leading-[1.12]">
-            Essential Oils and Natural Raw Materials Supplier in Mumbai
+            Wholesale Essential Oils and Fragrance Raw Materials Supplier
           </h1>
 
           <p className="text-base md:text-lg text-muted-foreground mb-8 leading-relaxed max-w-lg">
-            Soham Enterprises supplies essential oils, carrier oils and fragrance raw materials from Kalbadevi, Mumbai, supplied to businesses across India. Get samples, bulk pricing and quotes on WhatsApp.
+            Soham Enterprises supplies essential oils, carrier oils and fragrance raw materials from Kalbadevi, Mumbai to businesses across India. Request samples, bulk pricing and wholesale quotes on WhatsApp.
           </p>
 
           <div className="flex flex-wrap gap-3">
@@ -47,12 +48,14 @@ export function Hero() {
                href={getWhatsAppUrl("Hello Soham Enterprises, I would like to enquire about bulk essential oils.")}
                target="_blank"
                rel="noopener noreferrer"
+               onClick={() => trackEvent("whatsapp_click", { source: "hero" })}
                className="w-full sm:w-auto bg-[#25D366] text-white px-6 py-4 text-sm md:text-base font-medium transition-all hover:opacity-90 flex items-center justify-center gap-2"
              >
                WhatsApp Enquiry
              </a>
              <a
                href={TEL_HREF}
+               onClick={() => trackEvent("phone_click", { source: "hero" })}
                className="w-full sm:w-auto bg-white text-primary px-6 py-4 border border-primary/30 text-sm md:text-base font-medium transition-all hover:border-primary flex items-center justify-center gap-2"
              >
                Call {PHONE_DISPLAY}

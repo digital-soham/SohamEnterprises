@@ -1,5 +1,6 @@
 import { products, getSlug, getProductBySlug } from "@/lib/products";
 import { getWhatsAppUrl } from "@/lib/contact";
+import { SITE_URL } from "@/lib/site";
 import { ProductQuoteActions } from "@/components/products/ProductQuoteActions";
 import { productSpecs } from "@/lib/productSpecs";
 import { productSeoData } from "@/lib/productSeoData";
@@ -37,23 +38,12 @@ function clampMetaText(text: string, maxLen: number): string {
   return `${(lastSpace > 40 ? sliced.slice(0, lastSpace) : sliced).trimEnd()}…`;
 }
 
-function buildProductPageTitle(name: string, seoTitle?: string): string {
-  const cleanedSeo = seoTitle
-    ?.replace(/\s*\|\s*Pure\s*&\s*Best\s*Quality\s*[–-]\s*Soham Enterprises$/i, "")
-    .replace(/\s*[|–-]\s*Soham Enterprises$/i, "")
-    .trim();
-
-  if (cleanedSeo && cleanedSeo.length <= 40) {
-    return `${cleanedSeo} – Bulk Oil`.length <= 40 ? `${cleanedSeo} – Bulk Oil` : cleanedSeo;
-  }
-
-  const candidates = [
-    `${name} Bulk Supplier Mumbai`,
-    `${name} Wholesale Supplier`,
-    `${name} Bulk Oil`,
-    name,
-  ];
-  return candidates.find((c) => c.length <= 40) || name.slice(0, 40);
+function buildProductPageTitle(name: string): string {
+  const withMumbai = `${name} Supplier in Mumbai`;
+  if (withMumbai.length <= 45) return withMumbai;
+  const withWholesale = `${name} Wholesale Mumbai`;
+  if (withWholesale.length <= 45) return withWholesale;
+  return name.slice(0, 45);
 }
 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
@@ -67,30 +57,17 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   }
 
   const seo = productSeoData[slug];
-  const spec = productSpecs[slug];
 
-  const title = buildProductPageTitle(product.name, seo?.seoTitle);
+  const title = buildProductPageTitle(product.name);
   const rawDescription =
     seo?.metaDescription ||
     product.description ||
-    `Buy 100% pure ${product.name} in bulk from Soham Enterprises, Kalbadevi, Mumbai. Same-day Mumbai dispatch & pan-India delivery.`;
+    `Buy ${product.name} in bulk from Soham Enterprises, Kalbadevi, Mumbai. Request samples and wholesale quotations across India.`;
   const description = clampMetaText(rawDescription, 155);
-  const keywords = seo?.secondaryKeywords 
-    ? [seo.primaryKeyword, ...seo.secondaryKeywords] 
-    : [
-        product.name,
-        `${product.name} wholesale Mumbai`,
-        `${product.name} bulk price India`,
-        `${product.name} supplier`,
-        "Essential Oils Mumbai",
-        "Pure Essential Oils Bulk",
-        "Soham Enterprises"
-      ];
 
   return {
     title,
     description,
-    keywords,
     openGraph: {
       title,
       description,
@@ -119,8 +96,8 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
 
   const seo = productSeoData[slug];
   const spec = productSpecs[slug];
-  const h1Title = seo?.h1 || `${product.name} – Pure Essential Oil Supplier in Mumbai`;
-  const imageAlt = seo?.imageAlt || `Pure ${product.name} Essential Oil – best quality supplier in Mumbai, Soham Enterprises`;
+  const h1Title = seo?.h1 || `${product.name} Wholesale Supplier in Mumbai`;
+  const imageAlt = seo?.imageAlt || `${product.name} wholesale supplier in Mumbai - Soham Enterprises`;
   
   // WhatsApp quotation link
   const quoteMessage = `Hi Soham Enterprises, I would like to request a quote / sample for ${product.name} (Bulk Quantity). Please share details.`;
@@ -162,7 +139,7 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
     .filter((p, idx, arr) => p.name !== product.name && arr.findIndex((x) => x.name === p.name) === idx)
     .slice(0, 3);
 
-  const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://sohamenterprises.vercel.app";
+  const baseUrl = SITE_URL;
 
   return (
     <main className="min-h-screen bg-[#fdfcf8] pt-28 pb-20">

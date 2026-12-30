@@ -231,7 +231,7 @@ export const blogPosts: BlogPost[] = [
       {
         type: "paragraph",
         value:
-          "Need direct pickup or same-day courier samples in Mumbai? Review our local dispatch options on our [Essential Oil Supplier in Mumbai](/essential-oil-supplier-mumbai) hub, or submit your SKU list below for batch-specific COA, MSDS, and TDS documents.",
+          "Need direct pickup or same-day courier samples in Mumbai? Review our local dispatch options on our [Essential Oil Supplier in Mumbai](/essential-oil-supplier-mumbai) hub, read our [10-point supplier verification checklist](/blog/how-to-verify-essential-oil-supplier-india), or submit your SKU list below for batch-specific COA, MSDS, and TDS documents.",
       },
       {
         type: "cta",
@@ -1443,7 +1443,7 @@ export const blogPosts: BlogPost[] = [
       {
         type: "paragraph",
         value:
-          "If you are worried about quality, read our guide on [how to check if an essential oil is pure](/blog/how-to-test-essential-oil-purity-gc-ms-guide) before you place a large order, or see our [bulk essential oils buying guide](/blog/bulk-essential-oils-buying-guide-candle-soap-makers).",
+          "If you are worried about quality, read our guide on [how to check if an essential oil is pure](/blog/how-to-test-essential-oil-purity-gc-ms-guide) before you place a large order, review our [10-point supplier verification checklist](/blog/how-to-verify-essential-oil-supplier-india), or see our [bulk essential oils buying guide](/blog/bulk-essential-oils-buying-guide-candle-soap-makers).",
       },
       {
         type: "heading",
@@ -2487,6 +2487,263 @@ export const blogPosts: BlogPost[] = [
         buttonLabel: "Request a quote from Soham Enterprises",
         secondaryHref: "/essential-oils-for-soap-manufacturers",
         secondaryLabel: "Explore supplies for soap makers",
+      },
+    ],
+  },
+  {
+    id: "10",
+    title: "How to Verify an Essential Oil Supplier in India: A 10-Point Checklist Before You Order",
+    seoTitle: "How to Verify an Essential Oil Supplier in India",
+    metaDescription:
+      "A 10-point checklist to verify an essential oil supplier in India: GST, batch COA, samples, packaging, written terms and red flags.",
+    slug: "how-to-verify-essential-oil-supplier-india",
+    category: "Quality & Lab Testing",
+    relatedCategories: ["essential-oils", "carrier-oils", "aroma-chemicals"],
+    date: "2026-12-30",
+    updatedAt: "2026-12-30",
+    readTime: "8 min read",
+    excerpt:
+      "Before placing a bulk order, verify who the seller is, confirm their GSTIN and batch COA/GC-MS documents, test a batch sample, and check written commercial terms.",
+    mainImage: "/images/blog/how-to-verify-essential-oil-supplier-india.webp",
+    mainImageAlt:
+      "Soham Enterprises essential oil wholesale supply shelf and bottles in Kalbadevi, Mumbai",
+    author: {
+      name: "Mr. Bhosale",
+      role: "Founder & Wholesale Desk, Soham Enterprises (Est. 2014)",
+      avatar: "/logo.png",
+      type: "Person",
+      url: "https://sohamenterprises.vercel.app",
+    },
+    content: [
+      {
+        type: "paragraph",
+        value:
+          "Short answer: before you place a bulk order, check who the seller really is, what exactly they are selling, and whether they can show batch documents and written terms. A marketplace badge, a nice catalogue or a low price does not prove any of this. The 10 checks below take about a day and can save you from a failed batch, a lost payment or a damaged product launch.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        value: "Why verifying a supplier matters",
+      },
+      {
+        type: "paragraph",
+        value:
+          "Essential oil is bought by weight and judged by smell, so it is easy to sell a weaker or diluted oil under a good name. Buyers also meet sellers online or on WhatsApp whom they have never visited. Candle makers, soap makers and cosmetic brands then build their own products on that oil, so a bad batch costs far more than the oil itself.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        value: "The 10-point checklist",
+      },
+      {
+        type: "paragraph",
+        value:
+          "**1. Find out what kind of seller it is** — Ask directly: are you a manufacturer, a trader or [wholesale](/essential-oil-wholesale-supplier-india) supplier, or a retailer? All three can be good suppliers, but each answers different questions. A manufacturer can speak about distillation and crop. A wholesaler should be able to name the source of each oil and show batch documents. Be careful with sellers who call themselves “manufacturer” on every listing but cannot describe how the oil is made.",
+      },
+      {
+        type: "list",
+        value: "2. Check the business identity",
+        items: [
+          "Ask for the **GST number** and look it up on the official GST portal to confirm the legal name, address and active status.",
+          "Check that the **address, phone number and name** match across the website, Google Maps and marketplace listings.",
+          "Look at how long the business has been operating, and whether it has a physical shop or office you can visit.",
+          "Be careful with sellers who only exist on WhatsApp or a social media page.",
+        ],
+      },
+      {
+        type: "list",
+        value: "3. Read the reviews and ask for references",
+        items: [
+          "Read the content of the Google reviews, not just the star rating. Look for reviews from businesses like yours.",
+          "Ask for customer references in your industry (soap, candle, cosmetic, spa) where possible.",
+          "Treat a marketplace “verified” tag as a starting point, not as a quality guarantee.",
+        ],
+      },
+      {
+        type: "list",
+        value: "4. Confirm exactly what the product is",
+        items: [
+          "The **botanical (Latin) name** and plant part used.",
+          "The **country or region of origin**.",
+          "The **extraction method** (steam distillation, cold pressing, solvent extraction).",
+          "The **grade** and specification sheet.",
+        ],
+      },
+      {
+        type: "paragraph",
+        value:
+          "A vague answer such as “mint oil” or “lavender type” is a warning sign, because different species can be very different in quality and price.",
+      },
+      {
+        type: "paragraph",
+        value:
+          "**5. Ask for a batch-specific COA or GC-MS report** — The report should show the batch number, the lab and date, and the main components with percentages. The batch number must match the one on the oil you will receive. A generic specification sheet is not a test result. See our guide on [how to check if an essential oil is pure](/blog/how-to-test-essential-oil-purity-gc-ms-guide) for how to read these reports.",
+      },
+      {
+        type: "image",
+        value: "/images/blog/gc-ms-essential-oil-purity-testing.webp",
+        caption: "Amber essential oil bottles beside chromatography vials and laboratory testing equipment",
+      },
+      {
+        type: "list",
+        value: "6. Ask for the safety data sheet and fragrance documents",
+        items: [
+          "A **safety data sheet (SDS or MSDS)** for each oil.",
+          "For fragrance oils, the supplier’s **IFRA statement** and recommended maximum use for your product type (soap, candle, cosmetic).",
+          "The **flash point**, which matters for candle making.",
+        ],
+      },
+      {
+        type: "list",
+        value: "7. Test a sample from the same batch",
+        items: [
+          "Ask for a sample from the batch you will receive, not a special sample.",
+          "Smell it, then test it in a small batch of your own product.",
+          "Keep a labelled retained sample of every batch you buy so you can compare later deliveries.",
+        ],
+      },
+      {
+        type: "paragraph",
+        value:
+          "**8. Check packaging and labelling** — Look for dark glass, lined metal or suitable food-grade or cosmetic-grade containers, clean closures, and labels showing the product name, batch number, net weight, date and storage advice. Tampered, unlabelled or reused containers are a red flag.",
+      },
+      {
+        type: "list",
+        value: "9. Get the commercial terms in writing",
+        items: [
+          "Price per kg for each pack size, and whether GST and freight are included (see how to compare [quotes](/blog/essential-oil-wholesale-price-india)).",
+          "Minimum order quantity and delivery time.",
+          "How long the quote is valid.",
+          "Payment terms.",
+        ],
+      },
+      {
+        type: "paragraph",
+        value:
+          "**10. Start small, then scale** — Place a small first order and check that the delivered oil matches the sample and the report. Only increase the quantity once two or three deliveries have been consistent. See our [bulk](/blog/bulk-essential-oils-buying-guide-candle-soap-makers) sourcing guide for pack tiers and trial sizing.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        value: "Quick checklist you can copy",
+      },
+      {
+        type: "table",
+        caption: "10-Point Essential Oil Supplier Verification Checklist",
+        table: {
+          headers: ["Check", "What to ask for", "Done?"],
+          rows: [
+            ["**Seller type**", "Manufacturer, trader or retailer, stated honestly", "☐"],
+            ["**Business identity**", "GST number checked on the official portal, matching address and phone", "☐"],
+            ["**Reviews**", "Google reviews read from real buyers in your industry", "☐"],
+            ["**Product identity**", "Botanical name, origin, extraction method, grade", "☐"],
+            ["**Batch document**", "COA or GC-MS with a matching batch number", "☐"],
+            ["**Safety documents**", "SDS, IFRA statement and flash point where relevant", "☐"],
+            ["**Sample**", "From the same batch, tested in your own product", "☐"],
+            ["**Packaging**", "Dark or lined container with label and batch number", "☐"],
+            ["**Terms**", "Written quote with GST, freight and validity", "☐"],
+            ["**First order**", "Small trial order before bulk", "☐"],
+          ],
+        },
+      },
+      {
+        type: "heading",
+        level: 2,
+        value: "Red flags that should make you pause",
+      },
+      {
+        type: "list",
+        items: [
+          "A price far below every other quote.",
+          "No botanical name, batch number or report.",
+          "Pressure to pay a large advance to a seller you have not verified.",
+          "The seller refuses a sample, a visit or a video call.",
+          "The same product photos and reports used for different oils.",
+          "Contact details that change between the website, the marketplace and WhatsApp.",
+        ],
+      },
+      {
+        type: "heading",
+        level: 2,
+        value: "How Soham Enterprises answers these checks",
+      },
+      {
+        type: "paragraph",
+        value:
+          "We suggest you apply this same checklist to us. This is what you can ask for:",
+      },
+      {
+        type: "table",
+        caption: "Soham Enterprises Verification Summary",
+        table: {
+          headers: ["Check", "What we can show you"],
+          rows: [
+            [
+              "**Business identity**",
+              "A physical wholesale supply office in Kalbadevi, Mumbai, operating since 2014. GST number: 27AMHPB3709Q1ZR (verifiable on the official GST portal).",
+            ],
+            [
+              "**Reviews**",
+              "Our Google Maps listing with customer reviews (5.0/5 across 26 reviews).",
+            ],
+            [
+              "**Product details**",
+              "Botanical/chemical name, CAS number, extraction method, flash point and pack sizes shared on request and on our product pages.",
+            ],
+            [
+              "**Batch documents**",
+              "COA, GC-MS reports and SDS/MSDS available on request.",
+            ],
+            [
+              "**Samples**",
+              "Paid samples available; sample pricing depends on the oil type and required quantity.",
+            ],
+            [
+              "**Packaging and terms**",
+              "Pack sizes from 100 ml to 25 kg drums (100 ml, 500 ml, 1 kg, 5 kg, 25 kg). Advance Payment, UPI and Bank Transfer with GST invoice.",
+            ],
+          ],
+        },
+      },
+      {
+        type: "heading",
+        level: 2,
+        value: "Frequently asked questions",
+      },
+      {
+        type: "paragraph",
+        value:
+          "**Is an IndiaMART or TradeIndia “verified” badge enough?** No. A badge is a useful first filter, but it does not guarantee oil quality. Check the points above yourself.",
+      },
+      {
+        type: "paragraph",
+        value:
+          "**How do I check a supplier’s GST number?** Use the search tool for taxpayers on the official GST portal to confirm that the number is valid, the business name matches and the registration is active.",
+      },
+      {
+        type: "paragraph",
+        value:
+          "**Should I only buy from manufacturers?** Not necessarily. A transparent wholesaler who can name the source of each oil and show batch documents can be a good choice. Judge the seller by the documents and terms, not by the label.",
+      },
+      {
+        type: "paragraph",
+        value:
+          "**Can I visit the supplier before ordering?** A genuine supplier with a physical location should welcome a visit or a video call. If a seller refuses both, treat that as a warning.",
+      },
+      {
+        type: "paragraph",
+        value:
+          "**What if the delivered oil is different from the sample?** Always agree on written order and quality verification terms before you pay.",
+      },
+      {
+        type: "cta",
+        value: "Looking for a reliable essential oil supplier?",
+        caption:
+          "Soham Enterprises supplies essential oils, carrier oils and fragrance oils from Kalbadevi, Mumbai, to businesses across India. Send the oils and quantities you need and ask us any of the questions above.",
+        href: "/#contact",
+        buttonLabel: "Request Quote / Ask Us",
+        secondaryHref: "/essential-oil-wholesale-supplier-india",
+        secondaryLabel: "India Wholesale Supply",
       },
     ],
   },

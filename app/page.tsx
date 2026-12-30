@@ -7,26 +7,30 @@ import { LocationHub } from "@/components/home/LocationHub";
 import { CustomerReviews } from "@/components/home/CustomerReviews";
 import { IndiaSupplySection } from "@/components/home/IndiaSupplySection";
 import { PurityGuides } from "@/components/home/PurityGuides";
+import { HomepageLinksAndFaq } from "@/components/home/HomepageLinksAndFaq";
+import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Essential Oil Supplier in Mumbai & India | Soham Enterprises",
+    absolute: "Wholesale Essential Oils & Fragrance Raw Materials | Soham Enterprises",
   },
-  description: "Bulk essential oils, carrier oils and fragrance oils from Kalbadevi, Mumbai. Same-day Mumbai delivery and pan-India dispatch. Get samples and quotes.",
+  description:
+    "Source essential oils, carrier oils and fragrance raw materials in bulk from Soham Enterprises, Kalbadevi, Mumbai. Request samples and wholesale quotations across India.",
   alternates: {
     canonical: "/",
   },
   openGraph: {
-    title: "Essential Oil Supplier in Mumbai & India | Soham Enterprises",
-    description: "Bulk essential oils, carrier oils and fragrance oils from Kalbadevi, Mumbai. Same-day Mumbai delivery and pan-India dispatch. Get samples and quotes.",
-    url: "/",
+    title: "Wholesale Essential Oils & Fragrance Raw Materials | Soham Enterprises",
+    description:
+      "Source essential oils, carrier oils and fragrance raw materials in bulk from Soham Enterprises, Kalbadevi, Mumbai. Request samples and wholesale quotations across India.",
+    url: SITE_URL,
     type: "website",
     images: [
       {
         url: "/logo.png",
         width: 1200,
         height: 630,
-        alt: "Soham Enterprises Mumbai - Essential Oils Wholesale",
+        alt: "Soham Enterprises - Wholesale Essential Oils & Fragrance Raw Materials",
       },
     ],
   },
@@ -38,6 +42,7 @@ export default function Home() {
       <Hero />
       <FeaturedProducts />
       <Benefits />
+      <HomepageLinksAndFaq />
       <CustomerReviews />
       <LocationHub />
       <IndiaSupplySection />

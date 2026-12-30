@@ -1,17 +1,11 @@
 import { Metadata } from "next";
 import BlogIndexClient from "./BlogIndexClient";
+import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Essential Oil Sourcing Blog",
   description:
     "Guides on GC/MS purity testing, cold-pressed carrier oils, and wholesale essential oil sourcing in Mumbai for cosmetic, soap, and candle brands.",
-  keywords: [
-    "Essential Oil Sourcing Blog",
-    "GC/MS Essential Oil Testing Guide",
-    "Cold-Pressed Carrier Oils India",
-    "Bulk Essential Oils Candle Soap Guide",
-    "Soham Enterprises Mumbai Blog",
-  ],
   alternates: {
     canonical: "/blog",
   },
@@ -40,7 +34,7 @@ export const metadata: Metadata = {
 };
 
 export default function BlogIndexPage() {
-  const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://sohamenterprises.vercel.app";
+  const baseUrl = SITE_URL;
 
   const breadcrumbSchema = {
     "@context": "https://schema.org",
